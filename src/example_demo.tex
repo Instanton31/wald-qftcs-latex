@@ -1,0 +1,44 @@
+\PassOptionsToPackage{quiet}{xeCJK}
+\PassOptionsToPackage{no-math}{fontspec}
+\documentclass[11pt,openany]{book}
+\input{../config/book.cfg}
+\input{../config/figures_wald.cfg}
+\usepackage[toc]{multitoc}
+\setlength{\headheight}{14pt}
+
+\title{QFTCS LaTeX\\ Template \& Figure\\ Showcase}
+\bioinfo{Original Template Demo \quad\textperiodcentered\quad Copyright-Free Sample}
+\author{Local Pipeline Test}
+\date{Xe\LaTeX\ / \TeX\ Live 2026}
+
+\begin{document}
+\maketitle
+
+\frontmatter
+\tableofcontents
+
+\mainmatter
+\chapter{Template Verification}
+\section{Typography and Equations}
+This standalone demo verifies that \texttt{config/book.cfg} and \texttt{config/figures\_wald.cfg} compile cleanly without any copyrighted book text. Example abstract-index equation:
+\begin{equation}
+  S = -\frac{1}{2}\int \bigl(\nabla_a \phi \nabla^a \phi + m^2 \phi^2\bigr)\sqrt{-g}\,\dd^4 x
+  \label{eq:demo-kg}
+\end{equation}
+And a sample theorem environment:
+\begin{theorem}[Sample Theorem]\label{thm:demo}
+  On a globally hyperbolic spacetime $(M, g_{ab})$ with Cauchy surface $\Sigma$, linear wave equations of the form $\nabla^a\nabla_a\phi - m^2\phi = 0$ admit a well-posed initial value formulation on $\mathscr{S}$.
+\end{theorem}
+
+\section{Vector TikZ Figure Library}
+All seven spacetime diagrams included in \texttt{config/figures\_wald.cfg} render directly via Ti\emph{k}Z:
+
+\begin{figure}[!ht]\centering\waldfigFiveOne\caption{Rindler wedges and boost Killing orbits (demo).}\label{fig:d51}\end{figure}
+\begin{figure}[!ht]\centering\waldfigFiveTwo\caption{Null horizon segment and Cauchy slice (demo).}\label{fig:d52}\end{figure}
+\begin{figure}[!ht]\centering\waldfigFiveThree\caption{Extended Schwarzschild conformal diagram (demo).}\label{fig:d53}\end{figure}
+\begin{figure}[!ht]\centering\waldfigSevenOne\caption{Spherically symmetric collapse diagram (demo).}\label{fig:d71}\end{figure}
+\begin{figure}[!ht]\centering\waldfigSevenTwo\caption{Black hole formation and evaporation contours (demo).}\label{fig:d72}\end{figure}
+\begin{figure}[!ht]\centering\waldfigSevenThree\caption{Early and late slices on an evaporating spacetime (demo).}\label{fig:d73}\end{figure}
+\begin{figure}[!ht]\centering\waldfigSevenFour\caption{Hyperplane and hyperboloid in Minkowski spacetime (demo).}\label{fig:d74}\end{figure}
+
+\end{document}
