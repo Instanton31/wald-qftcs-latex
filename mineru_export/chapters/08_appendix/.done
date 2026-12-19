@@ -1,0 +1,30 @@
+{
+  "elapsed": 51.41547966003418,
+  "files": [
+    "08_appendix.md",
+    "images/page_203_equation_4.webp",
+    "images/page_203_equation_5.webp",
+    "images/page_203_equation_6.webp",
+    "images/page_203_equation_7.webp",
+    "images/page_204_equation_2.webp",
+    "images/page_204_equation_3.webp",
+    "images/page_205_equation_5.webp",
+    "images/page_205_equation_7.webp",
+    "images/page_206_equation_3.webp",
+    "images/page_206_equation_7.webp",
+    "images/page_206_equation_9.webp",
+    "images/page_207_equation_10.webp",
+    "images/page_207_equation_4.webp",
+    "images/page_207_equation_7.webp",
+    "images/page_207_equation_9.webp",
+    "images/page_208_equation_5.webp",
+    "images/page_208_equation_7.webp",
+    "images/page_209_equation_10.webp",
+    "images/page_209_equation_4.webp",
+    "images/page_209_equation_6.webp",
+    "images/page_209_equation_8.webp",
+    "markdown.md",
+    "middle_json.json",
+    "structured_content.json"
+  ]
+}

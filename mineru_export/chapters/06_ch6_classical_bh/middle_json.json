@@ -1,0 +1,4726 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Quantum field theory in curved spacetime and black hole thermodynamics",
+      "authors": [
+        "Wald, Robert M"
+      ],
+      "subject": "Quantum field theory; Black holes (Astronomy); Gravitational fields; Space and time; Thermodynamics",
+      "keywords": [
+        "https://archive.org/details/quantumfieldtheo0000wald"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "created_at": "2023-11-15T13:06:37Z",
+      "modified_at": "2023-11-15T13:06:37Z",
+      "creator_application": "Internet Archive (Scribe Version 6.4-initial-3-g9590e5ec)",
+      "producer_application": "Internet Archive PDF 1.4.22; including mupdf and pymupdf/skimage",
+      "page_count": 228,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 148,
+          "width_pt": 378,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 149,
+          "width_pt": 383,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 150,
+          "width_pt": 378,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 151,
+          "width_pt": 383,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 152,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 153,
+          "width_pt": 384,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 154,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 155,
+          "width_pt": 384,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 156,
+          "width_pt": 377,
+          "height_pt": 619
+        },
+        {
+          "page_idx": 157,
+          "width_pt": 384,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 158,
+          "width_pt": 377,
+          "height_pt": 619
+        },
+        {
+          "page_idx": 159,
+          "width_pt": 383,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 160,
+          "width_pt": 379,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 161,
+          "width_pt": 384,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 162,
+          "width_pt": 379,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 163,
+          "width_pt": 384,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 164,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 165,
+          "width_pt": 384,
+          "height_pt": 609
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 148,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.037,
+            0.062,
+            0.761,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6 Classical Black Hole Thermodynamics"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.036,
+            0.214,
+            0.918,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One of the most remarkable developments to take place in theoretical physics in the past few decades was the discovery of a close—and, undoubtedly, deep—relationship between laws of black hole physics and the ordinary laws of thermodynamics. In this chapter, we shall review the key aspects of this relationship within the context of classical general relativity. This will lay the foundation for our discussion, given in the next chapter, of the Hawking effect and its ramifications."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.038,
+            0.401,
+            0.736,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.1 Classical Black Holes and the Area Theorem"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.035,
+            0.432,
+            0.919,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In physical terms, a black hole is a region of spacetime where gravity is so strong that nothing—not even light—can escape. To define this notion more precisely, we must specify the region of spacetime to which possible \"escape\" is contemplated. We do so by restricting attention to spacetimes, (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ), which are asymptotically flat—i.e., (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ) becomes nearly Minkowskian \"for all time\" at \"large distances\" from some \"central region\"—and consider whether escape to this asymptotic region is possible. The precise notion of asymptotic flatness which is most useful for for formulating a definition of a black hole is that of \"asymptotic flatness at null infinity\": A spacetime, (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ), is said to be asymptotically flat at null infinity if we can conformally map it into another spacetime ( "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{M}"
+            },
+            {
+              "type": "text",
+              "content": " ,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{g}_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ) such that the image of M has null boundaries,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "j^{+}"
+            },
+            {
+              "type": "text",
+              "content": " and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "j^{-}"
+            },
+            {
+              "type": "text",
+              "content": " , satisfying certain properties. The details of this definition can be found, e.g., in Wald (1984a). However, these details do not play a critical role in the discussion below, so the reader who is unfamiliar with this notion may substitute the vague phrase \"asymptotically large distances at asymptotically late times\" for \" "
+            },
+            {
+              "type": "equation_inline",
+              "content": "j^{+}"
+            },
+            {
+              "type": "text",
+              "content": " .\""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.033,
+            0.809,
+            0.921,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider, now, the family of all observers in the physical spacetime (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ) which escape to arbitrarily large distances at late times, i.e., more precisely, consider the collection of all time-like curves in M which have endpoints on  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "1^{+}"
+            },
+            {
+              "type": "text",
+              "content": " in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{M}"
+            },
+            {
+              "type": "text",
+              "content": " . If the past of these"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.455,
+            0.93,
+            0.509,
+            0.947
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "133"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 149,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.094,
+            0.021,
+            0.141,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "134"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.204,
+            0.02,
+            0.337,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.086,
+            0.058,
+            0.953,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "observers is not the entire spacetime, then a black hole is said to be present. This black hole, 13, is comprised by all events in M which do not lie in the chronological past of of these observers; equivalently, we have"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.433,
+            0.139,
+            0.949,
+            0.159
+          ],
+          "image_path": "images/page_149_equation_3.webp",
+          "content": "\\mathfrak {B} = \\mathrm{M} - \\mathrm{I} ^ {- (\\mathfrak {J} ^ {+})}\\tag{6.1.1}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.087,
+            0.183,
+            0.953,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i.e., "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{B}"
+            },
+            {
+              "type": "text",
+              "content": " is the complement (in M) of the past (in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\mathsf{M}}"
+            },
+            {
+              "type": "text",
+              "content": ") of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{J}^{+}"
+            },
+            {
+              "type": "text",
+              "content": ". The boundary of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{B}"
+            },
+            {
+              "type": "text",
+              "content": " in M is called the (future) event horizon of the black hole. Equivalently, the event horizon is the boundary (within M) of the past (in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\mathsf{M}}"
+            },
+            {
+              "type": "text",
+              "content": ") of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{J}^{+}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.087,
+            0.268,
+            0.954,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The notion of the event horizon of a black hole may be viewed as a specialization of the notion of the horizon associated with any observer or family of observers. Let  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(M, g_{ab})"
+            },
+            {
+              "type": "text",
+              "content": "  be an arbitrary space-time which is time oriented, i.e., a continuous choice of \"future\" vs. \"past\" on each lightcone can be (and has been) made. Let  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": "  be an inex-tendible timelike curve, i.e.,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": "  represents the world line of an observer in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(M, g_{ab})"
+            },
+            {
+              "type": "text",
+              "content": " . We define the future horizon,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " , of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": "  to be the boundary,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I^{-}(\\gamma)"
+            },
+            {
+              "type": "text",
+              "content": " , of the chronological past,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I^{-}(\\gamma)"
+            },
+            {
+              "type": "text",
+              "content": " , of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": " . The past horizon,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{-}"
+            },
+            {
+              "type": "text",
+              "content": " , of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": "  is defined similarly. The definitions of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{-}"
+            },
+            {
+              "type": "text",
+              "content": " can be straightforwardly extended to families of observers: For a family of timelike curves  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\gamma_{\\alpha}\\}"
+            },
+            {
+              "type": "text",
+              "content": " ,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " is defined to be the boundary of the past of the union of the  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": " ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.088,
+            0.519,
+            0.955,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that the notion of the future or past horizon of an observer or family of observers is entirely independent of the notion of a Killing horizon introduced in section 5.2 above. However, there are some important relationships between these logically distinct notions: First, in any spacetime with a bifurcate Killing horizon, let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\gamma_{\\alpha}\\}"
+            },
+            {
+              "type": "text",
+              "content": " denote the family of Killing orbits in region I (see eq. (5.3.1a)) which are timelike. Then the future horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", of these observers includes (and possibly coincides with) "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{A}"
+            },
+            {
+              "type": "text",
+              "content": ", and the past horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{-}"
+            },
+            {
+              "type": "text",
+              "content": ", includes "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{B}"
+            },
+            {
+              "type": "text",
+              "content": ". In particular, in Minkowski spacetime, the family "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\gamma_{\\alpha}\\}"
+            },
+            {
+              "type": "text",
+              "content": " is comprised by uniformly accelerating observers. In this case, the future and past horizons, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{-}"
+            },
+            {
+              "type": "text",
+              "content": ", of any one of these observers coincide with the portions, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{A}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{B}"
+            },
+            {
+              "type": "text",
+              "content": ", respectively, of the bifurcate Killing horizon shown in fig. 5.1 above. A second important relationship between the notions of future and past horizons and Killing horizons was already mentioned in section 5.2 and will be discussed further in the next section: The event horizon of a stationary black hole must be a Killing horizon."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.159,
+            0.878,
+            0.954,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Some crucial properties of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": "  follow directly from its defini-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 150,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.348,
+            0.03,
+            0.81,
+            0.048
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.875,
+            0.032,
+            0.919,
+            0.048
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "135"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.04,
+            0.068,
+            0.7,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tion. We summarize them in the following theorem:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.04,
+            0.11,
+            0.921,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theorem 6.1.1 : The future horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", of any observer or family of observers, is a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(C^{0})"
+            },
+            {
+              "type": "text",
+              "content": " three-dimensional, achronal submanifold. Each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p \\in h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " lies on a future inextendible null geodesic segment, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": ", which is contained entirely in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ". Furthermore, the convergence (defined below) of these null geodesics generating "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " cannot become infinite at any point on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.039,
+            0.257,
+            0.921,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The first two of these properties of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^+"
+            },
+            {
+              "type": "text",
+              "content": " are direct consequences of standard theorems on causal structure (see, e.g., theorems 8.1.3 and 8.1.6 of Wald (1984a)). The possibility—left open by these theorems—that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": " could have a future endpoint on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma"
+            },
+            {
+              "type": "text",
+              "content": " rather than be inex-tendible, is ruled out by the fact that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma \\subset I^{-}(\\gamma)"
+            },
+            {
+              "type": "text",
+              "content": ". The last property of theorem 6.1.1 follows from the fact that the existence of a point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q \\in h^+"
+            },
+            {
+              "type": "text",
+              "content": " at which the convergence of the null generators is infinite would violate the achronality of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^+"
+            },
+            {
+              "type": "text",
+              "content": " (see theorem 9.3.10 of Wald (1984a) and the related discussion)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.039,
+            0.444,
+            0.921,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The definition we have just given of a black hole permits the occurrence of \"naked singularities\", i.e., singularities which form outside of the event horizon and thereby could be visible to—and have influence upon—observers at large distances from the black hole. If naked singularities could be present, very little could be said about the event horizon of a black hole beyond the general results contained in theorem 6.1.1. However, it is widely believed that no such naked singularities will occur in a physically realistic gravitational collapse. As we shall see shortly, if this is the case, then some key additional properties—in particular, the area theorem—will be satisfied by an event horizon."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.038,
+            0.674,
+            0.921,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The conjecture that \"no naked singularities occur\" is known as the \"cosmic censor hypothesis\", and can be formulated in a relatively precise manner as follows:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.038,
+            0.758,
+            0.922,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cosmic Censor Hypothesis: Consider asymptotically flat initial data on a spacelike hypersurface (with compact \"interior region\") for a solution of Einstein's equation with \"suitable\" matter. Then the maximal Cauchy development of these data (i.e., the \"largest\" space-time uniquely determined by these data and Einstein's equation) \"almost always\" is asymptotically flat at null infinity (with the generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "9+"
+            },
+            {
+              "type": "text",
+              "content": " being complete)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 151,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.015,
+            0.132,
+            0.031
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "136"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.196,
+            0.015,
+            0.329,
+            0.032
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.077,
+            0.052,
+            0.946,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The terms \"suitable\" and \"almost always\" appearing in this formulation of the cosmic censor hypothesis require some further explanation. Two obvious necessary conditions on matter for it to be \"suitable\" are that it be governed by deterministic (i.e., hyperbolic) differential equations and that it have locally positive energy density (more precisely, that its stress-energy tensor obey the dominant energy condition). However, perfect fluids with certain equations of state (such as \"dust\") obey both of these conditions, and yet are known to yield solutions with naked singularities. The naked singularities occurring in these solutions are generally viewed as resulting from the fluid matter not being a \"suitable\" model for the fundamental matter fields occurring in nature, rather than as an indication of the failure of cosmic censorship. A possible additional requirement on matter fields for them to be \"suitable\" is that when their differential equations are evolved on a fixed, nonsingular, globally hyperbolic spacetime (such as Minkowski spacetime), one always obtains globally nonsingular solutions. Consequently, any singularities occurring in the Einstein-matter system necessarily would be attributable to gravitational effects. The types of perfect fluid matter which are known to yield examples with naked singularites do not satisfy this additional requirement."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.078,
+            0.496,
+            0.946,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The \"almost always\" condition was inserted in the above formulation because it would not be fatal to the physical content of the conjecture if some counterexamples exist, provided that the initial data required for these counterexamples is so special (i.e., a \"set of measure zero\") that it would be physically impossible to achieve. Indeed, the types of fluid counterexamples mentioned above may be of this character, so even if one wished to include fluids as \"suitable\" matter, it is possible that no physically achievable counterexamples could be constructed with fluids. The examples of spherically symmetric Einstein-scalar-field solutions with naked singularities recently found by Christodoulou (1994) are known to be of a \"non-generic\" character."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.079,
+            0.749,
+            0.948,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the more than twenty years since the cosmic censor conjecture was first posed, little progress has been made toward obtaining a direct, general proof of it. However, most (but not all) researchers have been convinced of its validity by some partial results, the failure of some proposed counterexamples, and the remarkable consistency of the picture of gravitational collapse to which it leads. A good example of this internal consistency can be found in our"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 152,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.348,
+            0.024,
+            0.812,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.876,
+            0.026,
+            0.921,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "137"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.038,
+            0.062,
+            0.921,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "discussion of the \"first law\" given in section 6.2 below. Further discussion of the evidence both for and against the validity of the cosmic censor hypothesis can be found in Wald (1993b)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.038,
+            0.125,
+            0.923,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Let (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ) be an asymptotically flat solution of Einstein's equation with \"suitable\" matter, which contains an asymptotically flat slice  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  with compact \"interior region\", and is such that M contains the maximal Cauchy development of data on  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " . Then, if the cosmic censor hypothesis is valid, generically, M will be asymptotically flat at  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", and the domain of dependence,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(\\Sigma)"
+            },
+            {
+              "type": "text",
+              "content": ", of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  in M (see eq. (4.1.3)) will include all events to the future of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  which are \"visible\" from infinity i.e., it will include  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I^{+}(\\Sigma)\\cap I^{-}(\\mathfrak{J}^{+})"
+            },
+            {
+              "type": "text",
+              "content": ". This means that, generically, phenomena in the entire region exterior to any black hole, B, that may form is \"predictable\" from  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  in the sense of theorem 4.1.2. It does not follow (even if the above formulation of cosmic censorship holds) that any events in B itself need be contained in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(\\Sigma)"
+            },
+            {
+              "type": "text",
+              "content": ". However, the requirement that the event horizon,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", of B be contained in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(\\Sigma)"
+            },
+            {
+              "type": "text",
+              "content": "  would involve only a modest strengthening of the above formulation of the cosmic censor hypothesis. If, in addition to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[I^{+}(\\Sigma)\\cap I^{-}(\\mathfrak{J}^{+})]\\subset D(\\Sigma)"
+            },
+            {
+              "type": "text",
+              "content": ", we have  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}\\subset D(\\Sigma)"
+            },
+            {
+              "type": "text",
+              "content": ", then B is said to be predictable. In other words, an asymptotically flat spacetime (M,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " ) is said to contain a predictable black hole if there exists a globally hyperbolic region  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "O\\subset M"
+            },
+            {
+              "type": "text",
+              "content": "  which contains both the region exterior to the black hole and the event horizon of the black hole."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.542,
+            0.923,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The area theorem holds for the event horizon of a predictable black hole. In order to prove it, we need to develop some simple properties of a family of null geodesics which generate a null hypersurface, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{N}"
+            },
+            {
+              "type": "text",
+              "content": ", such as an event horizon. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda"
+            },
+            {
+              "type": "text",
+              "content": " denote an affine parametrization of the null geodesic generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{N}"
+            },
+            {
+              "type": "text",
+              "content": ", and let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k^a"
+            },
+            {
+              "type": "text",
+              "content": " denote their tangents with respect to this parametrization. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": " be a null geodesic generator of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{N}"
+            },
+            {
+              "type": "text",
+              "content": ", and let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p \\in \\alpha"
+            },
+            {
+              "type": "text",
+              "content": ". The expansion, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": ", of the null geodesic generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{N}"
+            },
+            {
+              "type": "text",
+              "content": " at a point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p"
+            },
+            {
+              "type": "text",
+              "content": " is defined by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta = \\nabla_a k^a"
+            },
+            {
+              "type": "text",
+              "content": ". Equivalently, consider an infinitesimal cross-sectional area element of area A at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p"
+            },
+            {
+              "type": "text",
+              "content": " and carry this area element (i.e., Lie transport it) along the null geodesic generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{N}"
+            },
+            {
+              "type": "text",
+              "content": ". Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": " is given by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.42,
+            0.791,
+            0.918,
+            0.829
+          ],
+          "image_path": "images/page_152_equation_5.webp",
+          "content": "\\theta = \\frac {1}{A} \\frac {d A}{d \\lambda}\\tag{6.1.2}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.037,
+            0.854,
+            0.922,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i.e.,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": "  measures the local rate of change of cross-sectional area as one moves up the geodesics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 153,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.088,
+            0.019,
+            0.135,
+            0.035
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "138"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.199,
+            0.018,
+            0.331,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.08,
+            0.056,
+            0.946,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The geodesic deviation equation governs the rate of change of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": ". Using it, we obtain the Raychauduri equation (see, e.g., Wald (1984a)),"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.327,
+            0.14,
+            0.943,
+            0.179
+          ],
+          "image_path": "images/page_153_equation_3.webp",
+          "content": "\\frac {\\mathrm{d} \\theta}{\\mathrm{d} \\lambda} = - \\frac {1}{2} \\theta^ {2} - \\sigma_ {a b} \\sigma^ {a b} - R _ {a b} k ^ {a} k ^ {b}\\tag{6.1.3}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.203,
+            0.946,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " denotes the shear of the geodesics and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " is the Ricci curvature of the spacetime. Now, if Einstein's equation holds with the stress-energy tensor "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T_{ab}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying the null energy condition "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T_{ab} k^{ak^b} \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": ", we obtain "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{ab} k^{ak^b} \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": " and, hence,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.434,
+            0.307,
+            0.943,
+            0.346
+          ],
+          "image_path": "images/page_153_equation_5.webp",
+          "content": "\\frac {d \\theta}{d \\lambda} \\leq - \\frac {1}{2} \\theta^ {2}\\tag{6.1.4}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.083,
+            0.371,
+            0.587,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "from which it immediately follows that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.4,
+            0.411,
+            0.943,
+            0.442
+          ],
+          "image_path": "images/page_153_equation_7.webp",
+          "content": "\\theta^ {- 1} (\\lambda) \\geq \\theta_ {0} ^ {- 1} + \\frac {1}{2} \\lambda\\tag{6.1.5}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.083,
+            0.464,
+            0.947,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta_0"
+            },
+            {
+              "type": "text",
+              "content": " denotes the initial value of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta_0 < 0"
+            },
+            {
+              "type": "text",
+              "content": " (i.e., the geodesics initially are converging) we find that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta(\\lambda_1) = -\\infty"
+            },
+            {
+              "type": "text",
+              "content": " (i.e., the convergence is infinite) at some "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda_1 \\leq 2 / |\\theta_0|"
+            },
+            {
+              "type": "text",
+              "content": " provided, of course, that the geodesic "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": " can be extended that far."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.083,
+            0.55,
+            0.946,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The machinery now is in place to state and prove the area theorem:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.612,
+            0.948,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theorem 6.1.2 (Area theorem): For a predictable black hole satisfying "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{ab}k^ak^b \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": " for all null "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k^a"
+            },
+            {
+              "type": "text",
+              "content": ", the surface area of the future event horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^+"
+            },
+            {
+              "type": "text",
+              "content": ", never decreases with time."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.083,
+            0.676,
+            0.951,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof : We show, first, that we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": " everywhere on the event horizon "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " of a predictable black hole, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{B}"
+            },
+            {
+              "type": "text",
+              "content": ". If the null generators of the horizon were assumed to be geodesically complete (as in the original proof of Hawking (1971)), this conclusion actually would follow immediately from the above result together with the fact that, by theorem 6.1.1 above, we cannot have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta = -\\infty"
+            },
+            {
+              "type": "text",
+              "content": " at any point of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ". However, for a predictable black hole, it is not necessary to assume completeness of the generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " (Hawking and Ellis 1973): If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta < 0"
+            },
+            {
+              "type": "text",
+              "content": " at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p \\in h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", we could deform a two-dimensional cross-section, S, of the horizon outward in a small neighborhood of p, keeping the expansion of the orthogonal null geodesics negative. Let S' denote"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 154,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.348,
+            0.029,
+            0.81,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.874,
+            0.03,
+            0.918,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "139"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.039,
+            0.067,
+            0.92,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "this deformed cross-section. Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{I}^{+}\\cap\\mathrm{I}^{+}(\\mathrm{S}^{\\prime})"
+            },
+            {
+              "type": "text",
+              "content": " is nonempty, and global hyperbolicity implies that any point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q\\in\\mathfrak{I}^{+}\\cap\\dot{\\mathrm{I}}^{+}(\\mathrm{S}^{\\prime})"
+            },
+            {
+              "type": "text",
+              "content": " must be connected to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{S}^{\\prime}"
+            },
+            {
+              "type": "text",
+              "content": " by a null geodesic, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": ", which lies in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\dot{\\mathrm{I}}^{+}(\\mathrm{S}^{\\prime})"
+            },
+            {
+              "type": "text",
+              "content": " (see theorem 8.3.11 of Wald (1984a)). Furthermore, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": " is orthogonal to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{S}^{\\prime}"
+            },
+            {
+              "type": "text",
+              "content": " and is future complete, so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta=-\\infty"
+            },
+            {
+              "type": "text",
+              "content": " at some point of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": " for the congruence of null geodesics orthogonal to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{S}^{\\prime}"
+            },
+            {
+              "type": "text",
+              "content": ". Application of theorem 6.1.1 to the \"deformed horizon\"—i.e., the horizon associated with the family of observers who have endpoints on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{I}^{+}\\cap\\dot{\\mathrm{I}}^{+}(\\mathrm{S}^{\\prime})"
+            },
+            {
+              "type": "text",
+              "content": "—then yields a contradiction. Note that this argument requires global hyperbolicity of only the region exterior to the black hole. Note also that the same argument shows that if the region exterior to a black hole is globally hyperbolic, then any trapped surface must be entirely contained within the black hole. (Here, a trapped surface is a compact, two-dimensional, spacelike submanifold having the property that both sets of orthogonal null geodesics (i.e., \"ingoing\" and \"outgoing\") have negative expansion, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta<0"
+            },
+            {
+              "type": "text",
+              "content": ".)"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.038,
+            0.4,
+            0.921,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": ", the cross-sectional area of the horizon locally increases as one moves up the generators of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ". By theorem 6.1.1, these generators cannot leave "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " (although new generators can join "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": "). Nevertheless, one has to worry about the possibility that these null geodesic generators might not reach a sufficiently late time slice "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " (e.g., they might terminate on a singularity on the horizon), thus causing the area of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+} \\cap \\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " to be smaller than the initial area. However, this possibility cannot occur for a predictable black hole, wherein the event horizon as well as the exterior region is contained in a globally hyperbolic region, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{O}"
+            },
+            {
+              "type": "text",
+              "content": ", of M. Namely, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " is a Cauchy surface for this region, then by a standard theorem (see theorem 8.3.7 of Wald (1984a)) every null geodesic in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{O}"
+            },
+            {
+              "type": "text",
+              "content": " must intersect "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{1}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{2}"
+            },
+            {
+              "type": "text",
+              "content": " are Cauchy surfaces with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{2} \\subset I^{+}(\\Sigma_{1})"
+            },
+            {
+              "type": "text",
+              "content": ", every generator of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{1}"
+            },
+            {
+              "type": "text",
+              "content": " must reach "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{2}"
+            },
+            {
+              "type": "text",
+              "content": ". Thus the area of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+} \\cap \\Sigma_{2}"
+            },
+            {
+              "type": "text",
+              "content": " must be at least as large as the area of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+} \\cap \\Sigma_{1}"
+            },
+            {
+              "type": "text",
+              "content": ", as we desired to show. "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\square"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.039,
+            0.734,
+            0.595,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.2 The Laws of Black Hole Mechanics"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.037,
+            0.765,
+            0.922,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The statement of the area theorem bears a superficial resemblance to the statement of the second law of thermodynamics in that both results assert that a certain quantity never decreases with time. In this section, we shall show that other laws of black hole mechanics bear a striking mathematical similarity to the laws of thermodynamics."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.11,
+            0.891,
+            0.92,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We begin by recalling the following result due to Hawking (see"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 155,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.091,
+            0.022,
+            0.138,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "140"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.201,
+            0.022,
+            0.333,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.059,
+            0.949,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "proposition 9.3.6 of Hawking and Ellis (1973): Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(M, g_{ab})"
+            },
+            {
+              "type": "text",
+              "content": " be an asymptotically flat spacetime which is stationary, i.e., there exists a one-parameter group of isometries whose Killing field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " is time-like near infinity. Suppose, further, that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(M, g_{ab})"
+            },
+            {
+              "type": "text",
+              "content": " is a solution of Einstein's equation with matter satisfying suitable hyperbolic equations, and that the metric and matter fields are analytic. (Analyticity of the metric and matter fields in the region where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " is timelike follows as a consequence of the ellipticity of the stationary field equations, but it is an additional assumption elsewhere.) Then the event horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", of any black hole, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{B}"
+            },
+            {
+              "type": "text",
+              "content": ", in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(M, g_{ab})"
+            },
+            {
+              "type": "text",
+              "content": " is a Killing horizon, i.e., there exists a Killing field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " (not necessarily coinciding with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ") which is normal to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.313,
+            0.949,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " must be invariant (i.e., mapped into itself) under the stationary isometries, it is obvious that the stationary Killing field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " must be tangent to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ". The above result states that if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " fails to be normal to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", then there exists an additional Killing field, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ", which is. Furthermore, in this case where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a} \\neq \\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ", it can be shown that a linear combination, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varphi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ", of these two Killing fields, can be chosen so that the orbits of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varphi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " are closed. Thus, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a} \\neq \\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ", then (M, g_{ab}) is axisymmetric as well as stationary. For a stationary black hole, we define the angular velocity of the horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": ", by,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.428,
+            0.523,
+            0.945,
+            0.544
+          ],
+          "image_path": "images/page_155_equation_4.webp",
+          "content": "\\chi^ {a} = \\xi^ {a} + \\Omega \\varphi^ {a}\\tag{6.2.1}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.085,
+            0.567,
+            0.948,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varphi^{\\mathrm{a}}"
+            },
+            {
+              "type": "text",
+              "content": " is normalized by requiring that the closed orbits have period "
+            },
+            {
+              "type": "equation_inline",
+              "content": "2\\pi"
+            },
+            {
+              "type": "text",
+              "content": ", and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{\\mathrm{a}}"
+            },
+            {
+              "type": "text",
+              "content": " is normalized by requiring "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{\\mathrm{a}}\\xi_{\\mathrm{a}} \\to -1"
+            },
+            {
+              "type": "text",
+              "content": " at infinity."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.084,
+            0.609,
+            0.953,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The above result does not put any restriction on the type of Killing horizon that may occur, e.g., it does not imply that the event horizon of a stationary black hole must comprise a portion of a bifurcate Killing horizon (see section 5.2). However, it can be shown by a rather lengthy calculation (Bardeen et al. 1973) that if Einstein's equation holds with matter satisfying the dominant energy condition, then the surface gravity, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa"
+            },
+            {
+              "type": "text",
+              "content": ", (defined by eq. (5.2.4) above) of any (connected) Killing horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h"
+            },
+            {
+              "type": "text",
+              "content": ", must be constant over the horizon. However, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa"
+            },
+            {
+              "type": "text",
+              "content": " is constant and nonzero over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h"
+            },
+            {
+              "type": "text",
+              "content": ", then it can be shown (Racz and Wald 1992) that one always can locally extend, if necessary, a neighborhood of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h"
+            },
+            {
+              "type": "text",
+              "content": " so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h"
+            },
+            {
+              "type": "text",
+              "content": " comprises a portion of a bifurcate Killing horizon (although existence of a global extension with this property was not proven). This indicates that the only physically relevant types of Killing horizons—i.e., the only Killing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 156,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.346,
+            0.03,
+            0.81,
+            0.048
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.874,
+            0.032,
+            0.917,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "141"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.034,
+            0.069,
+            0.921,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "horizons that occur in solutions of Einstein's equation with matter satisfying the dominant energy condition—are bifurcate Killing horizons and \"degenerate horizons\" (defined as those for which "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa = 0"
+            },
+            {
+              "type": "text",
+              "content": "). In particular, except in the degenerate case, the event horizon, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": ", of a stationary black hole should always correspond to the portion, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{A}"
+            },
+            {
+              "type": "text",
+              "content": ", of a bifurcate Killing horizon. This is indeed the case for all the known black hole solutions. In particular, the charged Kerr solutions with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q^{2} + (J/M)^{2} \\leq M^{2}"
+            },
+            {
+              "type": "text",
+              "content": " comprise all the known stationary black hole solutions of the Einstein-Maxwell equations. The horizons of the charged Kerr black holes with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q^{2} + (J/M)^{2} < M^{2}"
+            },
+            {
+              "type": "text",
+              "content": " correspond to the bifurcate case (and have been proven to be the only solutions with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa \\neq 0"
+            },
+            {
+              "type": "text",
+              "content": "), whereas the horizons of the \"extreme\" charged Kerr black holes satisfying "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q^{2} + (J/M)^{2} = M^{2}"
+            },
+            {
+              "type": "text",
+              "content": " correspond to the degenerate case."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.034,
+            0.34,
+            0.92,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We turn, now to the derivation of the \"first law\" of black hole mechanics. Actually, there are two logically independent versions of this law, which I will refer to as the \"physical process version\" and the \"equilibrium state version.\""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.034,
+            0.423,
+            0.921,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the \"physical process version,\" we start with a stationary black hole and alter it by some (infinitesimal) physical process. We assume that the black hole is not destroyed by this process and that it \"settles down\" to a new stationary final state. We then relate its change in area to the changes in the other parameters describing the black hole."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.033,
+            0.548,
+            0.921,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For simplicity, we treat the case of a vacuum black hole which is altered by dumping in a small amount of matter represented by stress energy "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T_{\\mathrm{ab}}"
+            },
+            {
+              "type": "text",
+              "content": ". Then, to first order in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T_{\\mathrm{ab}}"
+            },
+            {
+              "type": "text",
+              "content": ", we can neglect the change in the black hole geometry when computing the resulting changes in mass, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta M"
+            },
+            {
+              "type": "text",
+              "content": ", and angular momentum, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta J"
+            },
+            {
+              "type": "text",
+              "content": ", of the black hole. Thus, we obtain"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.308,
+            0.691,
+            0.916,
+            0.725
+          ],
+          "image_path": "images/page_156_equation_6.webp",
+          "content": "\\Delta M = \\int_ {0} ^ {\\infty} d V \\int d ^ {2} S \\Delta T _ {a b} \\xi^ {a} k ^ {b}\\tag{6.2.2}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.298,
+            0.744,
+            0.916,
+            0.778
+          ],
+          "image_path": "images/page_156_equation_7.webp",
+          "content": "\\Delta J = - \\int_ {0} ^ {\\infty} d V \\int d ^ {2} S \\Delta T _ {a b} \\varphi^ {a} k ^ {b}\\tag{6.2.3}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.032,
+            0.801,
+            0.921,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where we have chosen to parametrize the null geodesics (with tangent  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k^{a}"
+            },
+            {
+              "type": "text",
+              "content": " ) on the horizon by affine parameter, V, and the second integral in these expressions is over the cross-section, S, of the horizon corresponding to the \"time\" V. [Note that the product  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k^{b}dV"
+            },
+            {
+              "type": "text",
+              "content": "  is parametrization-independent. Note also that the range of integration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 157,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.088,
+            0.004,
+            0.136,
+            0.021
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "142"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.199,
+            0.003,
+            0.333,
+            0.021
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.08,
+            0.041,
+            0.949,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "from 0 to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\infty"
+            },
+            {
+              "type": "text",
+              "content": " for V corresponds to the range "
+            },
+            {
+              "type": "equation_inline",
+              "content": "-\\infty"
+            },
+            {
+              "type": "text",
+              "content": " to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "+\\infty"
+            },
+            {
+              "type": "text",
+              "content": " of Killing parameter v (see eq. (5.2.10)).] On the other hand, the change in area is governed by the Raychaudhuri equation (6.1.3) applied to the exact horizon. To first order in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T_{ab}"
+            },
+            {
+              "type": "text",
+              "content": ", the quadratic terms "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta^2"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma_{ab} \\sigma^{ab}"
+            },
+            {
+              "type": "text",
+              "content": " can be neglected. Hence, using Einstein's equation, we obtain,"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.399,
+            0.167,
+            0.945,
+            0.206
+          ],
+          "image_path": "images/page_157_equation_3.webp",
+          "content": "\\frac {\\mathrm{d} \\theta}{\\mathrm{dV}} = - 8 \\pi \\Delta T _ {a b} k ^ {a} k ^ {b}\\tag{6.2.4}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.229,
+            0.949,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When integrating the right side of this equation over the horizon, the change in the black hole geometry may be neglected. Thus, on the right side of eq. (6.2.4), we may substitute for  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k^{a}"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.329,
+            0.311,
+            0.945,
+            0.39
+          ],
+          "image_path": "images/page_157_equation_5.webp",
+          "content": "\\begin{array}{r l} k ^ {a} & = (\\partial / \\partial V) ^ {a} = \\frac {1}{\\kappa V} (\\partial / \\partial v) ^ {a} = \\frac {1}{\\kappa V} \\chi^ {a} \\\\ & = \\frac {1}{\\kappa V} (\\xi^ {a} + \\Omega \\varphi^ {a}) \\end{array}\\tag{6.2.5}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.083,
+            0.414,
+            0.949,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hence, multiplying both sides of eq. (6.2.4) by κV and integrating over the horizon, we obtain (Hawking and Hartle 1972)"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.234,
+            0.476,
+            0.946,
+            0.537
+          ],
+          "image_path": "images/page_157_equation_7.webp",
+          "content": "\\begin{array}{r l} \\kappa \\int_ {0} ^ {\\infty} d V \\int d ^ {2} S V \\frac {d \\theta}{d V} & = - 8 \\pi \\int_ {0} ^ {\\infty} d V \\int d ^ {2} S \\Delta T _ {a b} (\\xi^ {a} + \\Omega \\varphi^ {a}) k ^ {b} \\\\ & = - 8 \\pi (\\Delta M - \\Omega \\Delta J) \\end{array}\\tag{6.2.6}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.084,
+            0.559,
+            0.949,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The left side of this equation can be evaluated by integration by parts,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.243,
+            0.622,
+            0.946,
+            0.659
+          ],
+          "image_path": "images/page_157_equation_9.webp",
+          "content": "\\int \\mathrm{d} ^ {2} S \\left(\\int_ {0} ^ {\\infty} V \\frac {\\mathrm{d} \\theta}{\\mathrm{d} V} \\mathrm{d} V\\right) = \\int \\mathrm{d} ^ {2} S (\\theta V) \\mid_ {0} ^ {\\infty} - \\int \\mathrm{d} ^ {2} S \\int_ {0} ^ {\\infty} \\theta \\mathrm{d} V\\tag{6.2.7}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.083,
+            0.681,
+            0.951,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By eq. (6.1.2), the second term on the right side is just minus the change in area of the black hole. On the other hand, the first term vanishes since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V = 0"
+            },
+            {
+              "type": "text",
+              "content": " at the lower limit and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\theta"
+            },
+            {
+              "type": "text",
+              "content": " must vanish faster than "
+            },
+            {
+              "type": "equation_inline",
+              "content": "1/V"
+            },
+            {
+              "type": "text",
+              "content": " as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V \\to \\infty"
+            },
+            {
+              "type": "text",
+              "content": " if the black hole settles down to a stationary final state with finite area. Thus, we obtain"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.386,
+            0.808,
+            0.947,
+            0.829
+          ],
+          "image_path": "images/page_157_equation_11.webp",
+          "content": "\\kappa \\Delta A = 8 \\pi (\\Delta M - \\Omega \\Delta J)\\tag{6.2.8}"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.085,
+            0.852,
+            0.952,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "which is the desired \"physical process\" version of the first law. Note that eq. (6.2.8) together with the equality of the second and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 158,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.34,
+            0.011,
+            0.805,
+            0.029
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.87,
+            0.012,
+            0.915,
+            0.028
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "143"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.029,
+            0.049,
+            0.913,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "third terms in eq. (6.2.6) shows that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta A \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": " provided that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T_{ab} k^{a}k^{b} \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": ", in accordance with the area theorem."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.029,
+            0.091,
+            0.916,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The \"equilibrium state\" version of the first law simply compares the areas of two infinitesimally nearby stationary black hole solutions to Einstein's equation. The original derivation that eq.(6.2.8) holds for nearby stationary solutions involved a rather lengthy calculation (Bardeen et al. 1973). However, it turns out that eq. (6.2.8) can be derived in a very simple, direct, and general manner from the Hamiltonian or Lagrangian formulations of general relativity (Sudarsky and Wald 1992, Wald 1993a,c, Iyer and Wald 1994). We now shall outline the derivation of the equilibrium state version of the first law for general relativity using the Hamiltonian formulation, and then shall briefly sketch how the first law may be derived for an arbitrary diffeomorphism invariant theory of gravity obtained from a Lagrangian."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.029,
+            0.362,
+            0.916,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is well known that general relativity can be given a Hamiltonian formulation (see e.g., Appendix E of Wald (1984a)). A point in the phase space of general relativity corresponds to the specification of the fields "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(h_{ij},\\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": " on a three dimensional manifold "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": ". Here "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{ij}"
+            },
+            {
+              "type": "text",
+              "content": " is a Riemannian metric on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " and its canonically conjugate momentum is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(1 / 16\\pi)\\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " is related to the extrinsic curvature, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K_{ij}"
+            },
+            {
+              "type": "text",
+              "content": ", of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " in the spacetime obtained by evolving this initial data by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.348,
+            0.526,
+            0.912,
+            0.549
+          ],
+          "image_path": "images/page_158_equation_5.webp",
+          "content": "\\pi^ {i j} = \\sqrt {h} (K ^ {i j} - h ^ {i j} K)\\tag{6.2.9}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.029,
+            0.572,
+            0.917,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(The letters \"i,j,k,...\" are used here for \"spatial indices\", i.e., abstract indices of tensors on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "; as elsewhere in this book, the letters \"a,b,c,...\" are used for \"spacetime indices\", i.e., abstract indices of tensors on M.) As also is well known, constraints are present in general relativity. In the vacuum case, the allowed initial data are restricted to the constraint submanifold in phase space defined by the vanishing at each point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x \\in \\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " of the quantities,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.23,
+            0.739,
+            0.912,
+            0.774
+          ],
+          "image_path": "images/page_158_equation_7.webp",
+          "content": "0 = \\mathfrak {G} _ {0} = \\frac {1}{1 6 \\pi} \\sqrt {h} \\left\\{- (3) R + \\frac {1}{h} \\left[ \\pi^ {i j} \\pi_ {i j} - \\frac {1}{2} \\pi^ {2} \\right] \\right\\}\\tag{6.2.10}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.303,
+            0.794,
+            0.912,
+            0.825
+          ],
+          "image_path": "images/page_158_equation_8.webp",
+          "content": "0 = \\mathfrak {C} _ {i} = - \\frac {1}{8 \\pi} \\sqrt {h} D _ {j} \\left(\\pi_ {i} ^ {j} / \\sqrt {h}\\right)\\tag{6.2.11}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.029,
+            0.848,
+            0.916,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D_{i}"
+            },
+            {
+              "type": "text",
+              "content": " denotes the derivative operator on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " compatible with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{ij}"
+            },
+            {
+              "type": "text",
+              "content": " and (3)R denotes the scalar curvature of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{ij}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 159,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.095,
+            0.01,
+            0.142,
+            0.027
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "144"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.206,
+            0.009,
+            0.34,
+            0.027
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.086,
+            0.047,
+            0.953,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The ADM Hamiltonian, H, for general relativity has the \"pure constraint\" form,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.44,
+            0.086,
+            0.95,
+            0.115
+          ],
+          "image_path": "images/page_159_equation_3.webp",
+          "content": "\\mathrm{H} = \\int_ {\\Sigma} \\mathrm{NaC} _ {\\mathrm{a}}\\tag{6.2.12}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.086,
+            0.139,
+            0.955,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  is to be viewed as a nondynamical variable, which may be prescribed arbitrarily. In the spacetime obtained by solving Hamilton's equations,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  has the interpretation of being the time evolution vector field, i.e., its projection normal to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  yields the lapse function, N, and its projection into  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  yields the shift vector,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{i}"
+            },
+            {
+              "type": "text",
+              "content": " . This \"pure constraint\" form of H is not special to the vacuum Einstein equations; any diffeomorphism invariant theory which can be given a Hamiltonian formulation always has a Hamiltonian of this general form (see the Appendix of Lee and Wald (1990) and Iyer and Wald (1994))."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.088,
+            0.349,
+            0.955,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now, let  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(h_{ij}, \\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": "  be any initial data satisfying the constraints (6.2.10)-(6.2.11). Choose any time evolution vector field  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  on  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": " . Let  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\delta h_{ij}, \\delta\\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": "  be an arbitrary perturbation of these data (not necessarily satisfying the linearized constraints). Then the variation of eq. (6.2.12) yields an equation of the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.246,
+            0.47,
+            0.95,
+            0.501
+          ],
+          "image_path": "images/page_159_equation_6.webp",
+          "content": "\\delta H = \\int_ {\\Sigma} \\left[ \\wp^ {i j} \\delta h _ {i j} + q _ {i j} \\delta \\pi^ {i j} \\right] +\" \\text {surface terms}\"\\tag{6.2.13}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.088,
+            0.524,
+            0.956,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the \"surface terms\" arise from the integrations by parts needed to remove the spatial derivatives from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta h_{ij}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta \\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": ". The statement that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "H"
+            },
+            {
+              "type": "text",
+              "content": " is a Hamiltonian for general relativity means precisely that the coefficient, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{P}^{ij}"
+            },
+            {
+              "type": "text",
+              "content": ", of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta h_{ij}"
+            },
+            {
+              "type": "text",
+              "content": " equals minus the \"time derivative\" (i.e., the Lie derivative with respect to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^a"
+            },
+            {
+              "type": "text",
+              "content": ") of the canonical momentum "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(1/16\\pi)\\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " in the solution to Einstein's equations arising from the initial data "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(h_{ij}, \\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": ", and that the coefficient, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "16\\pi q_{ij}"
+            },
+            {
+              "type": "text",
+              "content": ", of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(1/16\\pi)\\delta \\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " equals the time derivative of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h_{ab}"
+            },
+            {
+              "type": "text",
+              "content": ". Explicit formulas for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{P}^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q_{ij}"
+            },
+            {
+              "type": "text",
+              "content": " can be found, e.g., in Appendix E of Wald (1984a)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.088,
+            0.735,
+            0.958,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now, consider a stationary black hole with bifurcate Killing horizon. Choose an asymptotically flat hypersurface, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": ", which intersects the bifurcation surface, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": ", of the horizon, and let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(h_{ij}, \\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": " be the initial data which are induced on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": ". Choose the Killing field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^a"
+            },
+            {
+              "type": "text",
+              "content": ", eq. (6.2.1), which is normal to the horizon (and thus vanishes at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": ") as the time evolution vector field, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^a"
+            },
+            {
+              "type": "text",
+              "content": ". Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\delta h_{ij}, \\delta \\pi^{ij})"
+            },
+            {
+              "type": "text",
+              "content": " be any smooth perturbation of these data which is asymptotically flat and satis-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 160,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.333,
+            0.018,
+            0.796,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.859,
+            0.02,
+            0.904,
+            0.035
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "145"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.024,
+            0.056,
+            0.904,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "fies the linearized constraints (i.e., "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta\\mathfrak{C}_{\\mathrm{a}} = 0"
+            },
+            {
+              "type": "text",
+              "content": "). Then it follows immediately from eq. (6.2.12) that for this perturbation, we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta H = 0"
+            },
+            {
+              "type": "text",
+              "content": ". On the other hand, the fact that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{\\mathrm{a}}"
+            },
+            {
+              "type": "text",
+              "content": " is a Killing field of the background solution implies that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{P}^{ij} = \\mathcal{Q}_{ij} = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Consequently, eq. (6.2.13) yields the result that"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.325,
+            0.158,
+            0.9,
+            0.179
+          ],
+          "image_path": "images/page_160_equation_3.webp",
+          "content": "\" \\text {surface terms}\" = 0\\tag{6.2.14}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.025,
+            0.201,
+            0.905,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These surface terms are readily evaluated. Since  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a} = \\chi^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  approaches a linear combination of a time translation and rotation at infinity (see eq. (6.2.1)), the surface term from infinity is directly related to the changes,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta M"
+            },
+            {
+              "type": "text",
+              "content": "  and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta J"
+            },
+            {
+              "type": "text",
+              "content": " , in the mass and angular momentum (\"as measured at infinity\") produced by the perturbation ( "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta h_{ij}, \\delta\\pi^{ij}"
+            },
+            {
+              "type": "text",
+              "content": " ). On the other hand, the surface term from  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": "  is readily evaluated to be proportional to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa"
+            },
+            {
+              "type": "text",
+              "content": "  times the change,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta A"
+            },
+            {
+              "type": "text",
+              "content": " , in the area of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": "  produced by the perturbation (see Sudarsky and Wald (1992)). Consequently, eq. (6.2.14) takes the explicit form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.332,
+            0.407,
+            0.901,
+            0.439
+          ],
+          "image_path": "images/page_160_equation_5.webp",
+          "content": "\\frac {1}{8 \\pi} \\kappa \\Delta \\mathsf {A} = \\Delta \\mathsf {M} - \\Omega \\Delta \\mathsf {J}\\tag{6.2.15}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.024,
+            0.461,
+            0.905,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "which is our desired \"equilibrium state\" version of the first law. Note that our derivation shows that eq. (6.2.15) actually holds for any (nonsingular, asymptotically flat) perturbation satisfying the constraints, i.e., the perturbation may be nonstationary. Note also that this derivation admits a straight-forward generalization to the case where matter fields are present, provided only that the combined Einstein-matter system can be given a Hamiltonian formulation (see Sudarsky and Wald (1992) for the case of the Einstein-Yang-Mills system)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.024,
+            0.649,
+            0.907,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Indeed, much more generally, the basic form of eq. (6.2.15) can be shown to hold in an arbitrary diffeomorphism invariant theory of gravity (with arbitrary matter fields) derived from a Lagrangian (Wald 1993c, Iyer and Wald 1994). In this approach, one starts from a Lagrangian of the general form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.224,
+            0.772,
+            0.901,
+            0.794
+          ],
+          "image_path": "images/page_160_equation_8.webp",
+          "content": "L = L (g _ {a b}, R _ {a b c d}, \\nabla_ {e} R _ {a b c d}, \\dots ; \\psi , \\nabla_ {a} \\psi , \\dots)\\tag{6.2.16}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.022,
+            0.816,
+            0.907,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "in an n-dimensional spacetime, where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": "  denotes the collection of matter fields present in the theory. For each vector field  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  on spacetime, one defines a Noether current, (most conveniently viewed as an (n-1)-form, j) associated with the local symmetry correspond-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 161,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.104,
+            0.013,
+            0.152,
+            0.029
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "146"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.216,
+            0.012,
+            0.348,
+            0.03
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.051,
+            0.964,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ing to the infinitesimal diffeomorphism generated by  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N^{a}"
+            },
+            {
+              "type": "text",
+              "content": " . When the equations of motion hold, the Noether current can be derived from a potential, i.e., we have j = dQ for an (n-2)-form, Q, referred to as the Noether charge. Integration over the hypersurface  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma"
+            },
+            {
+              "type": "text",
+              "content": "  of the preceding paragraph of a general identity involving the variation of the Noether current then yields an equation of the general form (6.2.15), with the left side replaced by the variation,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta\\int_{\\sigma}Q"
+            },
+            {
+              "type": "text",
+              "content": " , of the Noether charge associated the Killing field  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a}"
+            },
+            {
+              "type": "text",
+              "content": "  integrated over the bifurcation surface  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": "  (Wald, 1993c). Further analysis (Iyer and Wald 1994) shows that"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.423,
+            0.263,
+            0.959,
+            0.299
+          ],
+          "image_path": "images/page_161_equation_3.webp",
+          "content": "\\Delta \\int_ {\\sigma} \\mathbf {Q} = \\frac {\\kappa}{2 \\pi} \\Delta S\\tag{6.2.17}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.324,
+            0.349,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where S is given by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.381,
+            0.362,
+            0.958,
+            0.391
+          ],
+          "image_path": "images/page_161_equation_5.webp",
+          "content": "S = - 2 \\pi \\int_ {\\sigma} E ^ {a b c d} n _ {a b} n _ {c d}\\tag{6.2.18}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.097,
+            0.416,
+            0.96,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n_{ab}"
+            },
+            {
+              "type": "text",
+              "content": "  denotes the binormal to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": " , and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E^{abcd}"
+            },
+            {
+              "type": "text",
+              "content": "  is simply the functional derivative of L with respect to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{abcd}"
+            },
+            {
+              "type": "text",
+              "content": "  holding  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g_{ab}"
+            },
+            {
+              "type": "text",
+              "content": "  (and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\nabla_{a}"
+            },
+            {
+              "type": "text",
+              "content": " ) fixed,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.434,
+            0.474,
+            0.958,
+            0.516
+          ],
+          "image_path": "images/page_161_equation_7.webp",
+          "content": "E ^ {a b c d} \\equiv \\frac {\\delta L}{\\delta R _ {a b c d}}\\tag{6.2.19}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.097,
+            0.538,
+            0.963,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i.e.,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E^{abcd} = 0"
+            },
+            {
+              "type": "text",
+              "content": "  would be the Euler-Lagrange equation of motion for  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{abcd}"
+            },
+            {
+              "type": "text",
+              "content": "  if one pretended that it were a dynamical field, independent of the metric, in the Lagrangian (6.2.16). Thus, for example, in the case of vacuum general relativity, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.37,
+            0.641,
+            0.958,
+            0.674
+          ],
+          "image_path": "images/page_161_equation_9.webp",
+          "content": "L = \\frac {1}{1 6 \\pi} R = \\frac {1}{1 6 \\pi} g ^ {a c} g ^ {b d} R _ {a b c d}\\tag{6.2.20}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.098,
+            0.696,
+            0.357,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "so we simply obtain"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.417,
+            0.735,
+            0.959,
+            0.767
+          ],
+          "image_path": "images/page_161_equation_11.webp",
+          "content": "E ^ {a b c d} = \\frac {1}{1 6 \\pi} g ^ {a c} g ^ {b d}\\tag{6.2.21}"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.1,
+            0.791,
+            0.153,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.346,
+            0.815,
+            0.959,
+            0.885
+          ],
+          "image_path": "images/page_161_equation_13.webp",
+          "content": "\\begin{array}{r l} S & = - 2 \\pi \\int_ {\\sigma} \\frac {1}{1 6 \\pi} g ^ {a c} g ^ {b d} n _ {a b} n _ {c d} \\\\ & = - \\frac {1}{8} \\int_ {\\sigma} n ^ {a b} n _ {a b} = \\frac {1}{4} A \\end{array}\\tag{6.2.22}"
+        }
+      ]
+    },
+    {
+      "page_idx": 162,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.343,
+            0.019,
+            0.805,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.869,
+            0.02,
+            0.914,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "147"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.033,
+            0.057,
+            0.914,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hence, we recover eq. (6.2.15). However, this derivation shows that eq. (6.2.15) continues to hold in an arbitrary diffeomorphism invariant theory provided that we replace the quantity A/4 by the local, geometrical quantity (6.2.18)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.033,
+            0.142,
+            0.917,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We remark that comparison of eqs. (6.2.8) and (6.2.15) shows that the differences in mass, angular momentum, and area of two nearby stationary black hole solutions satisfy precisely the relationship required by the \"physical process\" argument given above. If the \"physical process\" and \"equilibrium state\" versions of the first law disagreed, it would establish an inconsistency in the assumptions that went into the derivation of the \"physical process\" version, particularly the assumptions that the black hole is not destroyed by the process of throwing matter into it and that it \"settles down\" to a stationary final state. The fact that the two versions of the first law do agree is correspondingly strong support for the consistency of the idea that gravitational collapse always results in a pre-dictable black hole."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.033,
+            0.413,
+            0.917,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We are now in a position to describe the remarkable mathematical analogy between the ordinary laws of thermodynamics and certain laws (derived above) satisfied by black holes in classical general relativity. First we explain the framework of this analogy. We view a black hole as being analogous to an ordinary dynamical system with many degrees of freedom. Now, for a general, non-equilibrium state of an ordinary dynamical system, we must use the detailed, \"microscopic\" structure of the system to describe its state, and we must use the full \"microscopic\" dynamical laws to determine its time evolution. Similarly, for a general, nonstationary black hole, we must use the detailed initial data of general relativity to describe its state and the full Einstein equation to determine its time evolution. However, states of thermal equilibrium of an ordinary dynamical system can be characterized by a very small number of \"state parameters\" such as total energy, E, and volume, V. Similarly, stationary black hole states also can be characterized by a very small number of parameters. Indeed, it is known that in the electrovac case, the mass, M, angular momentum, J, and electric and magnetic charges,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q_{E}"
+            },
+            {
+              "type": "text",
+              "content": "  and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q_{M}"
+            },
+            {
+              "type": "text",
+              "content": " , characterize a stationary black hole (see Wald (1984a) for a summary of the black hole uniqueness theorems). For thermal equilibrium states, one can define additional quantities such as temperature, T, and pressure, P. Similarly, for a stationary black hole—where the event horizon is a Killing horizon—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 163,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.089,
+            0.008,
+            0.136,
+            0.024
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "148"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.2,
+            0.008,
+            0.332,
+            0.025
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.08,
+            0.047,
+            0.948,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "we can define  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa"
+            },
+            {
+              "type": "text",
+              "content": "  and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": "  as described above. Finally, there is an additional thermodynamic quantity, the total entropy, S, which also can be defined for nonequilibrium states. Similarly, the surface area, A, of the event horizon also is defined for nonstationary black holes."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.081,
+            0.152,
+            0.949,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The above analogy in the framework of black hole physics and the thermodynamics of ordinary dynamical systems is not particularly striking by itself. What is quite striking, however, is the analogy between the area theorem 6.1.2 and the ordinary second law of thermodynamics, which states that the total entropy, S, never decreases with time. Now, it might appear that the nature of the area theorem and the ordinary second law could hardly be more different: The area theorem is a rigorous theorem in differential geometry applicable to predictable black holes satisfying  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R_{ab}k^{akb} \\geq 0"
+            },
+            {
+              "type": "text",
+              "content": " . The time asymmetry in the area theorem arises from the fact one is dealing with a future horizon,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "h^{+}"
+            },
+            {
+              "type": "text",
+              "content": " , rather than a past horizon. On the other hand, the ordinary second law is not believed to be a rigorous law but rather one which holds with (overwhelmingly) high probability. The time asymmetry of this law arises from a choice of (highly improbable) initial state. Nevertheless, there are very few laws of physics which involve time asymmetric behavior of a quantity—allowing it to increase with time but not decrease—so the analogy between these laws should not be dismissed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.531,
+            0.948,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The analogy between laws of black hole physics and thermodynamics is strongly reinforced when one compares eq. (6.2.15) (or, equivalently, eq. (6.2.8)) with the ordinary first law of thermodynamics:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.402,
+            0.633,
+            0.944,
+            0.655
+          ],
+          "image_path": "images/page_163_equation_5.webp",
+          "content": "T \\Delta S = \\Delta E + P \\Delta V\\tag{6.2.23}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.082,
+            0.677,
+            0.95,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(It is worth noting that for a given thermodynamic system, one typically obtains both a \"physical process\" and \"equilibrium state\" version of this ordinary first law, although one commonly does not emphasize the fact that the consistency of these two versions supports the conjecture that all physically realistic initial states of the dynamical system asymptotically approach a thermal equilibrium state.) The term \"-ΩΔJ\" in eq. (6.2.15) is closely analogous to the \"work term\" PΔV in eq. (6.2.23). Indeed, if one considers a rotating body in ordinary thermodynamics, one obtains precisely such a \"-ΩΔJ\" term in the ordinary first law. Thus, eqs. (6.2.15) and (6.2.23)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 164,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.348,
+            0.019,
+            0.811,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLASSICAL BLACK HOLE THERMODYNAMICS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.875,
+            0.02,
+            0.919,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "149"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.039,
+            0.057,
+            0.506,
+            0.076
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "have remarkably similar characters."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.039,
+            0.079,
+            0.922,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The analogy is further strengthened by consideration of the \"zeroth law\" which, in ordinary thermodynamics, states that for a body in thermal equilibrium, the temperature must be uniform over the body. Comparing eqs. (6.2.15) and (6.2.23), we see that the quantity in black hole physics which plays the role analogous to temperature, T, is the surface gravity, κ. As discussed above, for a stationary black hole κ must be uniform over the event horizon."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.039,
+            0.224,
+            0.922,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One formulation of the third law of ordinary thermodynamics asserts that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "S \\to 0"
+            },
+            {
+              "type": "text",
+              "content": " (or a universal constant) as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T \\to 0"
+            },
+            {
+              "type": "text",
+              "content": ". The analog of this law is not satisfied in black hole physics, since, in particular, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\kappa = 0"
+            },
+            {
+              "type": "text",
+              "content": " for all \"extreme\" ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "J = M^2"
+            },
+            {
+              "type": "text",
+              "content": ") Kerr black holes, which have variable "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A \\neq 0"
+            },
+            {
+              "type": "text",
+              "content": ". However, while this formulation of the ordinary third law is believed to be satisfied by all materials presently known to occur in nature, in my opinion it is not at all a fundamental aspect of thermodynamics. Indeed, there are entirely sensible models of quantum dynamical systems (such as a quantum Boltzmann gas) which violate it (see, e.g., Huang (1963) for further discussion). Thus, I do not view the failure of the analog of this law to hold in black hole physics as particularly disturbing."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.039,
+            0.473,
+            0.922,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There is an alternate—and much vaguer—formulation of the third law, which states that it is impossible to achieve absolute zero temperature in a finite series of processes. (I would view this statement as being, in essence, a consequence of the second law, since it is entropically highly unfavorable to remove energy from a system near absolute zero temperature.) It appears that an analog of this formulation of the third law does hold in black hole physics (see Israel (1986))."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.037,
+            0.64,
+            0.924,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Taken together, the above results provide a striking mathematical analogy between the laws of thermodynamics and classical black hole physics. Furthermore, there even is a hint that the analogy may have some physical content as well: The quantity in the laws of black hole physics which plays the role mathematically analogous to total energy, E, is the mass, M, of the black hole, which, in general relativity, physically is the total energy of the black hole. However, at this stage, the physical analogy ends. The quantity in black hole physics mathematically analogous to temperature, T, is the surface gravity, κ. In classical black hole physics, κ has nothing whatever to do with the physical temperature of a black hole, which is absolute zero by any reasonable criteria (such as the ability to"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 165,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.108,
+            0.011,
+            0.154,
+            0.027
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "150"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.22,
+            0.012,
+            0.35,
+            0.029
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.1,
+            0.051,
+            0.963,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "run heat engines). Nevertheless, we shall see in the next chapter, that this situation changes dramatically when quantum physics is taken into account."
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

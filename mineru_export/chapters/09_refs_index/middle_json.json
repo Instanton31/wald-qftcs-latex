@@ -1,0 +1,4073 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Quantum field theory in curved spacetime and black hole thermodynamics",
+      "authors": [
+        "Wald, Robert M"
+      ],
+      "subject": "Quantum field theory; Black holes (Astronomy); Gravitational fields; Space and time; Thermodynamics",
+      "keywords": [
+        "https://archive.org/details/quantumfieldtheo0000wald"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "created_at": "2023-11-15T13:06:37Z",
+      "modified_at": "2023-11-15T13:06:37Z",
+      "creator_application": "Internet Archive (Scribe Version 6.4-initial-3-g9590e5ec)",
+      "producer_application": "Internet Archive PDF 1.4.22; including mupdf and pymupdf/skimage",
+      "page_count": 228,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 210,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 211,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 212,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 213,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 214,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 216,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 217,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 218,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 219,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 220,
+          "width_pt": 378,
+          "height_pt": 618
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 210,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.059,
+            0.068,
+            0.301,
+            0.092
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.059,
+            0.224,
+            0.883,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Allen, B. (1985), \"Vacuum States in deSitter Space\", Phys. Rev. D32, 3136."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.06,
+            0.242,
+            0.89,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Arnold, V.I. (1989), Mathematical Methods of Classical Mechanics (Springer-Verlag, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.06,
+            0.277,
+            0.891,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ashtekar, A. (1991), Lectures on Non-Perturbative Canonical Gravity (World Scientific Press, Singapore)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.061,
+            0.31,
+            0.932,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ashtekar, A., and Magnon, A. (1975), \"Quantum Fields in Curved Space-Times\", Proc. Roy. Soc. Lond. A346, 375."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.061,
+            0.345,
+            0.912,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Banks, T. Susskind, L., and Peskin, M.E. (1984), \"Difficulties for the Evolution of Pure States into Mixed States\", Nucl. Phys. B244, 125."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.061,
+            0.379,
+            0.903,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bardeen, J.M., Carter, B., and Hawking, S.W. (1973), \"The Four Laws of Black Hole Mechanics\", Commun. Math. Phys. 31, 161."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.061,
+            0.413,
+            0.848,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bekenstein, J.D. (1974), \"Generalized Second Law of Thermodynamics in Black Hole Physics\", Phys. Rev. D9, 3292."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.061,
+            0.448,
+            0.864,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bekenstein, J.D. (1981), \"Universal Upper Bound on the Entropy-to-Energy Ratio for Bounded Systems\", Phys. Rev. D23, 287."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.061,
+            0.482,
+            0.873,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bombelli, L., Koul, R.K., Lee, J., and Sorkin, R.D.(1986), \"Quantum Source of Entropy for Black Holes\", Phys. Rev. D34, 373."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.061,
+            0.516,
+            0.843,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Birrell, N.D., and Davies, P.C.W. (1982), Quantum Fields in Curved Space (Cambridge University Press, Cambridge)"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.061,
+            0.55,
+            0.854,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bisognano, J.J., and Wichmann, E.H. (1976), \"On the Duality Condition for Quantum Fields\", J. Math. Phys. 17, 303."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.061,
+            0.585,
+            0.896,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Braden, H.W., Whiting, B.F., and York, J.W. (1987), \"Density of States for the Gravitational Field in Black Hole Topologies\", Phys. Rev. D36, 3614."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.061,
+            0.619,
+            0.853,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bratteli, O., and Robinson, D.W. (1981) Operator Algebras and Quantum Statistical Mechanics II (Springer-Verlag, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.061,
+            0.653,
+            0.933,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Brown, J.D., Comer, G.L., Martinez, E.A., Melmed, J., Whiting, B.F., and York, J.W. (1990), \"Thermodynamic Ensembles and Gravitation\", Class. Quantum Grav. 7, 1433."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.06,
+            0.705,
+            0.934,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Brown, J.D., and York, J.W. (1993a), \"Quasilocal Energy and Conserved Charges Derived from the Gravitational Action\", Phys. Rev. D47, 1407."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.06,
+            0.739,
+            0.934,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Brown, J.D., and York, J.W. (1993b), \"Microcanonical Functional Integral for the Gravitational Field\", Phys. Rev. D47, 1420."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.059,
+            0.774,
+            0.935,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Callen, C.G., Giddings, S.B, Harvey, J.A., and Strominger, A. (1992), \"Evanescent Black Holes\", Phys. Rev. D45, 1005."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.059,
+            0.808,
+            0.906,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chernoff, P.R. (1981), \"Mathematical Obstructions to Quantization\", Hadronic Journal 4, 879."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.058,
+            0.843,
+            0.864,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chmielowski, P. (1994), \"States of a Scalar Field on Spacetimes with Two Isometries with Timelike Orbits\", Class. Quant. Grav. 11, 41."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.058,
+            0.878,
+            0.868,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Christodoulou, D. (1994), \"Examples of Naked Singularity Formation in the Gravitational Collapse of a Scalar Field\", Ann. Math. (in press)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 21,
+          "bbox": [
+            0.473,
+            0.932,
+            0.528,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "195"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 211,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.026,
+            0.111,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "196"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.17,
+            0.026,
+            0.32,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.062,
+            0.06,
+            0.878,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DeWitt, B.S. (1975), \"Quantum Field Theory in Curved Spacetime\", Phys. Rep. 19, 295."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.096,
+            0.866,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dieckmann, J. (1988), \"Cauchy Surfaces in Globally Hyperbolic Spacetimes\", J. Math. Phys. 29, 578."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.063,
+            0.131,
+            0.874,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dimock, J. (1980), \"Algebras of Local Observables on a Manifold\", Commun. Math. Phys. 77, 219."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.165,
+            0.878,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dimock, J. (1982), \"Dirac Quantum Fields on a Manifold\", Trans. Amer. Math. Soc. 269, 133."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.063,
+            0.2,
+            0.867,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dimock, J. (1985), \"Scattering for the Wave Equation on the Schwarzschild Metric\", Gen. Rel. and Grav. 17, 353."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.063,
+            0.235,
+            0.899,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dimock, J. (1992), \"Quantized Electromagnetic Field on a Manifold\", Rev. Math. Phys. 4, 223."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.064,
+            0.27,
+            0.919,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dimock, J., and Kay, B.S. (1987), \"Classical and Quantum Scattering Theory for Linear Scalar Fields on the Schwarzschild Metric. I\", Ann. Phys. 175, 366."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.063,
+            0.304,
+            0.916,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fell, J.M. (1960), \"The Dual Spaces of C*-Algebras\", Trans. Am. Math. Soc. 94, 365."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.064,
+            0.339,
+            0.895,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fredenhagen, K., and Haag, R. (1990), \"On the Derivation of the Hawking Radiation Associated with the Formation of a Black Hole\", Commun. Math. Phys. 127, 273."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.064,
+            0.391,
+            0.857,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Frolov, V.P. (1992), \"Two-Dimensional Black Hole Physics\", Phys. Rev. D46, 5383."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.064,
+            0.425,
+            0.891,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Frolov, V.P., and Page, D.N. (1993), \"Proof of the Generalized Second Law for Quasistationary Semiclassical Black Holes\", Phys. Rev. Lett. 71, 3902."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.064,
+            0.461,
+            0.8,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fulling, S.A. (1973), \"Nonuniqueness of Canonical Field Quantization in Riemannian Space-Time\", Phys Rev. D7, 2850."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.064,
+            0.495,
+            0.859,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fulling, S.A. (1989), Aspects of Quantum Field Theory in Curved Spacetime (Cambridge University Press, Cambridge)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.064,
+            0.53,
+            0.9,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fulling, S.A., Narcowich, F., and Wald, R.M. (1981), \"Singularity Structure of the Two-Point Function in Quantum Field Theory in Curved Spacetime. II\", Ann. Phys. 136, 243."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.064,
+            0.581,
+            0.899,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fulling, S.A., and Ruijsenaars (1987), \"Temperature, Periodicity, and Horizons\", Phys. Rep. 152, 135."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.064,
+            0.617,
+            0.916,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fulling, S.A., Sweeny, M., and Wald, R.M. (1978), \"Singularity Structure of the Two-Point Function in Quantum Field Theory in Curved Spacetime\", Commun. Math. Phys. 63, 257."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.064,
+            0.668,
+            0.84,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Garabedian, P.R. (1964), Partial Differential Equations (Wiley, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.064,
+            0.686,
+            0.791,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Geroch, R. (1970), \"Domain of Dependence\", J. Math. Phys. 11, 437."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.064,
+            0.703,
+            0.848,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gibbons, G.W., and Hawking, S.W. (1977a), \"Cosmological Event Horizons, Thermodynamics, and Particle Creation\", Phys. Rev. D15, 2738."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.064,
+            0.738,
+            0.853,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gibbons, G.W., and Hawking, S.W. (1977b), \"Action Integrals and Partition Functions in Quantum Gravity\", Phys. Rev. D15, 2752."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.064,
+            0.773,
+            0.83,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gibbons, G.W., and Perry, M.J. (1978), \"Black Holes and Thermal Green's Functions\", Proc. Roy. Soc. Lond. A358, 467."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.064,
+            0.807,
+            0.824,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gotay, M.J. (1980), \"Functorial Geometric Quantization and Van Hove's Theorem\", Int. J. Theor. Phys. 19, 139."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 24,
+          "bbox": [
+            0.064,
+            0.842,
+            0.77,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Haag, R. (1992), Local Quantum Physics (Springer-Verlag, Berlin)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 25,
+          "bbox": [
+            0.064,
+            0.86,
+            0.87,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Haag, R., and Kastler, D. (1964), \"An Algebraic Approach to Quantum Field Theory\", J. Math. Phys. 5, 848."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 212,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.673,
+            0.027,
+            0.827,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.893,
+            0.027,
+            0.94,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "197"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.062,
+            0.061,
+            0.941,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hadamard, J. (1923), Lectures on Cauchy's Problem in Linear Partial Differential Equations (Yale University Press, New Haven)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.062,
+            0.096,
+            0.912,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hartle, J.B., and Hawking, S.W. (1976), \"Path-Integral Derivation of Black Hole Radiance\", Phys. Rev. D13, 2188."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.062,
+            0.13,
+            0.913,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking, S. (1971), \"Gravitational Radiation From Colliding Black Holes\", Phys. Rev. Lett. 26, 1344."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.062,
+            0.165,
+            0.936,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking, S.W. (1975), \"Particle Creation by Black Holes\", Commun. Math. Phys. 43, 199."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.062,
+            0.198,
+            0.903,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking, S.W. (1976), \"Breakdown of Predictability in Gravitational Collapse\", Phys. Rev. D14, 2460."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.063,
+            0.233,
+            0.938,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking, S.W., and Ellis. G.F.R. (1973), The Large Scale Structure of Space-Time (Cambridge University Press, Cambridge)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.063,
+            0.268,
+            0.936,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking, S.W., and Hartle, J. (1972), \"Energy and Angular Momentum Flow into a Black Hole\", Commun. Math. Phys. 27, 283."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.062,
+            0.301,
+            0.716,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Huang, K. (1963), Statistical Mechanics (Wiley, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.063,
+            0.319,
+            0.892,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Isham, C.J. (1984), \"Topological and Global Aspects of Quantum Theory\", in Relativity, Groups, and Topology II, ed. B.S. DeWitt and R. Stora (North-Holland, Amsterdam)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.062,
+            0.37,
+            0.887,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Israel, W. (1976), \"Thermo-Field Dynamics of Black Holes\", Phys. Lett. 57A, 107."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.062,
+            0.404,
+            0.934,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Israel, W. (1986), \"Third Law of Black Hole Dynamics: A Formulation and Proof\", Phys. Rev. Lett. 57, 397."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.063,
+            0.439,
+            0.88,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Iyer, V. and Wald, R.M. (1994), \"Some Properties of Noether Charge and a Proposal for Dynamical Black Hole Entropy\", Phys. Rev. D (in press)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.062,
+            0.474,
+            0.848,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Jacobson, T.A. (1993), \"Black Hole Radiation in the Presence of a Short Distance Cutoff\", Phys. Rev. D48, 728."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.062,
+            0.507,
+            0.863,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Jacobson, T.A., and Kang, G. (1993), \"Conformal Invariance of Black Hole Temperature\", Class. Quant. Grav. 10, L1."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.062,
+            0.542,
+            0.878,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S. (1978), \"Linear Spin-Zero Quantum Fields in External Gravitational and Scalar Fields\", Commun. Math. Phys. 62, 55."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.061,
+            0.576,
+            0.915,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S. (1985), \"The Double-Wedge Algebra for Quantum Fields on Schwarzschild and Minkowski Spacetimes\", Commun. Math. Phys. 100, 57."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.062,
+            0.611,
+            0.897,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S. (1988), \"Quantum Field Theory in Curved Spacetime\", in Differential Geometrical Methods in Theoretical Physics, ed. K. Bleuler and M. Werner (Reidel, Dordrecht)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.061,
+            0.662,
+            0.908,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S. (1992), \"The Principle of Locality and Quantum Field Theory on (Non Globally Hyperbolic) Curved Spacetimes\", Reviews in Mathematical Physics (Special Issue), 167."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.06,
+            0.714,
+            0.907,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S. (1993), \"Sufficient Conditions for Quasifree States and an Improved Uniqueness Theorem for Quantum Fields on Spacetimes with Horizons\", J. Math. Phys. 34, 4519."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.06,
+            0.766,
+            0.936,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kay, B.S., and Wald, R.M. (1991), \"Theorems on the Uniqueness and Thermal Properties of Stationary, Nonsingular, Quasifree States on Spacetimes with a Bifurcate Killing Horizon\", Phys. Rep. 207, 49."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.059,
+            0.817,
+            0.908,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lansford, O.E. (1971), \"Selected Topics in Functional Analysis\", in Statistical Mechanics and Quantum Field Theory, ed. C. DeWitt and R. Stora (Gordon and Breach, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.059,
+            0.869,
+            0.894,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lee, J., and Wald, R.M. (1990), \"Local Symmetries and Constraints\", J. Math. Phys. 31, 725."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 213,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.006,
+            0.112,
+            0.022
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "198"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.172,
+            0.006,
+            0.322,
+            0.023
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.063,
+            0.041,
+            0.814,
+            0.076
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Parker, L. (1969), \"Quantized Fields and Particle Creation in Expanding Universes\", Phys. Rev. 183, 1057."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.064,
+            0.076,
+            0.809,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Racz, I., and Wald, R.M. (1992), \"Extensions of Spacetimes with Killing Horizons\", Class. Quant. Grav. 9, 2643."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.064,
+            0.111,
+            0.861,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Radzikowski, M. (1992), \"The Hadamard Condition and Kay's Conjecture in (Axiomatic) Quantum Field Theory in Curved Spacetime\", Ph. D. thesis, Princeton University."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.162,
+            0.906,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reed, M., and Simon, B. (1980), Functional Analysis (Academic Press, London)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.181,
+            0.847,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Russo, J.G., Susskind, L., and Thorlacius, L. (1992), \"End Point of Hawking Radiation\", Phys. Rev. D46, 3444."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.064,
+            0.215,
+            0.833,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Schoen, R., and Yau, S.-T. (1983), \"The Existence of a Black Hole due to Condensation of Matter\", Commun. Math, Phys. 90, 575."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.064,
+            0.25,
+            0.867,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Segal, I.E. (1963), Mathematical Problems of Relativistic Physics (Am. Math. Soc., Providence)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.285,
+            0.92,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Segal, I.E. (1967), \"Representations of the Canonical Commutation Relations\", in Applications of Mathematics to Problems in Theoretical Physics, ed. F. Lurcat (Gordon and Breach, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.064,
+            0.337,
+            0.848,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sewell, G.L. (1982), \"Quantum Fields on Manifolds: PCT and Gravitationally Induced Thermal States\", Ann. Phys. 141, 201."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.371,
+            0.886,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Shale, D. (1962), \"Linear Symmetries of Free Boson Fields\", Trans. Am. Math. Soc. 103, 149."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.065,
+            0.406,
+            0.835,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Simon, B. (1972), \"Topics in Functional Analysis\", in Mathematics of Contemporary Physics, ed. R.F. Streater (Academic Press, London)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.065,
+            0.441,
+            0.893,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Simon, J.Z. (1990), \"Higher Derivative Lagrangians, Nonlocality, Problems, and Solutions\", Phys. Rev. D41, 3720."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.065,
+            0.475,
+            0.847,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Slawny, J. (1972), \"On Factor Representations and the C*-Algebra of the Canonical Commutation Relations\", Commun. Math. Phys. 24, 151."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.065,
+            0.51,
+            0.866,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Streater, R.F., and Wightman, A.S. (1964), PCT, Spin and Statistics, and All That (Benjamin, New York)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.065,
+            0.545,
+            0.86,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sudarsky, D., and Wald, R.M. (1992), \"Extrema of Mass, Stationarity and Staticity, and Solutions to the Einstein-Yang-Mills Equations\", Phys. Rev. D46, 1453."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.064,
+            0.596,
+            0.883,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "'t Hooft, G. (1991), \"The Black Hole Horizon as a Quantum Surface\", Physica Scripta T36, 247."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.064,
+            0.631,
+            0.874,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "'t Hooft, G. (1992), \"Scattering Matrix for a Quantized Black Hole\", in Black Hole Physics., ed. V. DeSabbata and Z. Zhang, (Kluwer Academic Publishers, Dordrecht)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.066,
+            0.683,
+            0.918,
+            0.718
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tagaki, S. (1986), \"Vacuum Noise and Stress Induced by Uniform Acceleration\", Prog. Theor. Phys. Suppl. 88, 1."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.066,
+            0.718,
+            0.903,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thorne, K.S., Zurek, W.H., and Price, R.H. (1986), \"The Thermal Atmosphere of a Black Hole\", in Black Holes: The Membrane Paradigm, ed. K. S. Thorne, R. H. Price, and D. A. MacDonald (Yale University Press, New Haven)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.065,
+            0.77,
+            0.886,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unruh, W.G. (1976), \"Notes on Black Hole Evaporation\", Phys. Rev. D14, 870."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.065,
+            0.788,
+            0.854,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unruh, W.G., and Wald, R.M. (1984), \"What Happens When an Accelerating Observer Detects a Rindler Particle\", Phys. Rev. D29, 1047."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.064,
+            0.822,
+            0.907,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Verch, R. (1994), \"Local Definiteness, Primarity, and Quasiequivalence of Quasi-free Hadamard Quantum States in Curved Spacetime\", Commun. Math. Phys. 160, 507."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 214,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.677,
+            0.012,
+            0.831,
+            0.029
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.898,
+            0.012,
+            0.943,
+            0.028
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "199"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.046,
+            0.942,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "von Neumann, J. (1938), \"On Infinite Direct Products\", Composito Mathematica 6, 1."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.08,
+            0.923,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1975), \"On Particle Creation by Black Holes\", Commun. Math. Phys. 45, 9."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.115,
+            0.919,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1976), \"Stimulated Emission Effects in Particle Creation near Black Holes\", Phys. Rev. D13, 3176."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.149,
+            0.88,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1977), \"The Back Reaction Effect in Particle Creation in Curved Spacetime\", Commun. Math. Phys. 54, 1."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.067,
+            0.183,
+            0.942,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1978a), \"Trace Anomaly of a Conformally Invariant Quantum Field in Curved Spacetime\", Phys. Rev. D17, 1477."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.068,
+            0.217,
+            0.941,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1978b), \"Axiomatic Renormalization of the Stress Tensor of a Conformally Invariant Field in Conformally Flat Spacetimes\", Ann. Phys. 110, 472."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.067,
+            0.268,
+            0.868,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1979a), \"Existence of the S-Matrix in Quantum Field Theory in Curved Spacetime\", Ann. Phys. 118, 490."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.068,
+            0.304,
+            0.895,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1979b), \"On the Euclidean Approach to Quantum Field Theory in Curved Spacetime\", Commun. Math. Phys. 70, 221."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.068,
+            0.338,
+            0.908,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1980), \"Quantum Gravity and Time Reversibility\", Phys. Rev. D21, 2742."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.068,
+            0.372,
+            0.91,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1984a), General Relativity (University of Chicago Press, Chicago)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.067,
+            0.389,
+            0.915,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1984b), \"Black Holes, Singularities, and Predictability\", in Quantum Theory of Gravity, ed. S.M. Christensen (Adam Hilger Press, Bristol)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.068,
+            0.424,
+            0.874,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1986), \"Black Holes and Quantum Coherence\", Found. of Phys. 16, 501."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.068,
+            0.457,
+            0.897,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1988), \"Black Hole Thermodynamics\", in Highlights in Gravitation and Cosmology, ed. B. R. Iyer, A. Kembhavi, J. V. Narlikar, and C. V. Vishveshwara, (Cambridge University Press, Cambridge)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.069,
+            0.509,
+            0.912,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1992), \"Black Holes and Thermodynamics\", in Black Hole Physics., ed. V. DeSabbata and Z. Zhang, (Kluwer Academic Publishers, Dordrecht)"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.068,
+            0.543,
+            0.899,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1993a), \"The First Law of Black Hole Mechanics\", in Directions in General Relativity, Vol.1, ed. B.L. Hu, M.P. Ryan, and C.V. Vishveshwara, (Cambridge University Press, Cambridge)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.068,
+            0.595,
+            0.943,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1993b), \"Weak' Cosmic Censorship\", in PSA 1992, volume 2, ed. by M. Forbes D. Hull and K. Okruhlik, Philosophy of Science Association (East Lansing, 1993)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.068,
+            0.646,
+            0.883,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wald, R.M. (1993c), \"Black Hole Entropy is the Noether Charge\", Phys. Rev. D48, R3427."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.067,
+            0.681,
+            0.883,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Woodhouse, N. (1980) Geometric Quantization (Clarendon Press, Oxford)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.068,
+            0.699,
+            0.884,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zurek, W.H., and Thorne, K.S. (1986), \"Statistical Mechanical Origin of the Entropy of a Rotating, Charged Black Hole\", Phys. Rev. Lett. 54, 2171."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 216,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.058,
+            0.335,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Notation Index"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.048,
+            0.194,
+            0.929,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a, a† annihilation and creation operators 22, 194\nA Weyl algebra 74\nA⊙ subalgebra of A associated with spacetime region ⊙ 84\nC,D operators arising in solving for the S-matrix 68\nD(⊙) domain of determinacy of ⊙ 84\nD(Σ) domain of dependence of Σ 55\nE advanced minus retarted Green's function 43\nFs(H) symmetric Fock space 192\nφ Klein-Gordon scalar field 32, 54\nˆf(f) Klein-Gordon (smeared) field operator 45, 59\ngab spacetime metric 1\nH one-particle Hilbert space 25, 27, 33, 38, 40–42, 58, 63\nHin \"in\" one-particle Hilbert space 64\nHout \"out\" one-particle Hilbert space 64\nH complex conjugate space to H 190–91\nhA, hB portions of a bifurcate Killing horizon 120\nh+ future horizon 134\nj+, j- null infinity 133\nK \"projection map\" from ♂ to H 28, 38, 42\nκ surface gravity 121\nM spacetime manifold 1\nM phase space 11, 36, 57\nμ inner product on ♂ used for the construction of H 29, 41, 58\nπ momentum density 36, 57\nδ vector space of (real) classical solutions 13, 36–37, 57–58\nδC complexification of ♂ 24\nδμ Cauchy completion of ♂ in the inner product μ 41\nδ⊙ subspace of classical solutions associated with spacetime region ⊙ 84\nT space of \"test functions\" 43, 58\nTab stress-energy tensor of φ 85\nU S-matrix 64, 66 (also used as affine parameter on hB 109, 123)\nv Killing parameter on hA 110, 122\nV affine parameter on hA 109, 122–23\nΩ symplectic structure on M or ♂ 14–15, 37, 58 (also used for"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.467,
+            0.922,
+            0.522,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "201"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 217,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.078,
+            0.023,
+            0.126,
+            0.039
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "202"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.188,
+            0.024,
+            0.373,
+            0.041
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NOTATION INDEX"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.169,
+            0.065,
+            0.559,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "angular velocity of the horizon 140)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.075,
+            0.084,
+            0.93,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\Omega (y,\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " function (or corresponding quantum observable) on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " or "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": " obtained from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": " 15"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.074,
+            0.123,
+            0.779,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega} (\\psi ,\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " quantum observable corresponding to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega (\\psi ,\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " 26,39,59"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 218,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.059,
+            0.311,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "General Index"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.207,
+            0.478,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Italic page numbers denote definitions."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.239,
+            0.191,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "adjoint 191"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.055,
+            0.257,
+            0.299,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ADM Hamiltonian 144"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.275,
+            0.454,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "algebra 189; C*- 190; von Neumann 79; Weyl 74"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.055,
+            0.309,
+            0.417,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "algebraic formulation 73–85; for fermion fields 104"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.055,
+            0.343,
+            0.405,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "angular velocity of horizon 140"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.055,
+            0.36,
+            0.383,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "annihilation operator 22, 194"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.055,
+            0.378,
+            0.271,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "antilinear map 188"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.395,
+            0.303,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "area theorem 137-39"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.055,
+            0.413,
+            0.459,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "asymptotic completeness 153, 154–55"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.055,
+            0.446,
+            0.456,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "back-reaction 86, 98–100; for black holes 175–77, 186–87"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.055,
+            0.481,
+            0.416,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "baryon nonconservation 177–78"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.055,
+            0.498,
+            0.463,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "bifurcate Killing horizon 120, 120–23, 140–41"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.055,
+            0.532,
+            0.475,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "black holes 6–8, 133–34; area theorem 137–39; classical properties of 133–50; evaporation of 175–87; particle creation by 152–63; predictable 137; thermodynamic laws of 7–8, 139–50, 163–75"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.055,
+            0.635,
+            0.393,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bogoliubov transformation 69"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.652,
+            0.452,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Boulware vacuum 126, 128, 160–61"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.055,
+            0.67,
+            0.319,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "buoyancy force 168–71"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.687,
+            0.345,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C*-algebra 190; net of 84"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.054,
+            0.704,
+            0.307,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cauchy surface 55–56"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.053,
+            0.721,
+            0.354,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "charged scalar field 101-3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.054,
+            0.739,
+            0.462,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "coherence, quantum: loss of 178–85, 187"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.053,
+            0.773,
+            0.466,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "commutation relations: of annihilation and creation operators 22, 194; of fundamental quantum observables 18, 37, 45–46"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.052,
+            0.842,
+            0.392,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "complex conjugate space 190"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.052,
+            0.86,
+            0.296,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "complex structure 41"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.052,
+            0.876,
+            0.351,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "cosmic censorship 135–37"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.505,
+            0.24,
+            0.93,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "creation operator 194  \ncyclic vector 76  \ndensity matrix: in Hawking effect 179–80; in Unruh effect 115  \ndeSitter spacetime 127–28  \nDeWitt-Schwinger expansion 93  \ndilaton gravity 185–87  \ndirect sum 191  \ndomain of dependence 55  \ndomain of determinacy 84  \ndual space 190  \nelectromagnetic field, quantum theory of 101  \nentropy, of black hole 163–64; in general theory of gravity 145–47; generalized 166  \nEuclidean methods 129–32, 164–66  \nevent horizon 134, 137–39, 140–41  \nFell's theorem 81  \nfermion fields 103–4  \nFeynmann propagator 130, 130–32  \nfield operator 45, 59  \nfirst law 141–47  \nFock space 192  \nfolium 76  \nfundamental observables 74  \ngeneralized second law 166, 166–75  \nglobal hyperbolicity 56  \nGNS construction 76  \nGreen's functions 43–46, 56, 58, 93, 130–32  \nHadamard bi-distribution 92  \nHadamard state 95, 95–97, 125–26, 161–62  \nHamiltonian: in classical mechanics 11–13; for field-particle detector system 47; for general relativity 144; for harmonic oscillator 21–22;"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "page_number",
+          "index": 27,
+          "bbox": [
+            0.465,
+            0.923,
+            0.522,
+            0.94
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "203"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 219,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.075,
+            0.027,
+            0.122,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "204"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.184,
+            0.027,
+            0.362,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GENERAL INDEX"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.073,
+            0.063,
+            0.407,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hamiltonian diagonalization 65"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.073,
+            0.081,
+            0.357,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "harmonic oscillator 21–30"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.074,
+            0.098,
+            0.476,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hartle-Hawking vacuum 128, 128–29, 151, 155, 161"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.074,
+            0.133,
+            0.435,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking effect 8–9, 151–63, 157"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.074,
+            0.151,
+            0.363,
+            0.167
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hawking temperature 124"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.075,
+            0.169,
+            0.484,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hilbert space 189; completion 189; direct sums of 191; for quantum field 33–34, 38, 40–43, 46, 58, 102–4; in stationary spacetimes 63; tensor products of 191–92. See also \"in\" representation; one-particle Hilbert space; \"out\" representation horizon 134, 134–35. See also event horizon; Killing horizon"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.076,
+            0.323,
+            0.47,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "\"in\" representation 64; for black hole 153"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.076,
+            0.358,
+            0.318,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "index notation 192–94"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.076,
+            0.375,
+            0.466,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "infra-red divergences 38, 61, 83, 93, 97, 131"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.076,
+            0.41,
+            0.453,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "inner product 189; Klein-Gordon 38"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.076,
+            0.428,
+            0.465,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "interacting fields: See nonlinear fields"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.076,
+            0.445,
+            0.464,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "irreducible representation 19, 83–84"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.076,
+            0.463,
+            0.226,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "isometry 118"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.076,
+            0.479,
+            0.458,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kerr black hole 127, 129, 141, 149, 152"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.076,
+            0.513,
+            0.463,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Killing horizon 120, 120–23, 140–41; degenerate 141"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.077,
+            0.548,
+            0.314,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Killing vector field 118"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.077,
+            0.566,
+            0.397,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Klein-Gordon inner product 38"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.077,
+            0.583,
+            0.334,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KMS condition 118, 126"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.077,
+            0.669,
+            0.318,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "lapse function 57, 144"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.077,
+            0.686,
+            0.351,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "lifetime, of black hole 177"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.077,
+            0.704,
+            0.37,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "linear dynamical system 14"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.078,
+            0.722,
+            0.244,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "linear map 188"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.077,
+            0.738,
+            0.468,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Maxwell field, quantum theory of 101"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.077,
+            0.757,
+            0.435,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "measurement theory, in algebraic approach 78–81"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.077,
+            0.791,
+            0.324,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "mixed state 83, 84–85"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.077,
+            0.808,
+            0.359,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "momentum density 36, 57"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.077,
+            0.825,
+            0.298,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Noether charge 146"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.077,
+            0.842,
+            0.432,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "nonlinear fields 118, 132, 162–63"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.076,
+            0.86,
+            0.229,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "norm 188-89"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.076,
+            0.877,
+            0.326,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "normal ordering 87–88"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.513,
+            0.062,
+            0.788,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "null energy condition 138"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.514,
+            0.08,
+            0.913,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "one-particle Hilbert space 25, 27–30, 33–34, 38, 40–43, 46, 51, 58, 63, 103"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.515,
+            0.132,
+            0.886,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "\"out\" representation 64; for black hole 153–54, 157, 179–80"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.515,
+            0.167,
+            0.895,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "particle creation 71; by black holes 152–63"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.514,
+            0.202,
+            0.916,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "particle, definition of 2–4, 46–52, 59–60, 63–64, 116, 159"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.515,
+            0.236,
+            0.872,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "particle detector 47–51, 63, 116"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.515,
+            0.254,
+            0.753,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "partition function 164"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.516,
+            0.271,
+            0.773,
+            0.288
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "phase space 11, 36, 57"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.516,
+            0.289,
+            0.917,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "\"point-splitting\" regularization 87–88, 91–94, 99"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.516,
+            0.323,
+            0.907,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poisson bracket 13–14, 15, 37; relationship with commutators 17–18, 20"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.515,
+            0.375,
+            0.915,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "positive frequency 23, 25, 27, 33–34, 38, 40, 61, 63, 71"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.515,
+            0.41,
+            0.795,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "positivity condition 74, 75"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 44,
+          "bbox": [
+            0.515,
+            0.428,
+            0.919,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "propagator: See Feynmann propagator; Green's functions; two-point function"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 45,
+          "bbox": [
+            0.515,
+            0.48,
+            0.75,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "pure state 83, 84–85"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 46,
+          "bbox": [
+            0.515,
+            0.497,
+            0.768,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "quasi-free state 77,84"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 47,
+          "bbox": [
+            0.516,
+            0.514,
+            0.803,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reeh-Schlieder theorem 85"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 48,
+          "bbox": [
+            0.516,
+            0.532,
+            0.856,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "regularization, of stress-energy tensor: See \"point-splitting\" regularization"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 49,
+          "bbox": [
+            0.516,
+            0.584,
+            0.845,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "remnant, of black hole 183–84"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 50,
+          "bbox": [
+            0.516,
+            0.601,
+            0.703,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Riesz lemma 190"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 51,
+          "bbox": [
+            0.516,
+            0.618,
+            0.785,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rindler vacuum 107, 126"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 52,
+          "bbox": [
+            0.516,
+            0.636,
+            0.789,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "runaway solution 99–100"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 53,
+          "bbox": [
+            0.516,
+            0.653,
+            0.907,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "S-matrix 64, 66–71, 83; in Hawking effect 154–59; in Unruh effect, 114"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 54,
+          "bbox": [
+            0.516,
+            0.723,
+            0.893,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "second law: area theorem 137–39; generalized 166–75"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 55,
+          "bbox": [
+            0.516,
+            0.757,
+            0.87,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "semiclassical approximation: See back-reaction"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 56,
+          "bbox": [
+            0.516,
+            0.791,
+            0.735,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "shift vector 57, 144"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 57,
+          "bbox": [
+            0.516,
+            0.809,
+            0.922,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "solution space 17, 36–37, 57–58, 101"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 58,
+          "bbox": [
+            0.516,
+            0.826,
+            0.832,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "spontaneous emission 51, 71"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 59,
+          "bbox": [
+            0.516,
+            0.844,
+            0.852,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "squeezed vacuum state 29, 71"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 60,
+          "bbox": [
+            0.516,
+            0.861,
+            0.729,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "state, algebraic 74"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 61,
+          "bbox": [
+            0.516,
+            0.879,
+            0.918,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "stationary spacetimes, quantum field"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 220,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.618,
+            0.031,
+            0.8,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GENERAL INDEX"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.866,
+            0.031,
+            0.914,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "205"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.057,
+            0.065,
+            0.238,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "theory in 61–65"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.04,
+            0.082,
+            0.297,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "stimulated emission 51"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.041,
+            0.1,
+            0.399,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stone-von Neumann theorem 20"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.041,
+            0.118,
+            0.432,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "stress-energy tensor, quantum 85-100, 187"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.041,
+            0.151,
+            0.403,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "superscattering matrix 180, 181"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.041,
+            0.168,
+            0.421,
+            0.202
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "surface gravity 121, 121–22, 127, 128, 140, 149"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.041,
+            0.202,
+            0.262,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "symplectic form 11"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.042,
+            0.22,
+            0.431,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "symplectic structure 14–15, 16–17, 37, 58, 101"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.042,
+            0.254,
+            0.446,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "temperature, of Schwarzschild black hole 157"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.041,
+            0.288,
+            0.308,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tensor product 191-92"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.041,
+            0.305,
+            0.32,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "test functions 43, 58, 84"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.041,
+            0.323,
+            0.198,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "third law 149"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.041,
+            0.34,
+            0.244,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "trace anomaly 94"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.491,
+            0.065,
+            0.757,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "trapped surface 7, 139"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.492,
+            0.084,
+            0.876,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "two-dimensional model: See dilaton gravity"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.493,
+            0.118,
+            0.902,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "two-point function 46, 74–75, 87–88, 91–94; in Hawking effect 159–62; in Unruh effect 117, 130–32"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.493,
+            0.169,
+            0.907,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "unitary equivalence 19, 60, 66–72, 73, 83, 96–97; in Unruh effect 114"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.493,
+            0.202,
+            0.899,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unruh effect 8, 105–18, 115, 123–32"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.493,
+            0.22,
+            0.703,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unruh vacuum 158"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.492,
+            0.237,
+            0.756,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vacuum polarization 88"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.492,
+            0.254,
+            0.788,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vacuum state xii-xiii, 50–51"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.492,
+            0.272,
+            0.697,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vector space 188"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 24,
+          "bbox": [
+            0.492,
+            0.289,
+            0.775,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "von Neumann algebra 79"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.492,
+            0.306,
+            0.68,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Weyl algebra 74"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.492,
+            0.322,
+            0.729,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Weyl relations 19, 73"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.492,
+            0.34,
+            0.67,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "zeroth law 149"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

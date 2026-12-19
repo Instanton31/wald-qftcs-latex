@@ -1,0 +1,167 @@
+% Auto-generated from MinerU 08_appendix.md by convert_mineru.py
+\appendix
+\chapter{Some Basic Definitions and Constructions Pertaining to Hilbert Spaces}\label{ch:appendix}
+
+The main purpose of this Appendix is to review some basic definitions and constructions relevant to Hilbert spaces and to introduce an index notation, which is very useful for representing operations in Fock space in a basis independent manner. The definition of a $C^*$-algebra also will be given.
+
+\section{Some Basic Definitions}\label{sec:A.1}
+
+First, we recall that a vector space, V, over the complex numbers, C, is a set on which is defined an operation of ``addition'' (which is a map $+:V \times V \to V$) and an operation of ``scalar multiplication'' (which is a map $\times :C \times V \to V$) such that (1) V is an abelian group with respect to addition, with identity element denoted 0. (The bar under 0 will be dropped when there is no danger of confusion with $0 \in \mathbb{C}$.) (2) The scalar multiplication and addition operations satisfy
+
+\begin{equation}
+ c_{1} \times (c_{2} \times \psi) = (c_{1} c_{2}) \times \psi \tag{A.1.1}\label{eq:A.1.1}
+\end{equation}
+
+\begin{equation}
+ \mathrm{C} \times (\psi_ {1} + \psi_ {2}) = \mathrm{C} \times \psi_ {1} + \mathrm{C} \times \psi_ {2} \tag{A.1.2}\label{eq:A.1.2}
+\end{equation}
+
+\begin{equation}
+ (c_{1} + c_{2}) \times \psi = c_{1} \times \psi + c_{2} \times \psi \tag{A.1.3}\label{eq:A.1.3}
+\end{equation}
+
+\begin{equation}
+ 1 \times \psi = \psi \tag{A.1.4}\label{eq:A.1.4}
+\end{equation}
+
+for all $c, c_1, c_2 \in \mathbb{C}$ and $\psi, \psi_1, \psi_2 \in V$. (Hereafter, the ``x'' generally will be dropped.)
+
+If $V$ and $W$ are vector spaces, a map $f: V \to W$ is said to be linear if $f(c_1 \psi_1 + c_2 \psi_2) = c_1 f(\psi_1) + c_2 f(\psi_2)$ for all $c_1, c_2 \in \mathbb{C}$ and $\psi_1, \psi_2 \in V$. Similarly, $f$ is said to be antilinear if $f(c_1 \psi_1 + c_2 \psi_2) = \overline{c}_1 f(\psi_1) + \overline{c}_2 f(\psi_2)$, where the bar denotes complex conjugation on $\mathbb{C}$.
+
+A normed vector space consists of a vector space, V, together with a map || ||: V$\to$C (called a norm) satisfying
+
+\begin{equation}
+ \| c \psi \| = | c | \| \psi \| \tag{A.1.5}\label{eq:A.1.5}
+\end{equation}
+
+\begin{equation}
+ \| \psi_ {1} + \psi_ {2} \| \leq \| \psi_ {1} \| + \| \psi_ {2} \| \tag{A.1.6}\label{eq:A.1.6}
+\end{equation}
+
+for all $c \in \mathbb{C}$ and $\psi, \psi_1, \psi_2 \in V$. If $V, W$ are normed vector spaces, a map $f: V \to W$ is said to be bounded if there exists $C \in \mathbb{R}$ such that $||f(\psi)||_W \leq C||\psi||_V$ for all $\psi \in V$.
+
+An inner product on a vector space V is a map $\langle \,,\, \rangle: V \times V \to \mathbb{C}$ which is linear in its second argument and satisfies $\langle \overline{\psi}_1, \overline{\psi}_2 \rangle = \langle \psi_2, \psi_1\rangle$ for all $\psi_1, \psi_2 \in V$ (so that $\langle \,,\, \rangle$ is antilinear in its first argument) and $\langle \psi, \psi\rangle > 0$ for all $\psi \neq 0$. If $\langle \,,\, \rangle$ is an inner product on V, then an associated norm on V can be defined by $\|\psi\|= (<\psi, \psi\rangle)^{1/2}$.
+
+If $V$ is a normed vector space, a sequence $\{\psi_n\}$ of elements of $V$ is said to be a Cauchy sequence if given $\varepsilon > 0$ there exists $N \in \mathbb{Z}$ such that $||\psi_n - \psi_m|| < \varepsilon$ for all $n, m > N$. If every Cauchy sequence in $V$ converges then $V$ is said to be complete and $V$ is called a Banach space. An inner product space which is complete in the associated norm defined above is called a Hilbert space.
+
+If V is an inner product space which is not necessarily complete, we can construct the metric space completion, $\mathscr{H}$, of V by taking equivalence classes of Cauchy sequences in V (see, e.g., Reed and Simon (1980)). The inner product space structure of V naturally extends to $\mathscr{H}$ in such a way as to provide $\mathscr{H}$ with the structure of a Hilbert space, with V naturally identified with a dense subspace of $\mathscr{H}$. $\mathscr{H}$ is called the Hilbert space completion of V.
+
+An algebra, $\mathscr{A}$, over $\mathbb{C}$ is a vector space over $\mathbb{C}$ with an additional ``multiplication map'' $\mathscr{A} \times \mathscr{A} \to \mathscr{A}$ which is bilinear (i.e., linear in each variable) and satisfies the associative law. We will denote the action of this map on $(\mathrm{A}_1, \mathrm{A}_2) \in \mathscr{A} \times \mathscr{A}$ by $\mathrm{A}_1\mathrm{A}_2$, so the associative law can be expressed as $\mathrm{A}_1(\mathrm{A}_2\mathrm{A}_3) = (\mathrm{A}_1\mathrm{A}_2)\mathrm{A}_3$. An element $I \in \mathscr{A}$ will be said to be an identity element of $\mathscr{A}$ if $\mathrm{AI} = \mathrm{IA} = \mathrm{A}$ for all $A \in \mathscr{A}$.
+
+An algebra, $\mathscr{A}$, will be said to be a $*$-algebra if it possesses an antilinear map $*:\mathscr{A} \to \mathscr{A}$ satisfying $A^{**} = A$ and $(A_1 A_2)^* = A_2^* A_1^*$ for all $A, A_1, A_2 \in \mathscr{A}$.
+
+An algebra, $\mathscr{A}$, will be called a normed algebra if it possesses a vector space norm, $\| \cdot \|$, (defined above) which, in addition, satisfies $\| A_1 A_2 \| \leq \| A_1 \| \| A_2 \|$ for all $A_1, A_2 \in \mathscr{A}$. A normed algebra which also is complete is called a Banach algebra.
+
+If an algebra $A$ has the structure of both a $*$-algebra and a Banach algebra and if, in addition, we have $||A^{*}|| = ||All$ for all $A \in \mathscr{A}$, then $\mathscr{A}$ is called a Banach $^*$-algebra. Finally, a $C^{*}$-algebra, $\mathscr{A}$, is a Banach $^*$-algebra which also satisfies $||A^{*}All = ||All^{2}$ for all $A \in \mathscr{A}$.
+
+\section{Some Basic Constructions}\label{sec:A.2}
+
+Let $(V, +, \times)$ denote a set, V, together with an ``addition map'', +, and ``scalar multiplication map'', $\times$, which satisfy the vector space axioms given above. Define a new ``scalar multiplication map'' $\overline{x} : \mathbb{C} \times V \to V$ by
+
+\begin{equation}
+ \mathbf{c} \bar {\times} \psi = \overline{{\mathbf{c}}} \times \psi \tag{A.2.1}\label{eq:A.2.1}
+\end{equation}
+
+Then it is easily checked that $( V, +, \overline{ x})$ also satisfies the vector space axioms. The resulting vector space is called the complex conjugate space to the original vector space. If the original vector space is denoted simply as $ V$, the complex conjugate space usually is denoted as $\overline{ V}$. (Note, however, that the notation is potentially confusing since the two vector spaces differ in their scalar multiplication maps rather than their underlying sets. Note, also, that the natural one-to-one, onto correspondence between $ V$ and $\overline{ V}$---resulting from their being constructed from the same underlying set---is anti-linear.) If $\psi \in V$, we denote the vector in $\overline{ V}$ associated with $\psi$ via this correspondence by $\overline{\psi}$. If $A: V \to W$ is a linear map, we denote by $\overline{A}$ the corresponding linear map from $\overline{ V}$ to $\overline{ W}$. Finally, if $\langle \,,\, \rangle$ is an inner product on $ V$, then an inner product on $\overline{ V}$ can be defined by
+
+\begin{equation}
+ < \overline{{\psi}}_{1}, \overline{{\psi}}_{2} > \overline{{v}} = \langle \psi_ {2}, \psi_ {1}\rangle v \tag{A.2.2}\label{eq:A.2.2}
+\end{equation}
+
+Let V be a normed vector space. The dual space to V---denoted as $V^{*}$ ---is defined as the set of all bounded linear maps from V into C. The natural notion of addition and scalar multiplication of linear maps gives $V^{*}$ a natural vector space structure.
+
+Now, let $\mathscr{H}$ be a Hilbert space. A key result in the theory of Hilbert spaces is the Riesz lemma (see, e.g., Reed and Simon (1980)), which states that every element of $\mathscr{H}^*$ can be uniquely expressed in the form $\langle \psi, \cdot\rangle$ for some $\psi \in \mathscr{H}$, i.e. every bounded linear map from $\mathscr{H}$ into $\mathbb{C}$ is of the form of ``take the inner product with some fixed vector in $\mathscr{H}$.'' The Riesz lemma thereby provides a one-to-one, onto, antilinear correspondence between $\mathscr{H}$ and $\mathscr{H}^*$. Consequently, we obtain a natural isomorphism (i.e., a one-to-one, onto, linear map)
+
+between $\mathscr{H}^*$ and the complex conjugate space $\overline{\mathscr{H}}$. Similarly, $\mathscr{H}$ and $\overline{\mathscr{H}}^*$ are naturally isomorphic. The Riesz lemma also guarantees that if $A:\mathscr{H}_1\to \mathscr{H}_2$ is a bounded linear map between Hilbert spaces $\mathscr{H}_1$ and $\mathscr{H}_2$, then there exists a bounded linear map $A^\dagger :\mathscr{H}_2\to \mathscr{H}_1$, called the adjoint of $A$, such that
+
+\begin{equation}
+ \langle \psi_ {2}, A \psi_ {1}\rangle_{2} = \langle A^{\dagger} \psi_ {2}, \psi_ {1}\rangle_{1} \tag{A.2.3}\label{eq:A.2.3}
+\end{equation}
+
+for all $\psi_{1}\in\mathscr{H}_{1},\psi_{2}\in\mathscr{H}_{2}$.
+
+Next, we define the direct sum of Hilbert spaces. Let $\{\mathscr{H}_{\alpha}\}$ be an arbitrary collection of Hilbert spaces, indexed by $\alpha$. (We will be interested only with the case where there are at most a countable number of Hilbert spaces, but no such restriction need be made for this construction.) The elements of the Cartesian product, $\times_{\alpha} \mathscr{H}_{\alpha}$, consist of collections of vectors $\{\psi_{\alpha}\}$ with each $\psi_{\alpha} \in \mathscr{H}_{\alpha}$. Consider, now, the subset, $V \subset \times_{\alpha} \mathscr{H}_{\alpha}$, composed of elements for which all but finitely many of the $\psi_{\alpha}$ vanish. Then $V$ has the natural structure of an inner product space. We define the direct sum Hilbert space---denoted $\oplus_{\alpha} \mathscr{H}_{\alpha}$---to be the Hilbert space completion of $V$. It follows that in the case of a countably infinite collection of Hilbert spaces $\{\mathscr{H}_i\}$, each $\Psi \in \oplus_{i} \mathscr{H}_i$ consists of arbitrary sequences $\{\psi_i\}$ such that each $\psi_i \in \mathscr{H}_i$ and $\sum_{i} ||\psi_i||_i^2 < \infty$.
+
+The tensor product, $\mathscr{H}_1\otimes \mathscr{H}_2$, of two Hilbert spaces, $\mathscr{H}_1$ and $\mathscr{H}_2$, may be defined as follows. Let V denote the set of linear maps $A:\overline{\mathscr{H}}_1\to \mathscr{H}_2$ which have finite rank, i.e., such that the range of A is a finite dimensional subspace of $\mathscr{H}_2$. Then V has a natural vector space structure. Define an inner product on V by
+
+\begin{equation}
+ \langle A, B\rangle_{V} = \operatorname{tr} (A^{\dagger} B) \tag{A.2.4}\label{eq:A.2.4}
+\end{equation}
+
+(The right side of eq.~(A.2.4) is well defined, since $A^{\dagger}B:\overline{\mathscr{H}}_{1}\to\overline{\mathscr{H}}_{1}$ has finite rank.) We define $\mathscr{H}_{1}\otimes\mathscr{H}_{2}$ to be the Hilbert space completion of V. It follows that $\mathscr{H}_{1}\otimes\mathscr{H}_{2}$ consists of all linear maps, $A:\overline{\mathscr{H}}_{1}\to\mathscr{H}_{2}$, which satisfy the Hilbert-Schmidt condition, tr $A^{\dagger}A<\infty$. Equivalently, by the Riesz lemma, $\mathscr{H}_{1}\otimes\mathscr{H}_{2}$ consists of all bilinear maps $\alpha:\overline{\mathscr{H}}_{1}\times\overline{\mathscr{H}}_{2}\to\mathbb{C}$ such that
+
+\begin{equation}
+ \sum_ {i j} | \alpha (\overline{{e}}_{1 i}, \overline{{e}}_{2 j}) |^{2} < \infty \tag{A.2.5}\label{eq:A.2.5}
+\end{equation}
+
+where $\{\bar{e}_{1i}\}$ and $\{\bar{e}_{2j}\}$ are orthonormal bases of $\overline{K}_{1}$ and $\overline{K}_{2}$, respectively.
+
+By induction, the above construction can be extended to define the tensor product, $\mathscr{H}_1\otimes\cdots\otimes\mathscr{H}_n$, of finitely many Hilbert spaces, $\mathscr{H}_1,\ldots,\mathscr{H}_n$. It follows that $\mathscr{H}_1\otimes\cdots\otimes\mathscr{H}_n$ consists of all multilinear maps $\alpha:\overline{\mathscr{H}}_1\times\cdots\times\overline{\mathscr{H}}_n\to\mathbb{C}$ satisfying
+
+\begin{equation}
+ \sum | \alpha (\bar {\mathrm{e}}_{1 i_{1}}, \dots , \bar {\mathrm{e}}_{n i_{n}}) |^{2} < \infty \tag{A.2.6}\label{eq:A.2.6}
+\end{equation}
+
+If $\mathscr{H}_1 = \mathscr{H}_2 = \dots = \mathscr{H}_n = \mathscr{H}$, we define the symmetrized tensor product---denoted $\otimes_s\mathscr{H}$---to be the subspace of the n-fold tensor product space, $\otimes\mathscr{H}$, consisting of the maps, $\alpha$, which are totally symmetric in the n-variables. The antisymmetrized tensor product---denoted $\otimes_a\mathscr{H}$---is defined similarly. A notion of tensor product applicable to infinitely many Hilbert spaces has been given by von Neumann (1938).
+
+An important application of the above direct sum and tensor product constructions is the definition of Fock spaces. Let $\mathscr{K}$ be a Hilbert space. Then the Fock space associated with $\mathscr{K}$ is defined to be the Hilbert space
+
+\begin{equation}
+ \mathscr{F} (\mathscr{H}) = \bigoplus_ {n = 0}^{\infty} \left(\stackrel {{n}} {{\otimes}} \mathscr{H}\right) \tag{A.2.7}\label{eq:A.2.7}
+\end{equation}
+
+where we define $\overset{0}{\otimes}\mathscr{H} = \mathbb{C}$. The symmetric Fock space, $\mathscr{F}_{\mathrm{s}}(\mathscr{H})$, and antisymmetric Fock space, $\mathscr{F}_{\mathrm{a}}(\mathscr{H})$, associated with $\mathscr{H}$ are defined by
+
+\begin{equation}
+ \mathscr{F}_{s} (\mathscr{H}) = \bigoplus_ {n = 0}^{\infty} \left(\overset {n} {\otimes}_{s} \mathscr{H}\right) \tag{A.2.8}\label{eq:A.2.8}
+\end{equation}
+
+\begin{equation}
+ \mathscr{F}_{a} (\mathscr{H}) = \bigoplus_ {n = 0}^{\infty} \left(\otimes_ {a}^{n} \mathscr{H}\right) \tag{A.2.9}\label{eq:A.2.9}
+\end{equation}
+
+\section{Index Notation}\label{sec:A.3}
+
+In analyses involving tensors over a finite dimensional vector space, it is very useful at times to employ an abstract index notation. The same is true for analyses involving tensors over an infinite dimensional Hilbert space (Geroch, unpublished) and the purpose of this section is to introduce this notation. It is assumed that the reader is familiar with the abstract index notation in the finite dimensional case (see, e.g., Wald (1984a)).
+
+Given a Hilbert space $\mathscr{H}$, we can construct the associated Hilbert spaces $\overline{\mathscr{H}}$, $\mathscr{H}^*$, and $\overline{\mathscr{H}}^*$ as in the previous section. In analogy with the index notation commonly employed for spinors (see, e.g., Wald (1984a)), it is natural to use an index notation wherein elements of $\mathscr{H}$ are denoted as $\psi^{a}$, elements of $\overline{\mathscr{H}}$ are denoted as $\phi^{a'}$, elements of $\mathscr{H}^*$ are denoted as $\lambda_{a}$, and elements of $\overline{\mathscr{H}}^*$ are denoted as $\xi_{a'}$. However, as noted above, using the Riesz lemma, we may identify $\overline{\mathscr{H}}$ with $\mathscr{H}^*$ and we may identify $\mathscr{H}$ with $\overline{\mathscr{H}}^*$. We shall make these identifications, and thereby eliminate the need for the introduction of primed indices. Thus, in particular, if $\psi^{a} \in \mathscr{H}$, we shall denote the corresponding element of $\overline{\mathscr{H}}$ as $\overline{\psi}_{a}$.
+
+In analogy with the finite dimensional case, an element $\psi \in \overset{n}{\otimes}\mathscr{H}$ will be denoted as $\psi^{a_1\ldots a_n}$. The subspace $\overset{n}{\otimes}_s\mathscr{H}$ then consists of those elements satisfying
+
+\begin{equation}
+ \psi^ {a_{1} \dots a_{n}} = \psi^ {(a_{1} \dots a_{n})} \tag{A.3.1}\label{eq:A.3.1}
+\end{equation}
+
+where the round brackets denote symmetrization. An element $\phi \in \overset{n}{\otimes}\overline{\mathscr{H}}$ will be denoted as $\phi_{a_1\cdots a_n}$. Similarly, if, for example, $\chi \in \mathscr{H} \otimes \mathscr{H}^*$, then $\chi$ will be denoted as $\chi^{a_b}$. Outer products and contractions of tensors over $\mathscr{H}$ are denoted as in the finite dimensional case. Thus, in particular, the inner product of vectors $\phi, \psi \in \mathscr{H}$ may be denoted as
+
+\begin{equation}
+ \langle \phi , \psi\rangle = \overline{{\phi}}_{a} \psi^ {a} \tag{A.3.2}\label{eq:A.3.2}
+\end{equation}
+
+It should be noted that in the finite dimensional case, $\mathscr{H} \otimes \mathscr{H}^*$ is isomorphic to the space of linear maps from $\mathscr{H}$ into $\mathscr{H}$, so in that case any linear map $A:\mathscr{H} \to \mathscr{H}$ can be represented in the index notation as $A^{a_b}$. However, in the infinite dimensional case, only the Hilbert-Schmidt linear maps (satisfying $\mathrm{trA}^\dagger A < \infty$) define tensors, so index notation will be used only for such Hilbert-Schmidt maps.
+
+An important difference occurring in the infinite dimensional case is that contractions over an upper and lower index involve infinite sums and thus need not always exist. In particular, even if $A: \mathscr{H} \to \mathscr{H}$ is Hilbert-Schmidt---and thus defines a tensor, $A^{a_b}$---its trace need not exist. However, the condition (A.2.6) guarantees that compositions of tensors---i.e., contractions over upper and lower indices occurring on different tensors---always is well defined. Thus, for example, although $A^{a_a}$ need not exist, a contraction of the form $A^{a}_{bc}B^{bd}$ or $A^{a}_{bc}B^{bc}$ always is well defined for any $A \in \mathscr{H} \otimes \mathscr{H}^* \otimes \mathscr{H}^*$, $B \in \mathscr{H} \otimes \mathscr{H}$.
+
+We conclude this Appendix by giving the general definition of annihilation and creation operators on a symmetric Fock space, thereby providing a good illustration of the use of the index notation. Let $\mathscr{H}$ be a Hilbert space and let $\mathscr{F}_s(\mathscr{H})$ be its associated symmetric Fock space, as defined at the end of the previous section. In the index notation, a vector $\Psi \in \mathscr{F}_s(\mathscr{H})$ can be represented as
+
+\begin{equation}
+ \Psi = (\psi , \psi^ {a_{1}}, \psi^ {a_{1} a_{2}}, \dots , \psi^ {a_{1} \dots a_{n}}, \dots) \tag{A.3.3}\label{eq:A.3.3}
+\end{equation}
+
+where, for all $n$, we have $\psi^{a_1 \ldots a_n} = \psi^{(a_1 \ldots a_n)}$. Now, let $\xi^a \in \mathscr{H}$ and let $\bar{\xi}_a$ denote the corresponding element of $\bar{\mathscr{H}}$. The annihilation operator $a(\bar{\xi}) : \mathscr{F}_s(\mathscr{H}) \to \mathscr{F}_s(\mathscr{H})$ associated with $\bar{\xi}$ is defined by
+
+\begin{equation}
+ a (\overline{{\xi}}) \Psi = (\overline{{\xi}}_{a} \psi^ {a}, \sqrt{2} \overline{{\xi}}_{a} \psi^ {a a_{1}}, \sqrt{3} \overline{{\xi}}_{a} \psi^ {a a_{1} a_{2}}, \dots) \tag{A.3.4}\label{eq:A.3.4}
+\end{equation}
+
+(Note that we chose to view the annihilation operator as a function of vectors in $\overline{\mathscr{H}}$ rather than $\mathscr{H}$ in order to make its dependence upon these vectors be linear rather than antilinear. Note also that we dropped the index on $\bar{\xi}_{\mathrm{a}}$ when writing $a(\bar{\xi})$ since its presence in that expression could cause confusion.) Similarly, the creation operator $a^{\dagger}(\xi): \mathscr{F}_{s}(\mathscr{H}) \to \mathscr{F}_{s}(\mathscr{H})$ associated with $\xi^{a}$ is defined by
+
+\begin{equation}
+ a^{\dagger} (\xi) \Psi = (0, \psi \xi^ { a_{1}}, \sqrt{2} \xi^ ( a_{1} \psi^ { a_{2})}, \sqrt{3} \xi^ {( a_{1} \psi^ { a_{2} a_{3})}, \dots}) \tag{A.3.5}\label{eq:A.3.5}
+\end{equation}
+
+If the domains of $a(\xi)$ and $a^{\dagger}(\xi)$ are defined to be the subspaces of $\mathscr{F}_s(\mathscr{H})$ such that the norms of the right sides of eqs.~(A.3.4) and (A.3.5), respectively, are finite, then it may be verified that $a^{\dagger}(\xi)$ is, indeed, the adjoint of $a(\bar{\xi})$ (see, e.g., Reed and Simon (1980) for the definition of the adjoint of an unbounded operator). It also may be readily verified that $a(\bar{\xi})$ and $a^{\dagger}(\eta)$ satisfy the commutation relation,
+
+\begin{equation}
+ [ a (\overline{{\xi}}), a^{\dagger} (\eta) ] = \overline{{\xi}}_{ a} \eta^ { a} \texttt {I} \tag{A.3.6}\label{eq:A.3.6}
+\end{equation}

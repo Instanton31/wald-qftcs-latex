@@ -1,0 +1,6645 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Quantum field theory in curved spacetime and black hole thermodynamics",
+      "authors": [
+        "Wald, Robert M"
+      ],
+      "subject": "Quantum field theory; Black holes (Astronomy); Gravitational fields; Space and time; Thermodynamics",
+      "keywords": [
+        "https://archive.org/details/quantumfieldtheo0000wald"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "created_at": "2023-11-15T13:06:37Z",
+      "modified_at": "2023-11-15T13:06:37Z",
+      "creator_application": "Internet Archive (Scribe Version 6.4-initial-3-g9590e5ec)",
+      "producer_application": "Internet Archive PDF 1.4.22; including mupdf and pymupdf/skimage",
+      "page_count": 228,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 46,
+          "width_pt": 385,
+          "height_pt": 615
+        },
+        {
+          "page_idx": 47,
+          "width_pt": 388,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 48,
+          "width_pt": 384,
+          "height_pt": 616
+        },
+        {
+          "page_idx": 49,
+          "width_pt": 388,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 50,
+          "width_pt": 385,
+          "height_pt": 615
+        },
+        {
+          "page_idx": 51,
+          "width_pt": 386,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 52,
+          "width_pt": 385,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 53,
+          "width_pt": 386,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 54,
+          "width_pt": 382,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 55,
+          "width_pt": 386,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 56,
+          "width_pt": 384,
+          "height_pt": 616
+        },
+        {
+          "page_idx": 57,
+          "width_pt": 388,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 58,
+          "width_pt": 382,
+          "height_pt": 616
+        },
+        {
+          "page_idx": 59,
+          "width_pt": 386,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 60,
+          "width_pt": 382,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 61,
+          "width_pt": 388,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 62,
+          "width_pt": 382,
+          "height_pt": 615
+        },
+        {
+          "page_idx": 63,
+          "width_pt": 386,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 64,
+          "width_pt": 384,
+          "height_pt": 615
+        },
+        {
+          "page_idx": 65,
+          "width_pt": 386,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 66,
+          "width_pt": 384,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 67,
+          "width_pt": 386,
+          "height_pt": 611
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 46,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.057,
+            0.065,
+            0.71,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Quantum Fields in Flat Spacetime"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.217,
+            0.923,
+            0.827
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This chapter constructs the quantum theory of a free (i.e., linear) Klein-Gordon field in Minkowski spacetime. Section 3.1 presents the construction in a manner that corresponds closely to what is found in standard textbook treatments. This approach relies heavily upon a \"plane wave expansion\", in which the field assumes the explicit form of an infinite system of decoupled, time-independent, harmonic oscillators. Section 3.2 reformulates this construction without using a plane wave expansion, thereby enabling us to distinguish clearly between the essential input in the construction (namely, the choice of the subspace of \"positive frequency solutions\" to the Klein-Gordon equation) and inessential input (namely, the choice of a particular basis for these positive frequency solutions). A generalization of this construction which allows one to make more general choices of a subspace of (complex) solutions to the Klein-Gordon equation then will be presented. Since no analog of either a plane wave basis or a choice of \"positive frequency subspace\" is available in a general curved spacetime, this reformulation is of crucial importance for the construction of quantum field theory in curved spacetime given in the next chapter. Indeed, the reformulation given in section 3.2 comprises most of the \"hard work\" related to the construction of quantum field theory in curved spacetime. The chapter concludes in section 3.3 with an analysis showing how a particle interpretation can be given to the states of the Klein-Gordon field in Minkowski spacetime. This analysis generalizes straightforwardly to stationary, curved spacetimes (see section 4.3), but in a general, nonstationary spacetime, the states of the quantum field typically will not possess a physically meaningful particle interpretation, except in an approximate or asymptotic sense."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.848,
+            0.39,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.1 Basic Construction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.878,
+            0.923,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In this section, we shall construct the quantum theory of a real, linear (i.e., non-self-interacting) Klein-Gordon field in"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.472,
+            0.941,
+            0.509,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 47,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.086,
+            0.026,
+            0.12,
+            0.041
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "32"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.183,
+            0.025,
+            0.314,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.079,
+            0.062,
+            0.937,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Minkowski spacetime. We shall do so by \"putting the field in a box\", noting that its normal modes comprise an infinite system of decoupled harmonic oscillators, and then applying an appropriate version of the construction of the previous chapter."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.149,
+            0.147,
+            0.933,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The action of the Klein-Gordon field in Minkowski spacetime is"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.324,
+            0.186,
+            0.933,
+            0.218
+          ],
+          "image_path": "images/page_47_equation_4.webp",
+          "content": "S = - \\frac {1}{2} \\int (\\partial_ {a} \\phi \\partial^ {a} \\phi + m ^ {2} \\phi^ {2}) d ^ {4} x\\tag{3.1.1}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.241,
+            0.734,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The classical equations of motion arising from S are"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.396,
+            0.28,
+            0.933,
+            0.303
+          ],
+          "image_path": "images/page_47_equation_6.webp",
+          "content": "\\partial^ {a} \\partial_ {a} \\phi - m ^ {2} \\phi = 0\\tag{3.1.2}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.082,
+            0.324,
+            0.935,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By introducing a global inertial coordinate system, we can re-write eq. (3.1.1) as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.431,
+            0.362,
+            0.933,
+            0.383
+          ],
+          "image_path": "images/page_47_equation_8.webp",
+          "content": "\\mathbf {S} = \\int \\boldsymbol {\\mathfrak {X}} d t\\tag{3.1.3}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.082,
+            0.386,
+            0.152,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.31,
+            0.416,
+            0.933,
+            0.447
+          ],
+          "image_path": "images/page_47_equation_10.webp",
+          "content": "\\mathfrak {X} = \\frac {1}{2} \\int [ \\dot {\\phi} ^ {2} - (\\vec {\\nabla} \\phi) ^ {2} - m ^ {2} \\phi^ {2} ] d ^ {3} x\\tag{3.1.4}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.47,
+            0.585,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the dot denotes a time derivative."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.081,
+            0.491,
+            0.938,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In order to simplify the technical details of the initial discussion, we now (provisionally) replace the infinite Euclidean space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{R}^3"
+            },
+            {
+              "type": "text",
+              "content": ", by a flat 3-torus, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T^3"
+            },
+            {
+              "type": "text",
+              "content": ", of side L, i.e., we \"put the field in a box with periodic boundary conditions.\" A reformulation of this construction without using this artifice will be given in the next section. We then expand "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": " in a Fourier series,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.308,
+            0.628,
+            0.933,
+            0.675
+          ],
+          "image_path": "images/page_47_equation_13.webp",
+          "content": "\\phi (t, \\mathbf {x}) = L ^ {- 3 / 2} \\sum_ {\\mathbf {k}} \\phi_ {\\mathbf {k}} (t) \\exp (\\mathrm{i} \\mathbf {k} \\cdot \\mathbf {x})\\tag{3.1.5}"
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.082,
+            0.7,
+            0.501,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the vector k is of the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 15,
+          "bbox": [
+            0.395,
+            0.738,
+            0.933,
+            0.776
+          ],
+          "image_path": "images/page_47_equation_15.webp",
+          "content": "\\mathbf {k} = \\frac {2 \\pi}{L} (n _ {1}, n _ {2}, n _ {3})\\tag{3.1.6}"
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.081,
+            0.801,
+            0.937,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n_{1}"
+            },
+            {
+              "type": "text",
+              "content": " ,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n_{2}"
+            },
+            {
+              "type": "text",
+              "content": " ,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n_{3}"
+            },
+            {
+              "type": "text",
+              "content": "  integers, and where, in this section, boldface letters will indicate (three-dimensional) spatial vectors. The coefficients  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{\\mathbf{k}}(t)"
+            },
+            {
+              "type": "text",
+              "content": "  are given in terms of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": "  by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 17,
+          "bbox": [
+            0.282,
+            0.882,
+            0.934,
+            0.907
+          ],
+          "image_path": "images/page_47_equation_17.webp",
+          "content": "\\phi_ {\\mathbf {k}} (t) = L ^ {- 3 / 2} \\int \\phi (t, \\mathbf {x}) \\exp (- i \\mathbf {k} \\cdot \\mathbf {x}) d ^ {3} x\\tag{3.1.7}"
+        }
+      ]
+    },
+    {
+      "page_idx": 48,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.416,
+            0.028,
+            0.82,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.882,
+            0.029,
+            0.916,
+            0.045
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "33"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.049,
+            0.065,
+            0.414,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The reality of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": " implies that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.406,
+            0.09,
+            0.912,
+            0.115
+          ],
+          "image_path": "images/page_48_equation_3.webp",
+          "content": "\\overline {{\\phi}} _ {\\mathbf {k}} = \\phi_ {- \\mathbf {k}}\\tag{3.1.8}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.049,
+            0.136,
+            0.605,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Lagrangian, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{X}"
+            },
+            {
+              "type": "text",
+              "content": ", then can be expressed as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.3,
+            0.168,
+            0.913,
+            0.215
+          ],
+          "image_path": "images/page_48_equation_5.webp",
+          "content": "\\mathfrak {X} = \\sum_ {\\mathbf {k}} \\left\\{\\frac {1}{2} | \\dot {\\phi} _ {\\mathbf {k}} | ^ {2} - \\frac {1}{2} \\omega_ {\\mathbf {k}} ^ {2} | \\phi_ {\\mathbf {k}} | ^ {2} \\right\\}\\tag{3.1.9}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.05,
+            0.223,
+            0.139,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.39,
+            0.239,
+            0.913,
+            0.26
+          ],
+          "image_path": "images/page_48_equation_7.webp",
+          "content": "\\omega_ {\\mathbf {k}} ^ {2} = \\mathbf {k} ^ {2} + m ^ {2}\\tag{3.1.10}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.049,
+            0.282,
+            0.918,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comparing eq. (3.1.9) with eq. (2.3.1), we see that the Klein-Gordon field may be viewed as an infinite collection of decoupled, time-independent, harmonic oscillators. More precisely, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{2}"
+            },
+            {
+              "type": "text",
+              "content": " Re ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{\\mathbf{k}}"
+            },
+            {
+              "type": "text",
+              "content": ") and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{2}"
+            },
+            {
+              "type": "text",
+              "content": " Im ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{\\mathbf{k}}"
+            },
+            {
+              "type": "text",
+              "content": ") are the \"position observables\" for a countably infinite set of independent, real harmonic oscillators. (Here the factor of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{2}"
+            },
+            {
+              "type": "text",
+              "content": " arises from the fact that the oscillator labeled by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{k}"
+            },
+            {
+              "type": "text",
+              "content": " is the same oscillator as the one labeled by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "-\\mathbf{k}"
+            },
+            {
+              "type": "text",
+              "content": " on account of eq. (3.1.8), so the sum over all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{k}"
+            },
+            {
+              "type": "text",
+              "content": " in eq. (3.1.9) double-counts the oscillators.) Thus, in order to construct the quantum field theory of the free Klein-Gordon scalar field, we simply need to generalize the construction of the previous chapter for finitely many decoupled, time independent oscillators to the case of a countably infinite number of oscillators."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.047,
+            0.534,
+            0.92,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the previous chapter, we gave two equivalent prescriptions for constructing the Hilbert space for the quantum theory of finitely many oscillators: (1) Take the tensor product space of the Hilbert spaces for the individual oscillators. (2) Construct a Fock space based upon a Hilbert space of (complex) classical solutions. In the present case of infinitely many oscillators, this first prescription is no longer available. Although the tensor product of infinitely many Hilbert spaces can be defined (von Neumann 1938), it is \"too large\" to be suitable for use in a (normal type of) quantum theory in that it is not separable and the representation it provides of the canonical commutation relations is reducible."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.047,
+            0.764,
+            0.921,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "On the other hand, the second prescription generalizes straightforwardly to the present case. We define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " to be the Hilbert space of positive frequency solutions to the Klein-Gordon equation (3.1.2), with inner product defined by eq. (2.3.16). In the next section, we shall state more precisely and generally how "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is constructed, but in the present context (where \"space\" is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T^3"
+            },
+            {
+              "type": "text",
+              "content": "), it suffices to say that an orthonormal basis of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is provided by \"plane-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 49,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.086,
+            0.021,
+            0.121,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "34"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.184,
+            0.02,
+            0.315,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.081,
+            0.059,
+            0.434,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "wave\" solutions of the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.36,
+            0.085,
+            0.934,
+            0.129
+          ],
+          "image_path": "images/page_49_equation_3.webp",
+          "content": "\\psi_ {\\mathbf {k}} = \\frac {\\exp (\\mathrm{i} \\mathbf {k} \\cdot \\mathbf {x} - \\mathrm{i} \\omega_ {\\mathbf {k}} t)}{(2 \\omega_ {\\mathbf {k}}) ^ {1 / 2} L ^ {3 / 2}}\\tag{3.1.11}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.152,
+            0.791,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with k given by eq. (3.1.6) and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\omega_{k} > 0"
+            },
+            {
+              "type": "text",
+              "content": "  given by eq. (3.1.10)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.081,
+            0.173,
+            0.939,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We choose the Hilbert space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{F}"
+            },
+            {
+              "type": "text",
+              "content": ", to be "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{F}_s(\\mathcal{K})"
+            },
+            {
+              "type": "text",
+              "content": ". (The fact that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{K}"
+            },
+            {
+              "type": "text",
+              "content": " is now infinite dimensional poses no problem for the definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{F}_s(\\mathcal{K})"
+            },
+            {
+              "type": "text",
+              "content": "; see Appendix A.2 for further discussion of the Fock space construction.) Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b_k"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c_k"
+            },
+            {
+              "type": "text",
+              "content": " denote, respectively, the annihilation operators associated with the normalized positive frequency solutions corresponding to excitations of the oscillators "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{2} \\operatorname{Re}(\\phi_k)"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{2} \\operatorname{Im}(\\phi_k)"
+            },
+            {
+              "type": "text",
+              "content": ", respectively. (By the reality condition (3.1.8), "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b_k"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c_k"
+            },
+            {
+              "type": "text",
+              "content": " are not independent of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b_{-k}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c_{-k}"
+            },
+            {
+              "type": "text",
+              "content": "; indeed, we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b_{-k} = b_k"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c_{-k} = -c_k"
+            },
+            {
+              "type": "text",
+              "content": ".) The \"position observables\" of the theory are then represented in the Schrodinger picture by the operators"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.343,
+            0.4,
+            0.934,
+            0.445
+          ],
+          "image_path": "images/page_49_equation_6.webp",
+          "content": "\\sqrt {2} \\operatorname{Re} \\phi_ {\\mathbf {k}} = \\frac {1}{\\sqrt {2 \\omega_ {\\mathbf {k}}}} \\left(b _ {\\mathbf {k}} + b _ {\\mathbf {k}} ^ {\\dagger}\\right)\\tag{3.1.12}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.344,
+            0.464,
+            0.933,
+            0.51
+          ],
+          "image_path": "images/page_49_equation_7.webp",
+          "content": "\\sqrt {2} \\operatorname{Im} \\phi_ {\\mathbf {k}} = \\frac {1}{\\sqrt {2 \\omega_ {\\mathbf {k}}}} \\left(c _ {\\mathbf {k}} + c _ {\\mathbf {k}} ^ {\\dagger}\\right)\\tag{3.1.13}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.081,
+            0.532,
+            0.939,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Analogs of eqs. (2.3.18) and (2.3.19) then hold for the Heisenberg position and momentum operators. This specifies the key observables—namely, \"position\", \"momentum\", and the Hamiltonian up to a multiple of the identity operator—of the quantum field theory. It should be emphasized that there are no mathematical difficulties whatsoever at this stage of the construction."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.151,
+            0.659,
+            0.703,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is convenient to define the operator  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a_{k}"
+            },
+            {
+              "type": "text",
+              "content": "  by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.405,
+            0.696,
+            0.934,
+            0.738
+          ],
+          "image_path": "images/page_49_equation_10.webp",
+          "content": "a _ {k} = \\frac {1}{\\sqrt {2}} (b _ {k} + i c _ {k})\\tag{3.1.14}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.083,
+            0.761,
+            0.939,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a_k"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a_{-k}"
+            },
+            {
+              "type": "text",
+              "content": " can be viewed as independent, and we have (for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": " of the form (3.1.6))"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.334,
+            0.822,
+            0.935,
+            0.844
+          ],
+          "image_path": "images/page_49_equation_12.webp",
+          "content": "[ a _ {k}, a _ {k ^ {\\prime}} ] = 0, [ a _ {k}, a _ {k ^ {\\prime}} ^ {\\dagger} ] = \\delta_ {k k ^ {\\prime}} I\\tag{3.1.15}"
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.083,
+            0.865,
+            0.941,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It follows directly from eqs. (3.1.12)-(3.1.14) that the Schrodinger picture observable "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}_{\\mathbf{k}}"
+            },
+            {
+              "type": "text",
+              "content": " corresponding to the classical complex ob-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 50,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.409,
+            0.025,
+            0.813,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.874,
+            0.027,
+            0.908,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "35"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.043,
+            0.063,
+            0.6,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "servable  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{k}"
+            },
+            {
+              "type": "text",
+              "content": "  defined by eq. (3.1.7) is given by"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.328,
+            0.103,
+            0.905,
+            0.15
+          ],
+          "image_path": "images/page_50_equation_3.webp",
+          "content": "\\hat {\\phi} _ {k} = \\frac {1}{\\sqrt {2 \\omega_ {k}}} (a _ {k} + a _ {- k ^ {\\dagger}})\\tag{3.1.16}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.042,
+            0.172,
+            0.909,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Equations (3.1.5) and (3.1.16) now yield the following formal expression for a (Schrodinger picture) operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}(\\mathbf{x})"
+            },
+            {
+              "type": "text",
+              "content": " representing the value of the field at spatial point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}"
+            },
+            {
+              "type": "text",
+              "content": ":"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.275,
+            0.248,
+            0.904,
+            0.342
+          ],
+          "image_path": "images/page_50_equation_5.webp",
+          "content": "\\begin{array}{l} \\hat {\\phi} (\\mathbf {x}) = L ^ {- 3 / 2} \\sum_ {\\mathbf {k}} \\exp (i \\mathbf {k} \\cdot \\mathbf {x}) \\hat {\\phi} _ {\\mathbf {k}} \\\\ = \\sum_ {\\mathbf {k}} \\left\\{\\frac {\\exp (i \\mathbf {k} \\cdot \\mathbf {x})}{(2 \\omega_ {\\mathbf {k}}) ^ {1 / 2} L ^ {3 / 2}} a _ {\\mathbf {k}} + \\frac {\\exp (- i \\mathbf {k} \\cdot \\mathbf {x})}{(2 \\omega_ {\\mathbf {k}}) ^ {1 / 2} L ^ {3 / 2}} a _ {\\mathbf {k}} + \\right\\} \\end{array}\\tag{3.1.17}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.043,
+            0.366,
+            0.761,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The corresponding Heisenberg operator  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}(t; x)"
+            },
+            {
+              "type": "text",
+              "content": "  is given by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.271,
+            0.417,
+            0.904,
+            0.457
+          ],
+          "image_path": "images/page_50_equation_7.webp",
+          "content": "\\widehat {\\phi} (t; \\mathbf {x}) = \\sum_ {\\mathbf {k}} \\left\\{\\frac {\\exp (i \\mathbf {k} \\cdot \\mathbf {x} - i \\omega_ {\\mathbf {k}} t)}{(2 \\omega_ {\\mathbf {k}}) ^ {1 / 2} L ^ {3 / 2}} a _ {\\mathbf {k}} + h. c. \\right\\}\\tag{3.1.18}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.04,
+            0.479,
+            0.906,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where \"h.c.\" denotes \"hermitian conjugate\", i.e., the adjoint of the preceding operator. Note that eq. (3.1.18) has the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.264,
+            0.536,
+            0.904,
+            0.573
+          ],
+          "image_path": "images/page_50_equation_9.webp",
+          "content": "\\hat {\\phi} (t; \\mathbf {x}) = \\sum_ {i} \\left\\{\\psi_ {i} (t, \\mathbf {x}) a _ {i} + \\overline {{\\psi}} _ {i} (t, \\mathbf {x}) a _ {i} ^ {\\dagger} \\right\\}\\tag{3.1.19}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.038,
+            0.596,
+            0.908,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\psi_{i}\\}"
+            },
+            {
+              "type": "text",
+              "content": " is the orthonormal basis (3.1.11) of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{K}"
+            },
+            {
+              "type": "text",
+              "content": ", and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a_{i}"
+            },
+            {
+              "type": "text",
+              "content": " is the annihilation operator associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{i}"
+            },
+            {
+              "type": "text",
+              "content": ". However, although all of the steps preceding eq. (3.1.17) are mathematically well defined, the infinite sums appearing in eqs. (3.1.17)-(3.1.19) do not converge, and the theory actually does not admit an observable corresponding to the value of the field at spacetime point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(t, x)"
+            },
+            {
+              "type": "text",
+              "content": ". Nevertheless, as we shall see at the end of the next section, a well defined expression can be given for the quantum field as an operator-valued distribution, which formally corresponds to eq. (3.1.19)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.038,
+            0.817,
+            0.31,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2 Reformulation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.037,
+            0.848,
+            0.908,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the previous section, we constructed a quantum theory of a real Klein-Gordon scalar field by using a plane wave basis of solutions to explicitly express the field as a collection of decoupled,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 51,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.093,
+            0.028,
+            0.128,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "36"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.191,
+            0.027,
+            0.322,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.065,
+            0.951,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "time-independent harmonic oscillators. In this section we shall reformulate this construction in a manner that does not rely upon having such a plane wave basis. As already mentioned above, this reformulation is essential for generalizing the construction to curved spacetime, where no analog of such a plane wave basis is available in general. (Indeed, such a reformulation also is needed to make the construction rigorous in flat spacetime when we do not \"put the field in a box\", since plane waves in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R^{3}"
+            },
+            {
+              "type": "text",
+              "content": "  are not normalizable.) We then shall define (distributional) field observables in the theory corresponding to eq. (3.1.19)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.089,
+            0.275,
+            0.95,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To begin, we must define more precisely the classical phase space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": ", and solution space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": ", of the Klein-Gordon field. From the Lagrangian density (3.1.4), we see that the momentum density, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pi"
+            },
+            {
+              "type": "text",
+              "content": ", of the Klein-Gordon field on the three-dimensional hypersurface, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_0"
+            },
+            {
+              "type": "text",
+              "content": ", corresponding to global inertial time "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t = 0"
+            },
+            {
+              "type": "text",
+              "content": " is given by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.448,
+            0.398,
+            0.946,
+            0.447
+          ],
+          "image_path": "images/page_51_equation_4.webp",
+          "content": "\\pi = \\frac {\\delta S}{\\delta \\dot {\\phi}} = \\dot {\\phi}\\tag{3.2.1}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.09,
+            0.471,
+            0.952,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thus, a point in phase space corresponds to a specification of the pair of functions "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi(x)"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pi(x)"
+            },
+            {
+              "type": "text",
+              "content": " on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_0"
+            },
+            {
+              "type": "text",
+              "content": ". However, in order to define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " precisely, we must specify precisely what class of functions are permitted. This is largely at our discretion, limited only by the following considerations: We need a sufficiently \"nice\" class of functions in order that mathematical structures such as the symplectic form (see below) are well defined. However, the choice of functions cannot be so restrictive that the local degrees of freedom of the system are inhibited. The class of functions comprised by \"Schwartz space\" (see, e.g., Reed and Simon (1980)) meets these criteria and is most commonly chosen for quantum field theory in Minkowski spacetime. However, the notion of Schwartz space does not generalize to a general, curved spacetime. Hence, we shall define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " to consist of initial data which are smooth and of compact support on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_0"
+            },
+            {
+              "type": "text",
+              "content": ", i.e.,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.269,
+            0.802,
+            0.947,
+            0.824
+          ],
+          "image_path": "images/page_51_equation_6.webp",
+          "content": "\\mathfrak {M} \\equiv \\{[ \\phi , \\pi ] \\mid \\phi : \\Sigma_ {0} \\to \\mathbb {R}, \\pi : \\Sigma_ {0} \\to \\mathbb {R}; \\phi , \\pi \\in C _ {0} ^ {\\infty} (\\Sigma_ {0}) \\}\\tag{3.2.2}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.092,
+            0.844,
+            0.952,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By the well posedness of the initial value formulation for eq. (3.1.2) (see section 4.1 below), it follows that every point of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " uniquely determines a solution to the Klein-Gordon equation. We define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": " to"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 52,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.399,
+            0.024,
+            0.804,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.864,
+            0.026,
+            0.9,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "37"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.032,
+            0.062,
+            0.793,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "be the space of solutions which arise from initial data in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.032,
+            0.085,
+            0.899,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Lagrangian (3.1.4) gives rise to a symplectic structure "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega: \\mathfrak{M} \\times \\mathfrak{M} \\to \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " via"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.219,
+            0.144,
+            0.896,
+            0.171
+          ],
+          "image_path": "images/page_52_equation_4.webp",
+          "content": "\\Omega \\{[ \\phi_ {1}, \\pi_ {1} ], [ \\phi_ {2}, \\pi_ {2} ] \\} = \\int_ {\\Sigma_ {0}} \\mathrm{d} ^ {3} x (\\pi_ {1} \\phi_ {2} - \\pi_ {2} \\phi_ {1})\\tag{3.2.3}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.033,
+            0.195,
+            0.9,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Again, the \"symplectic product\" is conserved for solutions, thus giving rise to a natural symplectic structure (also denoted "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": ") on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.034,
+            0.238,
+            0.9,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The fundamental Poisson brackets on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " can be expressed as (see eq. (2.1.10) above)"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.142,
+            0.301,
+            0.896,
+            0.329
+          ],
+          "image_path": "images/page_52_equation_7.webp",
+          "content": "\\left\\{\\Omega \\big ([ \\phi_ {1}, \\pi_ {1} ], \\cdot \\big), \\Omega \\big ([ \\phi_ {2}, \\pi_ {2} ], \\cdot \\big) \\right\\} = - \\Omega \\big ([ \\phi_ {1}, \\pi_ {1} ], [ \\phi_ {2}, \\pi_ {2} ])\\tag{3.2.4}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.033,
+            0.351,
+            0.9,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that the significant advantage of eq. (2.1.10) over eqs. (2.1.7)-(2.1.8) now can be seen, since no natural choice of basis of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " exists; in particular, the (real and imaginary parts of) plane wave solutions do not lie in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": ". Note also that if we choose "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[\\phi_1, \\pi_1] = [0, f_1]"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[\\phi_2, \\pi_2] = [f_2, 0]"
+            },
+            {
+              "type": "text",
+              "content": ", eq. (3.2.4) takes the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.364,
+            0.477,
+            0.897,
+            0.504
+          ],
+          "image_path": "images/page_52_equation_9.webp",
+          "content": "\\left\\{\\int f _ {1} \\phi , \\int f _ {2} \\pi \\right\\} = \\int f _ {1} f _ {2}\\tag{3.2.5}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.033,
+            0.525,
+            0.9,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Here \" "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\int f_{1}\\phi"
+            },
+            {
+              "type": "text",
+              "content": " means the function on M whose value at point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[\\phi,\\pi]"
+            },
+            {
+              "type": "text",
+              "content": " is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\int f_{1}\\phi"
+            },
+            {
+              "type": "text",
+              "content": ".) Equation (3.2.5) can be re-expressed more loosely in the familiar form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.32,
+            0.61,
+            0.897,
+            0.637
+          ],
+          "image_path": "images/page_52_equation_11.webp",
+          "content": "\\{\\phi (\\mathsf {x} _ {1}), \\pi (\\mathsf {x} _ {2}) \\} = \\delta (\\mathsf {x} _ {1} - \\mathsf {x} _ {2})\\tag{3.2.6}"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.033,
+            0.658,
+            0.902,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We wish to construct a quantum theory in which the functions "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega([\\phi,\\pi],\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " on the classical phase space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " are represented (irreducibly) by operators "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega}([\\phi,\\pi],\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " satisfying the commutation relations corresponding to (3.2.4), namely,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.766,
+            0.898,
+            0.793
+          ],
+          "image_path": "images/page_52_equation_13.webp",
+          "content": "\\left[ \\hat {\\Omega} ([ \\phi_ {1}, \\pi_ {1} ], \\cdot), \\hat {\\Omega} ([ \\phi_ {2}, \\pi_ {2} ], \\cdot) \\right] = - \\mathrm{i} \\Omega ([ \\phi_ {1}, \\pi_ {1} ], [ \\phi_ {2}, \\pi_ {2} ]) \\mathrm{I}\\tag{3.2.7}"
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.031,
+            0.816,
+            0.904,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As in the finite dimensional case, we will freely make use of the correspondence between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, equivalently, we seek to obtain operators "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega}(\\psi,\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " satisfying the analog of eq. (3.2.7) for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi\\in\\delta"
+            },
+            {
+              "type": "text",
+              "content": ". Motivated by the ideas and results of the previous subsection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 53,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.094,
+            0.028,
+            0.129,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "38"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.191,
+            0.027,
+            0.323,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.065,
+            0.949,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(as well as those for the finite degree of freedom case), we construct the quantum theory as follows: Given any "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": ", we decompose it into its parts which oscillate with positive and negative frequency with respect to time:"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.441,
+            0.166,
+            0.946,
+            0.188
+          ],
+          "image_path": "images/page_53_equation_3.webp",
+          "content": "\\psi = \\psi^ {+} + \\psi^ {-}\\tag{3.2.8}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.089,
+            0.21,
+            0.951,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(A mathematically precise prescription for this decomposition will be given in section 4.3 in the more general context of a Klein-Gordon field in a curved, stationary spacetime.) Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}+}"
+            },
+            {
+              "type": "text",
+              "content": " denote the subspace spanned by the positive frequency parts of solutions in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": ". (Note, however, that since a positive frequency solution can be extended to a holomorphic function in the lower-half complex-t plane, it follows from the \"edge of the wedge\" theorem (see Streater and Wightman (1964)) that any nonzero element of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}+}"
+            },
+            {
+              "type": "text",
+              "content": " cannot have initial data of compact support, and hence cannot lie in the complexification, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ", of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": ". The awkwardness caused by this would have been alleviated if we had chosen "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " to be the space of solutions with initial data in Schwartz space.) On "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}+}"
+            },
+            {
+              "type": "text",
+              "content": ", we define the Klein-Gordon inner product by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.39,
+            0.502,
+            0.946,
+            0.523
+          ],
+          "image_path": "images/page_53_equation_5.webp",
+          "content": "(\\psi^ {+}, \\chi^ {+}) = - i \\Omega (\\overline {{\\psi}} ^ {+}, \\chi^ {+})\\tag{3.2.9}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.09,
+            0.545,
+            0.951,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Here the definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": " has been extended to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}+}"
+            },
+            {
+              "type": "text",
+              "content": " using eq. (3.2.3), and it can be shown that this extension is well defined and that the right side of eq. (3.2.9) is positive-definite, provided that, in the case of a massless Klein-Gordon field, the Minkowski spacetime dimension is greater than two. (\"Infra-red divergences\" occur for the massless Klein-Gordon field in two spacetime dimensions, i.e., in general, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi^{+}"
+            },
+            {
+              "type": "text",
+              "content": " will fall off too slowly at infinity to allow "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": " to be defined.) We then Cauchy-complete "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}+}"
+            },
+            {
+              "type": "text",
+              "content": " in the norm defined by this inner product to obtain a complex Hilbert space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " (see Appendix A.1). This provides a mathematically precise definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " without the need to \"put the field in a box\". Note that the association "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi\\to\\psi^{+}"
+            },
+            {
+              "type": "text",
+              "content": " yields a (real) linear one-to-one map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K:\\mathcal{S}\\to\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " which takes "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " into a dense subspace of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.092,
+            0.817,
+            0.952,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The quantum theory is specified as follows: We take the Hilbert space to be "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{F}_{s}(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": ". For each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": ", we define the operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega}(\\psi, \\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{F}_{s}(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 54,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.423,
+            0.032,
+            0.828,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.89,
+            0.034,
+            0.924,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "39"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.323,
+            0.074,
+            0.921,
+            0.1
+          ],
+          "image_path": "images/page_54_equation_2.webp",
+          "content": "\\hat {\\Omega} (\\psi , \\cdot) = \\mathrm{i} a (\\overline {{K \\psi}}) - \\mathrm{i} a ^ {\\dagger} (K \\psi)\\tag{3.2.10}"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.124,
+            0.924,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(see eq. (2.3.20) above). We take the Heisenberg representative of this observable to be"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.305,
+            0.189,
+            0.921,
+            0.215
+          ],
+          "image_path": "images/page_54_equation_4.webp",
+          "content": "\\hat {\\Omega} _ {H} (\\psi , \\cdot) = i a (\\overline {{K \\psi_ {t}}}) - i a ^ {\\dagger} (K \\psi_ {t})\\tag{3.2.11}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.239,
+            0.923,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(see eq. (2.3.21)) where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{t}"
+            },
+            {
+              "type": "text",
+              "content": "  is the solution whose initial data at time t equals the initial data for  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": "  at t = 0. As before, eq. (3.2.11) determines the Hamiltonian up to a multiple of the identity operator."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.302,
+            0.926,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compare this construction with that of the previous section, suppose again that \"space\" is a 3-torus of side L. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": " be the solution whose initial data at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t = 0"
+            },
+            {
+              "type": "text",
+              "content": " is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[0, L^{-3/2} \\cos k \\cdot x]"
+            },
+            {
+              "type": "text",
+              "content": ". Then by eqs. (3.2.3) and (3.1.7), the value of function "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega(\\psi, \\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " at a point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[\\phi, \\pi]"
+            },
+            {
+              "type": "text",
+              "content": " of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{M}"
+            },
+            {
+              "type": "text",
+              "content": " is just "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\operatorname{Re}(\\phi_k)"
+            },
+            {
+              "type": "text",
+              "content": ". Now, the positive and negative frequency parts of the solution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": " are"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.232,
+            0.452,
+            0.92,
+            0.474
+          ],
+          "image_path": "images/page_54_equation_7.webp",
+          "content": "\\psi^ {+} = \\mathrm{i} (2 \\omega_ {\\mathbf {k}}) ^ {- 1} L ^ {- 3 / 2} \\cos (\\mathbf {k} \\cdot \\mathbf {x}) \\exp (- \\mathrm{i} \\omega_ {\\mathbf {k}} t)\\tag{3.2.12}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.223,
+            0.484,
+            0.92,
+            0.504
+          ],
+          "image_path": "images/page_54_equation_8.webp",
+          "content": "\\psi^ {-} = - i (2 \\omega_ {\\mathbf {k}}) ^ {- 1} L ^ {- 3 / 2} \\cos (\\mathbf {k} \\cdot \\mathbf {x}) \\exp (+ i \\omega_ {\\mathbf {k}} t)\\tag{3.2.13}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.53,
+            0.254,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hence, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.287,
+            0.552,
+            0.92,
+            0.582
+          ],
+          "image_path": "images/page_54_equation_10.webp",
+          "content": "a (\\overline {{K \\psi}}) = - \\frac {\\mathrm{i}}{2} (2 \\omega_ {k}) ^ {- 1 / 2} (a _ {k} + a _ {- k})\\tag{3.2.14}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.606,
+            0.924,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a_{k}"
+            },
+            {
+              "type": "text",
+              "content": " denotes the annihilation operator associated with the normalized solution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(2\\omega_{k})^{-1/2} L^{-3/2} \\exp (ik \\cdot x - i\\omega_{k}t)"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, eq. (3.2.10) reduces to"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.257,
+            0.687,
+            0.92,
+            0.717
+          ],
+          "image_path": "images/page_54_equation_12.webp",
+          "content": "\\hat {\\Omega} (\\psi , \\cdot) = \\frac {1}{2} (2 \\omega_ {k}) ^ {- 1 / 2} (a _ {k} + a _ {- k}) + h. c.\\tag{3.2.15}"
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.052,
+            0.741,
+            0.926,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This agrees precisely with the expression for Re ( "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{k}"
+            },
+            {
+              "type": "text",
+              "content": " ) obtained from eq. (3.1.16). Similar results hold for Im ( "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{k}"
+            },
+            {
+              "type": "text",
+              "content": " ). Thus, our reformulation reproduces the quantum theory constructed in the previous section. However, the necessity of choosing a preferred, plane wave basis now has been completely eliminated, and we also have dispensed with the artifice of \"putting the field in a box\"."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.051,
+            0.867,
+            0.926,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although we have eliminated the need to choose a plane wave basis, it should be emphasized that there does remain one important"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 55,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.026,
+            0.119,
+            0.041
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "40"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.183,
+            0.025,
+            0.313,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.079,
+            0.063,
+            0.942,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "choice in our reformulation of the quantum theory: the specification of an appropriate subspace of (complex) solutions which is to serve as the Hilbert space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ". As discussed in section 2.3, in the case of finitely many oscillators, the choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " actually is irrelevant in that different choices of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " (satisfying properties (i)-(iii)) give rise to unitarily equivalent theories. Indeed, our choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " as the subspace of positive frequency solutions for finitely many, time-independent oscillators is \"preferred\" only in that it has the convenient feature of making the state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "10 > \\in \\mathfrak{F}_s(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": " a ground state of the Hamiltonian. However, as we shall see explicitly in section 4.4 below, the choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is not irrelevant in field theory. If our interest was solely to define quantum field theory in Minkowski spacetime, we could justify our selection of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " as the subspace of positive frequency solutions as being the natural one arising from the time translation invariance of the classical theory, which, in turn, is a consequence of the Poincaré invariance of the theory. However, in a general, nonstationary, curved spacetime, we will not have any criterion available (like Poincaré invariance) to select a unique, preferred choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", and we will have to deal with the large class of unitarily inequivalent constructions arising from our freedom to choose "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.081,
+            0.504,
+            0.942,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Therefore, it is important to understand exactly what freedom is available in the choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", i.e., to state precisely what conditions on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " are necessary and sufficient for the above construction of a quantum field theory to be mathematically well defined. In the case of finitely many oscillators, the freedom involved in choosing "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " was characterized in a very direct and simple fashion as the freedom of choosing a subspace of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying properties (i)-(iii) of section 2.3. However, when "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " is infinite dimensional, there is considerable awkwardness in attempting to characterize "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " in this manner. The main reason for this awkwardness is that, unlike the finite-dimensional case, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " must first be suitably \"enlarged\" (by Cauchy-completion) before "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " can be viewed as a subspace of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ". Indeed, we have already encountered this phenomenon in our construction above: No (nonzero) element of the Hilbert space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", of the standard Minkowski spacetime quantum field theory actually lies in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ", since all the solutions in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " have initial data of compact support, whereas no positive frequency solution can have this property. However, the required choice of \"enlargement\" of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " makes use of the inner product of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", and thus is really part of the specification of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 56,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.418,
+            0.029,
+            0.822,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.884,
+            0.03,
+            0.916,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "41"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.051,
+            0.067,
+            0.919,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consequently, there is considerable potential for \"circularity\" in attempting to define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " as a subspace of an enlarged "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta^{\\mathfrak{C}}"
+            },
+            {
+              "type": "text",
+              "content": ", and there is considerable advantage to a construction which, in effect, simultaneously specifies both the enlargement of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": " and the choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.05,
+            0.151,
+            0.92,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A much more satisfactory way of specifying the freedom involved in the choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is obtained by proceeding in the manner described at the end of chapter 2: We specify a real inner product "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu: \\mathcal{B} \\times \\mathcal{B} \\to \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying, for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_1 \\in \\mathcal{B}"
+            },
+            {
+              "type": "text",
+              "content": ","
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.283,
+            0.253,
+            0.915,
+            0.295
+          ],
+          "image_path": "images/page_56_equation_4.webp",
+          "content": "\\mu (\\psi_ {1}, \\psi_ {1}) = \\frac {1}{4} \\begin{array}{l l} \\text {I.u.b.} & [ \\Omega (\\psi_ {1}, \\psi_ {2}) ] ^ {2} \\\\ \\psi_ {2} \\neq 0 & \\mu (\\psi_ {2}, \\psi_ {2}) \\end{array}\\tag{3.2.16}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.051,
+            0.317,
+            0.92,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that eq. (3.2.16) differs from eq. (2.3.28) only in that we have replaced \"max\" by \"least upper bound\" (l.u.b.), since, in infinite dimensions, a maximum over all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{2} \\neq 0"
+            },
+            {
+              "type": "text",
+              "content": " need not be attained. Given such a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": ", we can enlarge "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": " to a real Hilbert space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": ", with inner product "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\psi_{1}, \\psi_{2}) = 2\\mu(\\psi_{1}, \\psi_{2})"
+            },
+            {
+              "type": "text",
+              "content": ", by taking its Hilbert space completion (see Appendix A.1) in the norm "
+            },
+            {
+              "type": "equation_inline",
+              "content": "2\\mu"
+            },
+            {
+              "type": "text",
+              "content": ". By eq. (3.2.16), the bilinear map, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega: \\delta \\times \\delta \\to \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": ", is bounded in the norm "
+            },
+            {
+              "type": "equation_inline",
+              "content": "2\\mu"
+            },
+            {
+              "type": "text",
+              "content": ", so we may extend its action to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta_{\\mu} \\times \\delta_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " by continuity. We then define the operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J: \\delta_{\\mu} \\to \\delta_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.266,
+            0.502,
+            0.916,
+            0.524
+          ],
+          "image_path": "images/page_56_equation_6.webp",
+          "content": "\\Omega (\\psi_ {1}, \\psi_ {2}) = 2 \\mu (\\psi_ {1}, J \\psi_ {2}) = (\\psi_ {1}, J \\psi_ {2})\\tag{3.2.17}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.049,
+            0.546,
+            0.921,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": " is bounded, existence of a bounded linear map, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": ", on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.17) follows from the Riesz lemma (see Appendix A.2) applied to a real Hilbert space.) From the antisymmetry of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": ", it follows immediately that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^{\\dagger} = -J"
+            },
+            {
+              "type": "text",
+              "content": ". However, eq. (3.2.16) is equivalent to the statement that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": " is norm preserving in the inner product "
+            },
+            {
+              "type": "equation_inline",
+              "content": "2\\mu"
+            },
+            {
+              "type": "text",
+              "content": ", i.e., "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^{\\dagger}J = I"
+            },
+            {
+              "type": "text",
+              "content": ". Hence, in particular, we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^{2} = -I"
+            },
+            {
+              "type": "text",
+              "content": ", and, consequently, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": " endows "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " with a complex structure. Thus, we have shown that a specification of an inner product, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": ", satisfying eq. (3.2.16) gives rise to a complex structure, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": ", on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": ". Note that, conversely, the specification of a complex structure, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": ", on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " for which "
+            },
+            {
+              "type": "equation_inline",
+              "content": "-\\Omega(\\psi_{1}, J\\psi_{2})"
+            },
+            {
+              "type": "text",
+              "content": " is a positive definite inner product would give rise, via eq. (3.2.17), to a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.16), so one can view the specification of an inner product, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": ", on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.16) as being roughly equivalent to the specification of a complex structure, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": ", on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying the condition that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "-\\Omega(\\psi_{1}, J\\psi_{2})"
+            },
+            {
+              "type": "text",
+              "content": " is positive definite. However, this equivalence is only rough because only a small class of complex structures obtained from the collection of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": "'s which satisfy eq."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 57,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.018,
+            0.126,
+            0.034
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "42"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.189,
+            0.018,
+            0.32,
+            0.035
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.087,
+            0.056,
+            0.862,
+            0.076
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3.2.16) would actually map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " into itself (rather than into "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": ")."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.086,
+            0.077,
+            0.943,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We now complexify "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " and extend the actions of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega, \\mu"
+            },
+            {
+              "type": "text",
+              "content": ", and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": " from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}"
+            },
+            {
+              "type": "text",
+              "content": " to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " by complex linearity. We define a (complex) inner product on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.403,
+            0.142,
+            0.94,
+            0.164
+          ],
+          "image_path": "images/page_57_equation_4.webp",
+          "content": "(\\psi_ {1}, \\psi_ {2}) = 2 \\mu (\\overline {{\\psi}} _ {1}, \\psi_ {2})\\tag{3.2.18}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.087,
+            0.186,
+            0.943,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_1, \\psi_2 \\in \\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ", thus making "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " into a (complex) Hilbert space. To obtain the desired complex Hilbert subspace "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H} \\subset \\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ", we note that iJ: "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}} \\to \\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " is self-adjoint. From the spectral theorem, it then follows that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " decomposes into two orthogonal eigensubspaces of J (with eigenvalues "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pm i"
+            },
+            {
+              "type": "text",
+              "content": "), which are easily seen to be complex conjugates of each other. We define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H} \\subset \\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " to be the eigensubspace with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J = +i"
+            },
+            {
+              "type": "text",
+              "content": ". It then follows directly that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " satisfies properties (i)-(iii) of section 2.3, with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " replaced by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " in property (ii). Thus, this construction generalizes to infinite dimensions the prescription for the finite dimensional case given in the last paragraph of section 2.3."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.087,
+            0.419,
+            0.944,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This construction shows that a choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " can be specified in a mathematically precise manner by a choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.16). Furthermore, note that the construction allows us to define the map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K:\\mathcal{S}_{\\mu}^{\\mathbb{C}}\\to\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " to be the orthogonal projection (in the inner product (3.2.18)) onto the subspace, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": ". The restriction of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K"
+            },
+            {
+              "type": "text",
+              "content": " to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " defines a real-linear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K:\\mathcal{S}\\to\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " with dense range in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " such that for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{1},\\psi_{2}\\in\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": ","
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.306,
+            0.588,
+            0.94,
+            0.642
+          ],
+          "image_path": "images/page_57_equation_7.webp",
+          "content": "\\begin{array}{r l} (K \\psi_ {1}, K \\psi_ {2}) _ {\\mathfrak {X}} & = - i \\Omega (\\overline {{K \\psi_ {1}}}, K \\psi_ {2}) \\\\ & = \\mu (\\psi_ {1}, \\psi_ {2}) - \\frac {i}{2} \\Omega (\\psi_ {1}, \\psi_ {2}) \\end{array}\\tag{3.2.19}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.089,
+            0.665,
+            0.373,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In particular, we have,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.334,
+            0.706,
+            0.94,
+            0.737
+          ],
+          "image_path": "images/page_57_equation_9.webp",
+          "content": "\\mathrm{Im} (K \\psi_ {1}, K \\psi_ {2}) _ {\\mathfrak {X}} = - \\frac {1}{2} \\Omega (\\psi_ {1}, \\psi_ {2})\\tag{3.2.20}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.088,
+            0.76,
+            0.944,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conversely, a specification of a Hilbert space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " together with a real-linear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K:\\mathcal{S}\\to\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " which satisfies eq. (3.2.20) and whose range is dense in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " gives rise, via eq. (3.2.19), to a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " which satisfies eq. (3.2.16). This shows that the freedom involved in choosing "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is completely characterized by a choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " which satisfies eq. (3.2.16)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.157,
+            0.887,
+            0.944,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Actually, it is possible to consider even more general con-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 58,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.411,
+            0.031,
+            0.816,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.878,
+            0.032,
+            0.913,
+            0.048
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "43"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.069,
+            0.914,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "structions in which "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " merely satisfies the inequality (2.3.27) and, correspondingly, only the complexification of the range of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K"
+            },
+            {
+              "type": "text",
+              "content": " restricted to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " is dense in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " (so that the span of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " and its complex conjugate space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathcal{H}}"
+            },
+            {
+              "type": "text",
+              "content": ", is \"larger\" than "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}_{\\mu^{\\mathbb{C}}}"
+            },
+            {
+              "type": "text",
+              "content": "). (Details of this more general construction can be found in Appendix A of Kay and Wald (1991).) Indeed, in the algebraic formulation (see section 4.5 below), it is natural to consider a far wider class of quantum field theory constructions. However, the class of constructions arising from a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.16) comprises the class most closely analogous to the quantum theory of finitely many oscillators, and—until we discuss the algebraic formulation—we shall restrict attention to this class."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.043,
+            0.32,
+            0.913,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Once we have chosen "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " via a choice of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " satisfying eq. (3.2.16), the remainder of specification of the quantum field theory construction is straightforward: We take the Hilbert space of the quantum field theory to be "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_{\\mathrm{s}}(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": ". The fundamental observables "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega} (\\psi ,\\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_s(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": " then are defined by eq. (3.2.10), where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "K"
+            },
+            {
+              "type": "text",
+              "content": " is determined by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu"
+            },
+            {
+              "type": "text",
+              "content": " as described above."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.041,
+            0.445,
+            0.914,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We conclude this section by showing that—in any of these constructions (including, of course, the original, standard construction)—the operator (3.2.10) actually can be re-interpreted as a spacetime average of the (Heisenberg) operator representing the value of the field. This will enable us to give a rigorous meaning to eq. (3.1.19), with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}"
+            },
+            {
+              "type": "text",
+              "content": " viewed as an \"operator-valued distribution\"."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.042,
+            0.571,
+            0.916,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This re-interpretation arises from a relationship between classical solutions to eq. (3.1.2) and the vector space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{T} = \\mathrm{C}_{0}^{\\infty}(\\mathbb{R}^{4})"
+            },
+            {
+              "type": "text",
+              "content": ", of test functions on Minkowski spacetime, i.e., "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{T}"
+            },
+            {
+              "type": "text",
+              "content": " is comprised by functions on Minkowski spacetime which are smooth and of compact support. Recall that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\mathcal{A},\\Omega)"
+            },
+            {
+              "type": "text",
+              "content": " was defined to be the symplectic vector space of solutions to eq. (3.1.2) with initial data, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "[\\phi ,\\pi ]"
+            },
+            {
+              "type": "text",
+              "content": ", lying in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{C}_0^\\infty (\\Sigma_0)"
+            },
+            {
+              "type": "text",
+              "content": ". Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f\\in \\mathfrak{T}"
+            },
+            {
+              "type": "text",
+              "content": " and let Af and Rf denote, respectively, the advanced and retarded solutions to the Klein-Gordon equation with source f, so that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.242,
+            0.777,
+            0.911,
+            0.798
+          ],
+          "image_path": "images/page_58_equation_6.webp",
+          "content": "(\\partial^ {a} \\partial_ {a} - m ^ {2}) (A f) = f, (\\partial^ {a} \\partial_ {a} - m ^ {2}) (R f) = f\\tag{3.2.21}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.042,
+            0.82,
+            0.913,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with Af = 0 outside the causal past of the support of f, and Rf = 0 outside the causal future of the support of f. Then"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.402,
+            0.881,
+            0.911,
+            0.901
+          ],
+          "image_path": "images/page_58_equation_8.webp",
+          "content": "E f \\equiv A f - R f\\tag{3.2.22}"
+        }
+      ]
+    },
+    {
+      "page_idx": 59,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.093,
+            0.027,
+            0.129,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "44"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.191,
+            0.026,
+            0.322,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.087,
+            0.063,
+            0.949,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "is a solution to the homogeneous equation (3.1.2). Furthermore the initial data for this solution lies in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "C_0^\\infty(\\Sigma_0)"
+            },
+            {
+              "type": "text",
+              "content": ". Hence, we obtain a linear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E: \\mathcal{T} \\to \\mathcal{B}"
+            },
+            {
+              "type": "text",
+              "content": ". The key properties of this map are stated in the following lemma:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.088,
+            0.168,
+            0.947,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lemma 3.2.1 : The map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E: \\mathcal{T} \\to \\delta"
+            },
+            {
+              "type": "text",
+              "content": " satisfies the following three properties. (1) "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E"
+            },
+            {
+              "type": "text",
+              "content": " is onto, i.e., every "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\delta"
+            },
+            {
+              "type": "text",
+              "content": " can be expressed as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi = Ef"
+            },
+            {
+              "type": "text",
+              "content": " for some "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ". (2) "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Ef = 0"
+            },
+            {
+              "type": "text",
+              "content": " if and only if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f = (\\partial^{a} \\partial_{a} - m^{2})g"
+            },
+            {
+              "type": "text",
+              "content": " for some "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ". (3) For all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\delta"
+            },
+            {
+              "type": "text",
+              "content": " and all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ", we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.403,
+            0.27,
+            0.944,
+            0.292
+          ],
+          "image_path": "images/page_59_equation_4.webp",
+          "content": "\\int \\psi f d ^ {4} x = \\Omega (E f, \\psi)\\tag{3.2.23}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.089,
+            0.314,
+            0.944,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof : To prove property (1), let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{B}"
+            },
+            {
+              "type": "text",
+              "content": ". Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi"
+            },
+            {
+              "type": "text",
+              "content": " be any smooth function on spacetime such that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi = 0"
+            },
+            {
+              "type": "text",
+              "content": " for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t \\leq 0"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi = 1"
+            },
+            {
+              "type": "text",
+              "content": " for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t \\geq 1"
+            },
+            {
+              "type": "text",
+              "content": ", and define"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.404,
+            0.374,
+            0.944,
+            0.395
+          ],
+          "image_path": "images/page_59_equation_6.webp",
+          "content": "f = - (\\partial^ {a} \\partial_ {a} - m ^ {2}) (\\chi \\psi)\\tag{3.2.24}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.089,
+            0.417,
+            0.946,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ". Furthermore, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Af = (1 - \\chi)\\psi"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Rf = -\\chi \\psi"
+            },
+            {
+              "type": "text",
+              "content": ", since these quantities solve the inhomogeneous Klein-Gordon equation with the correct boundary conditions. Hence, we obtain "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Ef = \\psi"
+            },
+            {
+              "type": "text",
+              "content": ", as we desired to show."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.089,
+            0.501,
+            0.944,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To prove property (2), we note that if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f = (\\partial^{a} \\partial_{a} - m^{2})g"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Af = Rf = g"
+            },
+            {
+              "type": "text",
+              "content": ", so "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Ef = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Conversely, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Ef = 0"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Af = Rf"
+            },
+            {
+              "type": "text",
+              "content": ", so both "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Af"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Rf"
+            },
+            {
+              "type": "text",
+              "content": " lie in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{T}"
+            },
+            {
+              "type": "text",
+              "content": ". But we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.422,
+            0.582,
+            0.944,
+            0.603
+          ],
+          "image_path": "images/page_59_equation_9.webp",
+          "content": "\\mathsf {f} = (\\partial^ {\\mathsf {a}} \\partial_ {\\mathsf {a}} - \\mathsf {m} ^ {2}) \\mathsf {A f}\\tag{3.2.25}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.091,
+            0.625,
+            0.578,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and thus "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f = (\\partial^a \\partial_a - m^2)g"
+            },
+            {
+              "type": "text",
+              "content": " with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g = Af \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.089,
+            0.647,
+            0.949,
+            0.731
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Finally, to prove property (3), let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{B}"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ", and choose "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t_1"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t_2 \\in \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f = 0"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t \\in [t_1, t_2]"
+            },
+            {
+              "type": "text",
+              "content": ". Then, integrating by parts twice and using the fact that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": " satisfies (3.1.2) we obtain the following version of Green's identity:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.158,
+            0.748,
+            0.945,
+            0.848
+          ],
+          "image_path": "images/page_59_equation_12.webp",
+          "content": "\\begin{array}{r l} \\int d ^ {4} x \\psi (\\partial^ {a} \\partial_ {a} - m ^ {2}) A f & = \\int_ {t \\in [ t _ {1}, t _ {2} ]} d ^ {4} x \\psi (\\partial^ {a} \\partial_ {a} - m ^ {2}) A f \\\\ & = \\int_ {t _ {1}} d ^ {3} x \\left[ \\psi \\frac {\\partial (A f)}{\\partial t} - (A f) \\frac {\\partial \\psi}{\\partial t} \\right] \\end{array}\\tag{3.2.26}"
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.09,
+            0.873,
+            0.947,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, on the hypersurface "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t = t_1"
+            },
+            {
+              "type": "text",
+              "content": ", we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Rf = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Hence, taking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 60,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.414,
+            0.024,
+            0.821,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.883,
+            0.026,
+            0.918,
+            0.041
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "45"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.045,
+            0.062,
+            0.917,
+            0.101
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "account of eq. (3.2.25) and the definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega"
+            },
+            {
+              "type": "text",
+              "content": " (see eq. (3.2.3)), we obtain"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.376,
+            0.101,
+            0.914,
+            0.123
+          ],
+          "image_path": "images/page_60_equation_3.webp",
+          "content": "\\int \\mathrm{d} ^ {4} x \\psi f = \\Omega (E f, \\psi)\\tag{3.2.27}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.045,
+            0.146,
+            0.364,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "as we desired to show. □"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.044,
+            0.187,
+            0.919,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The third property, eq. (3.2.27), of lemma 3.2.1 shows that for each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": ", the function "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Omega(Ef, \\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\delta"
+            },
+            {
+              "type": "text",
+              "content": " is equal to what one would obtain by averaging the solution over spacetime, weighted by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": ". This suggests that in the quantum theory, we should identify the (Schrodinger) operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega}(Ef, \\cdot)"
+            },
+            {
+              "type": "text",
+              "content": "—defined by eq. (3.2.10)—with the spacetime average of the (Heisenberg) quantum field operator, weighted by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": ". More precisely, define the operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}(f)"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.244,
+            0.345,
+            0.913,
+            0.369
+          ],
+          "image_path": "images/page_60_equation_6.webp",
+          "content": "\\hat {\\phi} (f) = \\hat {\\Omega} (E f, \\cdot) = i a (\\overline {{K (E f)}}) - i a ^ {\\dagger} (K (E f))\\tag{3.2.28}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.045,
+            0.393,
+            0.919,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}(f)"
+            },
+            {
+              "type": "text",
+              "content": " has the interpretation of being the spacetime average (weighted by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": ") of the Heisenberg operator representing the value of the field at point "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x"
+            },
+            {
+              "type": "text",
+              "content": " at time "
+            },
+            {
+              "type": "equation_inline",
+              "content": "t"
+            },
+            {
+              "type": "text",
+              "content": ". Indeed, eq. (3.2.28) corresponds to what one would obtain by multiplying the formal expression (3.1.19) by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": " and integrating over spacetime. Thus, although eq. (3.1.19) is mathematically ill-defined, eq. (3.2.28) provides a mathematically rigorous definition of the Heisenberg field operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}"
+            },
+            {
+              "type": "text",
+              "content": " as an \"operator-valued distribution\" on spacetime, i.e. as a map from test functions into operators on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_s(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.043,
+            0.582,
+            0.918,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that we may view the collection of all \"smeared field operators\", defined by eq. (3.2.28), as comprising the fundamental observables of the quantum field theory, since by property (1) of lemma 3.2.1, the specification of these observables for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in \\mathfrak{T}"
+            },
+            {
+              "type": "text",
+              "content": " is equivalent to the specification of the observables "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\Omega}(\\psi, \\cdot)"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{B}"
+            },
+            {
+              "type": "text",
+              "content": ". Note also that the field operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\phi}"
+            },
+            {
+              "type": "text",
+              "content": " satisfies the distributional version of the Klein-Gordon equation, eq. (3.1.2), in the sense that for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g \\in \\mathfrak{T}"
+            },
+            {
+              "type": "text",
+              "content": " we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.233,
+            0.755,
+            0.913,
+            0.778
+          ],
+          "image_path": "images/page_60_equation_9.webp",
+          "content": "\\hat {\\phi} ([ \\partial^ {a} \\partial_ {a} - m ^ {2} ] g) = \\hat {\\Omega} (E [ \\partial^ {a} \\partial_ {a} - m ^ {2} ] g, \\cdot) = 0\\tag{3.2.29}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.043,
+            0.803,
+            0.918,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where property (2) of lemma 3.2.1 was used. In addition, note that in terms of the \"smeared field operators\", the fundamental commutation relations are"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 61,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.095,
+            0.016,
+            0.13,
+            0.032
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "46"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.192,
+            0.015,
+            0.324,
+            0.032
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.334,
+            0.055,
+            0.945,
+            0.122
+          ],
+          "image_path": "images/page_61_equation_2.webp",
+          "content": "\\begin{array}{r l} [ \\hat {\\phi} (f), \\hat {\\phi} (g) ] & = [ \\hat {\\Omega} (E f, \\cdot), \\hat {\\Omega} (E g, \\cdot) ] \\\\ & = - i \\Omega (E f, E g) \\\\ & = - i E (f, g) \\end{array}\\tag{3.2.30}"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.089,
+            0.145,
+            0.948,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where property (3) of lemma 3.2.1 was used and where we have written "
+            },
+            {
+              "type": "equation_inline",
+              "content": "E(f,g) \\equiv \\int fEg \\, d^4x"
+            },
+            {
+              "type": "text",
+              "content": ". Equation (3.2.30) frequently is expressed more loosely as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.379,
+            0.206,
+            0.945,
+            0.23
+          ],
+          "image_path": "images/page_61_equation_4.webp",
+          "content": "[ \\widehat {\\phi} (\\mathbf {x}), \\widehat {\\phi} (\\mathbf {x} ^ {\\prime}) ] = - \\mathrm{i} E (\\mathbf {x}, \\mathbf {x} ^ {\\prime})\\tag{3.2.31}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.161,
+            0.252,
+            0.945,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Finally, note that it follows immediately from eq. (3.2.28) that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.327,
+            0.292,
+            0.944,
+            0.345
+          ],
+          "image_path": "images/page_61_equation_6.webp",
+          "content": "\\begin{array}{l l} <   0 | \\widehat {\\phi} (f) \\widehat {\\phi} (g) | 0 > & = (K E f, K E g) _ {\\mathfrak {H}} \\\\ & = \\mu (E f, E g) - \\frac {i}{2} E (f, g) \\end{array}\\tag{3.2.32}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.369,
+            0.949,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where eq. (3.2.19) was used in the second line. Thus, the bilinear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu: \\delta \\times \\delta \\to \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " used to construct the quantum field theory is directly and simply related to the real part of the \"two-point function\", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<0|\\hat{\\phi}(x)\\hat{\\phi}(x')|0>"
+            },
+            {
+              "type": "text",
+              "content": ", of the quantum field in the vacuum state defined by the construction."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.092,
+            0.495,
+            0.483,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.3 Particle Interpretation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.091,
+            0.526,
+            0.95,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the previous two sections, we presented the quantum theory of a Klein-Gordon field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": " in Minkowski spacetime without ever mentioning the word \"particle\". This contrasts sharply with most presentations of quantum field theory, wherein one attempts at the outset to obtain a quantum theory of a relativistic particle, and ends up constructing a quantum field theory only because the theory of a relativistic particle runs into some mathematical difficulties. In such presentations, a particle interpretation of the states of the quantum field usually is taken for granted, since the Hilbert space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", makes its first appearance in the attempt to define a Hilbert space for a single relativistic particle, and the Fock space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_{\\mathrm{s}}(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": ", initially appears in the attempt to allow multiparticle states. However, irrespective of the manner in which the formulation of quantum field theory is introduced, the interpretation of the states of a quantum field in terms of \"particles\" requires justification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.091,
+            0.844,
+            0.951,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As our presentation makes manifest, quantum field theory is the quantum theory of a field, not a theory of \"particles\". However, when we consider the manner in which a quantum field interacts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 62,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.4,
+            0.022,
+            0.805,
+            0.04
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.868,
+            0.023,
+            0.902,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "47"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.03,
+            0.061,
+            0.904,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with other systems to which it is coupled, an interpretation of the states in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_{\\mathrm{s}}(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": " in terms of \"particles\" naturally arises. It is, of course, essential that this be the case if quantum field theory is to describe observed phenomena, since \"particle-like\" behavior is commonly observed. Indeed, experiments designed to explore quantum field phenomena are usually referred to as \"particle physics\" experiments."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.031,
+            0.208,
+            0.904,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In this section, we shall illustrate how a particle interpretation of states in the standard quantum field theory in Minkowski spacetime arises by analyzing a simple model coupling of a quantum field to a two-level quantum mechanical system (Unruh and Wald 1984). This analysis provides a good illustration of the nature—and limitations—of the notion of \"particles\" in quantum field theory in flat spacetime. The limitations of this notion are considerably greater in curved spacetime, where a useful particle interpretation of states does not, in general, exist."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.031,
+            0.396,
+            0.904,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider a two level quantum mechanical system which is linearly coupled to a Klein-Gordon quantum field, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": ", in Minkowski spacetime. More precisely, we consider a combined system whose total Hamiltonian is time-independent and is of the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.365,
+            0.497,
+            0.9,
+            0.519
+          ],
+          "image_path": "images/page_62_equation_5.webp",
+          "content": "H = H _ {\\phi} + H _ {q} + H _ {\\text {int}}\\tag{3.3.1}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.032,
+            0.541,
+            0.904,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Here, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "H_{\\phi}"
+            },
+            {
+              "type": "text",
+              "content": " denotes the Hamiltonian of the free Klein-Gordon field theory constructed in the previous section. The unperturbed two-level quantum system is taken to have energy eigenstates "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|\\mathfrak{X}_0\\rangle"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|\\mathfrak{X}_1\\rangle"
+            },
+            {
+              "type": "text",
+              "content": ", with energies 0 and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": " respectively, so its (unperturbed) Hamiltonian is taken to have the form"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.393,
+            0.663,
+            0.901,
+            0.685
+          ],
+          "image_path": "images/page_62_equation_7.webp",
+          "content": "H _ {q} = \\sigma A ^ {\\dagger} A\\tag{3.3.2}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.033,
+            0.705,
+            0.477,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the operator A is defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.321,
+            0.745,
+            0.902,
+            0.768
+          ],
+          "image_path": "images/page_62_equation_9.webp",
+          "content": "\\mathrm{A} | \\mathfrak {X} _ {0} > = 0, \\quad \\mathrm{A} | \\mathfrak {X} _ {1} > = | \\mathfrak {X} _ {0} >\\tag{3.3.3}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.033,
+            0.79,
+            0.831,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We choose the interaction Hamiltonian,  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "H_{int}"
+            },
+            {
+              "type": "text",
+              "content": " , of this model to be"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.284,
+            0.828,
+            0.902,
+            0.858
+          ],
+          "image_path": "images/page_62_equation_11.webp",
+          "content": "\\mathrm{H} _ {\\text {int}} = \\varepsilon (\\mathrm{t}) \\int \\mathrm{d} ^ {3} \\mathrm{x} \\hat {\\phi} (\\mathrm{x}) [ \\mathrm{F} (\\mathrm{x}) \\mathrm{A} + \\mathrm{h.c.} ]\\tag{3.3.4}"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.033,
+            0.882,
+            0.906,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the spatial function "
+            },
+            {
+              "type": "equation_inline",
+              "content": "F(\\mathbf{x})"
+            },
+            {
+              "type": "text",
+              "content": " is in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "C_0^\\infty (\\mathbb{R}^3)"
+            },
+            {
+              "type": "text",
+              "content": ", and the coupling con-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 63,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.104,
+            0.023,
+            0.139,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "48"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.202,
+            0.021,
+            0.333,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.099,
+            0.059,
+            0.957,
+            0.101
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "stant "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon(t)"
+            },
+            {
+              "type": "text",
+              "content": " is smoothly \"turned on\" and \"turned off\" at finite times, so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon \\in C_0^\\infty(\\mathbb{R})"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.099,
+            0.102,
+            0.96,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We wish to calculate—to lowest order in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": "—the transitions of the two-level system induced by its coupling to the field, as well as the resulting changes in the state of the field. As in most calculations in time-dependent perturbation theory, it is convenient to work in the \"interaction picture\". From the definition, (3.3.3), of A, it follows immediately that in the interaction picture, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.441,
+            0.245,
+            0.955,
+            0.267
+          ],
+          "image_path": "images/page_63_equation_4.webp",
+          "content": "\\mathsf {A} _ {I} (t) = \\mathrm{e} ^ {- \\mathrm{i} \\sigma t} \\mathsf {A} _ {s}\\tag{3.3.5}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.1,
+            0.289,
+            0.959,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A_{s}"
+            },
+            {
+              "type": "text",
+              "content": "  denotes the (time-independent) Schrodinger picture operator. Hence, in the interaction representation, the interaction Hamiltonian can be expressed as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.267,
+            0.369,
+            0.955,
+            0.399
+          ],
+          "image_path": "images/page_63_equation_6.webp",
+          "content": "(H _ {\\text {int}}) _ {I} = \\int d ^ {3} x [ \\varepsilon (t) e ^ {- i \\sigma t} F (\\mathbf {x}) \\phi_ {I} (t, \\mathbf {x}) A _ {s} + h. c. ]\\tag{3.3.6}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.102,
+            0.422,
+            0.959,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We consider the case where initially (i.e., before the interaction is \"turned on\"), the two-level system is in an arbitrary state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|\\mathfrak{X}>"
+            },
+            {
+              "type": "text",
+              "content": " and the field is in the state"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.355,
+            0.505,
+            0.956,
+            0.528
+          ],
+          "image_path": "images/page_63_equation_8.webp",
+          "content": "\\mathrm{In} _ {\\psi} > \\equiv (0,.., 0, \\psi^ {a _ {1}} \\dots \\psi^ {a _ {n}}, 0, \\dots)\\tag{3.3.7}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.102,
+            0.549,
+            0.962,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for some "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " with unit norm, where the Fock space index notation used here is explained in Appendix A.3. (In standard terminology, the state (3.3.7) normally would be called an \"n-particle state\", with all the individual particles in state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": ". However, I shall refrain from using such terminology at this stage, since the goal of the analysis here is precisely to investigate to what extent this terminology is justified.) Thus, we assume that the initial state of the full system is"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.437,
+            0.715,
+            0.957,
+            0.737
+          ],
+          "image_path": "images/page_63_equation_10.webp",
+          "content": "| \\Psi_ {i} > = | \\mathfrak {X} > | n _ {\\psi} >\\tag{3.3.8}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.103,
+            0.76,
+            0.962,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then, from the standard formulas of time-dependent perturbation theory, we find that to first order in  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": " , the final joint state of the two-level and field system is"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.36,
+            0.842,
+            0.959,
+            0.896
+          ],
+          "image_path": "images/page_63_equation_12.webp",
+          "content": "\\left| \\Psi_ {i} > = \\left[ I - i \\int_ {- \\infty} ^ {\\infty} d t (H _ {i n t}) _ {I} \\right] \\right| \\Psi_ {i} >\\tag{3.3.9}"
+        }
+      ]
+    },
+    {
+      "page_idx": 64,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.407,
+            0.022,
+            0.81,
+            0.04
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.871,
+            0.024,
+            0.906,
+            0.039
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "49"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.059,
+            0.501,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From eq. (3.3.6), we may write"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.275,
+            0.103,
+            0.902,
+            0.156
+          ],
+          "image_path": "images/page_64_equation_3.webp",
+          "content": "\\int_ {- \\infty} ^ {\\infty} \\mathrm{d} t (H _ {\\text {int}}) _ {I} = \\phi_ {I} (f) A _ {s} + h. c.\\tag{3.3.10}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.042,
+            0.162,
+            0.131,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.309,
+            0.201,
+            0.902,
+            0.222
+          ],
+          "image_path": "images/page_64_equation_5.webp",
+          "content": "\\mathsf {f} (t, \\mathbf {x}) = \\varepsilon (t) \\mathrm{e} ^ {- \\mathrm{i} \\sigma t} F (\\mathbf {x})\\tag{3.3.11}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.042,
+            0.244,
+            0.785,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "so that f is a (complex) test function, and by  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{1}(f)"
+            },
+            {
+              "type": "text",
+              "content": "  we mean,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.281,
+            0.283,
+            0.902,
+            0.304
+          ],
+          "image_path": "images/page_64_equation_7.webp",
+          "content": "\\phi_ {\\mathrm{I}} (\\mathsf {f}) = \\phi_ {\\mathrm{I}} (\\mathsf {R e f}) + \\mathrm{i} \\phi_ {\\mathrm{I}} (\\operatorname{Im} \\mathsf {f}).\\tag{3.3.12}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.04,
+            0.326,
+            0.905,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since the interaction representation coincides with the Heisenberg representation for the noninteracting theory, from eq. (3.2.28) we obtain"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.325,
+            0.398,
+            0.902,
+            0.423
+          ],
+          "image_path": "images/page_64_equation_9.webp",
+          "content": "\\phi_ {I} (f) = i a (\\overline {{K E f}}) - i a ^ {\\dagger} (K E f)\\tag{3.3.13}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.04,
+            0.445,
+            0.908,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where we have extended the action of K from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}"
+            },
+            {
+              "type": "text",
+              "content": " to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{S}^{\\mathbb{C}}"
+            },
+            {
+              "type": "text",
+              "content": " by complex linearity. Now, if the interaction is \"turned on\" and \"turned off\" very slowly—i.e., if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": " is a very slowly varying function of time compared with the frequency "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": "—then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": " will very nearly be purely positive frequency (see eq. (3.3.11)). In that case, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Ef"
+            },
+            {
+              "type": "text",
+              "content": " also will be very nearly purely positive frequency, and we obtain"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.362,
+            0.593,
+            0.903,
+            0.616
+          ],
+          "image_path": "images/page_64_equation_11.webp",
+          "content": "K E f \\approx E f, K E \\bar {f} \\approx 0\\tag{3.3.14}"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.041,
+            0.639,
+            0.235,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hence, writing"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.416,
+            0.675,
+            0.903,
+            0.695
+          ],
+          "image_path": "images/page_64_equation_13.webp",
+          "content": "\\lambda = - K E f\\tag{3.3.15}"
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.04,
+            0.719,
+            0.907,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "we find that in the case where the interaction is turned on and off sufficiently slowly, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 15,
+          "bbox": [
+            0.397,
+            0.778,
+            0.903,
+            0.8
+          ],
+          "image_path": "images/page_64_equation_15.webp",
+          "content": "\\phi_ {1} (f) \\approx i a ^ {\\dagger} (\\lambda)\\tag{3.3.16}"
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.04,
+            0.822,
+            0.908,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Note that our definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda"
+            },
+            {
+              "type": "text",
+              "content": " is such that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\| \\lambda \\|"
+            },
+            {
+              "type": "text",
+              "content": " is proportional to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": ".) Thus, combining eqs. (3.3.9), (3.3.10), and (3.3.16), we find that the final state is"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 65,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.102,
+            0.022,
+            0.137,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "50"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.2,
+            0.021,
+            0.332,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.274,
+            0.062,
+            0.955,
+            0.141
+          ],
+          "image_path": "images/page_65_equation_2.webp",
+          "content": "\\begin{array}{r l} \\left| \\Psi_ {f} \\right\\rangle & = (I + a ^ {\\dagger} (\\lambda) A - a (\\bar {\\lambda}) A ^ {\\dagger}) \\left| \\Psi_ {i} \\right\\rangle \\\\ & = \\left| n _ {\\psi} \\right\\rangle \\left| x \\right\\rangle + \\sqrt {n + 1} \\left| | \\lambda | | (A | x \\rangle) \\right| (n + 1) ^ {\\prime} > \\\\ & \\quad - \\sqrt {n} (\\lambda , \\psi) (A ^ {\\dagger} | x \\rangle) (n - 1) _ {\\psi} > \\end{array}\\tag{3.3.17}"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.098,
+            0.165,
+            0.186,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.291,
+            0.182,
+            0.955,
+            0.204
+          ],
+          "image_path": "images/page_65_equation_4.webp",
+          "content": "| (n + 1) ^ {\\prime} > \\equiv (0, \\dots , 0, \\psi^ {(a _ {1}} \\dots \\psi^ {a _ {n}} \\lambda^ {a _ {n + 1})} / | | \\lambda | |, 0, \\dots)\\tag{3.3.18}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.096,
+            0.227,
+            0.957,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now consider the case where the quantum mechanical system initially is in its ground state, i.e. "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|\\mathfrak{X} > = |\\mathfrak{X}_0 >"
+            },
+            {
+              "type": "text",
+              "content": ", so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A|\\mathfrak{X} > = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Equation (3.3.17) shows that as a result of its interaction with the field, the two-level system may make a transition to its excited state. Furthermore, eq. (3.3.17) shows that—to lowest order in perturbation theory—this transition always is accompanied by a transition of the field from state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ln_{\\psi} >"
+            },
+            {
+              "type": "text",
+              "content": " to state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I(n - 1)_{\\psi} >"
+            },
+            {
+              "type": "text",
+              "content": ". The probability that this joint transition occurs is proportional to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.096,
+            0.395,
+            0.958,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Similarly, we find that if the quantum mechanical system initially is in its excited state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|\\mathfrak{X}_1\\rangle"
+            },
+            {
+              "type": "text",
+              "content": ", a transition to its ground state can occur. To lowest order, this transition always is accompanied by a transition of the field to the state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|(n + 1)'\\rangle"
+            },
+            {
+              "type": "text",
+              "content": ", and, in the simple case in which "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda"
+            },
+            {
+              "type": "text",
+              "content": " is proportional to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": ", the probability of making such a transition is proportional to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(n + 1)"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.097,
+            0.521,
+            0.959,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A \"particle language\" can be usefully employed to describe the results summarized in the previous two paragraphs. We interpret any Fock space state with a nonzero component only in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_{s}^{\\mathfrak{n}}\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " as corresponding to the presence of precisely n \"particles\" (or \"quanta\") of the field "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi"
+            },
+            {
+              "type": "text",
+              "content": ". In particular, the initial state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ln_{\\psi}>"
+            },
+            {
+              "type": "text",
+              "content": " we have chosen for the field is interpreted as describing n particles, each in state "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": ". The transition "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ln_{\\psi}>\\left|\\mathfrak{X}_{0}\\right\\rangle\\rightarrow\\left|(n-1)_{\\psi}\\right>\\left|\\mathfrak{X}_{1}\\right\\rangle"
+            },
+            {
+              "type": "text",
+              "content": " then can be interpreted as corresponding to the \"absorption of a particle\". This fits in well with the fact that this transition probability is proportional to n. In a similar manner, the transition "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ln_{\\psi}>\\left|\\mathfrak{X}_{1}\\right\\rangle\\rightarrow\\left|(n+1)\\right'\\left>\\left|\\mathfrak{X}_{0}\\right\\rangle"
+            },
+            {
+              "type": "text",
+              "content": " can be interpreted as describing the emission of a particle in mode "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda/\\| \\lambda\\|"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.097,
+            0.752,
+            0.96,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thus, the behavior of the quantum field interacting with the quantum mechanical system is modeled quite well by the following simple picture: One views the quantum field theory as actually being a theory of \"particles\", with the states of the field given the particle interpretation described above. One views the interactions of the field with the quantum mechanical system as enabling the quantum mechanical system to absorb or emit these particles—mak-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 66,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.41,
+            0.024,
+            0.814,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUANTUM FIELDS IN FLAT SPACETIME"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.876,
+            0.025,
+            0.908,
+            0.041
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "51"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.063,
+            0.912,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ing appropriate energy conserving transitions of its state when it does so."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.042,
+            0.105,
+            0.912,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This naive particle interpretation of the theory does a remarkably good job of modeling the main features of the interactions of the quantum field with other systems. Note, however, that even in the context of the above model, there are some features which are not well described by the naive particle picture. In particular, as already noted, the probability of making a downward transition is proportional to  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(n+1)"
+            },
+            {
+              "type": "text",
+              "content": " . The fact that this probability is nonvanishing even when n=0 is normally described in the particle interpretation by saying that the quantum mechanical system has the ability to \"spontaneously\" emit a particle. To explain the enhanced probability of making a downward transition when particles are initially present, one invents some new \"intuition\" and language; the term \"stimulated emission\" is used to describe this particular effect."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.041,
+            0.378,
+            0.913,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Probably the most misleading aspect of the particle viewpoint is the promotion of a naive view of the vacuum state as an entirely inert entity. The statement that \"no particles are present\" strongly suggests that the quantum field exerts no influence on other systems when it is in the vacuum state. The fact that it does is then further hidden by the use of terminology like the above-mentioned \"spontaneous\" emission. In fact, as our calculation explicitly demonstrates, it is the interaction of the quantum mechanical system with the quantum field occurring when the field initially is in its vacuum state which is entirely responsible for the phenomenon of \"spontaneous\" emission by the quantum mechanical system. The misleading picture of the vacuum state promoted by the particle interpretation is probably the greatest barrier which must be overcome in order to understand the Unruh effect (see chapter 5)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.04,
+            0.672,
+            0.913,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nevertheless, the particle interpretation is quite useful for describing many phenomena in quantum field theory in flat space-time, and I shall freely make use of this language below. In particular, henceforth I shall refer to the Hilbert space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " occurring in the construction of the quantum field theory as the \"one-particle Hilbert space\". However, it always should be borne in mind that the notion of \"particles\"—while quite useful in certain contexts—plays no fundamental role in the formulation of quantum field theory. As we shall see in section 4.3 below, in a curved stationary spacetime, a similar particle interpretation of quantum field theory also can be given. In a curved spacetime which is asymptotically stationary in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 67,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.019,
+            0.141,
+            0.035
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "52"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.204,
+            0.02,
+            0.334,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHAPTER 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.06,
+            0.96,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the past or future, a natural particle interpretation of states can be given in these asymptotic regions. However, in a general, curved spacetime, it does not appear that any natural notion of particles exists. Nevertheless, as we shall see explicitly in the next chapter, the lack of a useful particle interpretation of quantum field theory in a general curved spacetime does not prevent one from giving a completely satisfactory formulation of the theory."
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

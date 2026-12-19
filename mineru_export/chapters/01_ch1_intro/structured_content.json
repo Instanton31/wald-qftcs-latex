@@ -1,0 +1,684 @@
+{
+  "pages": [
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.079,
+            0.061,
+            0.599,
+            0.085
+          ],
+          "level": 2,
+          "content": "1 Introduction and Overview"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.213,
+            0.926,
+            0.401
+          ],
+          "content": "The main goals of these notes are (i) to present a mathematically precise formulation of the theory of quantum fields in curved spacetime, (ii) to present some of the principal results of the theory—particularly the Unruh and Hawking effects—and (iii) to discuss, in depth, some of the ramifications of the Hawking effect, particularly with regard to the remarkable analogy between the laws of black hole physics and the laws of thermodynamics. In this chapter, we give a brief introduction to these ideas and give an overview of the contents of these notes."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.078,
+            0.422,
+            0.924,
+            0.463
+          ],
+          "level": 2,
+          "content": "1.1 The Formulation of Quantum Field Theory in Curved Spacetime"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.474,
+            0.927,
+            0.726
+          ],
+          "content": "In quantum field theory in curved spacetime, one treats gravitation classically, as in the framework of general relativity. Thus, spacetime structure is described by a manifold, M, on which is defined a classical, Lorentz signature metric,  $g_{ab}$ . One thereby avoids confronting the fundamental difficulty of how to formulate quantum field theory without a classical background metrical (and causal) structure of spacetime. The matter fields propagating in this classical spacetime are then treated as quantum fields, in the same sort of manner as in the theory of a charged scalar (or Dirac) field propagating in an external electromagnetic field. As we shall see, for linear fields in curved spacetime, a fully satisfactory, mathematically rigorous theory can be constructed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.726,
+            0.928,
+            0.895
+          ],
+          "content": "One expects that quantum field theory in curved spacetime should have only a limited range of validity. In particular, it certainly should break down—and be replaced by a quantum theory of gravitation coupled to matter—when the spacetime curvature approaches Planck scales. Of course, the precise criteria for the validity of quantum field theory in curved spacetime will be known only when the ultimate theory of quantum gravity is available. Nevertheless, one would expect that its range of validity should in-"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.496,
+            0.932,
+            0.511,
+            0.947
+          ],
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.07,
+            0.021,
+            0.091,
+            0.036
+          ],
+          "content": "2"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.154,
+            0.021,
+            0.281,
+            0.037
+          ],
+          "content": "CHAPTER 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.059,
+            0.925,
+            0.122
+          ],
+          "continues_prev": true,
+          "content": "clude a wide variety of phenomena of interest, such as particle creation near a black hole whose Schwarzschild radius is much greater than the Planck length."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.122,
+            0.927,
+            0.482
+          ],
+          "content": "The difficulties involved in explaining the formulation of quantum field theory in curved spacetime to a reader familiar with standard treatments of quantum field theory in flat spacetime is somewhat analogous to the difficulties involved in explaining general relativity to a reader familiar with special relativity in the manner in which it normally is formulated—where primary emphasis is placed upon the existence of global families of inertial observers and the relationships between these families described by Poincaré transformations. Neither the notion of global inertial observers nor Poincaré transformations generalize in a meaningful way to curved spacetime. However, when one recognizes that the structure of spacetime in special relativity is most naturally and simply described by a flat spacetime metric—and that the existence of global families of inertial observers may be viewed as a secondary consequence of the presence of this flat metric—the transition to the framework of general relativity is straightforward: One simply allows the spacetime metric to be curved."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.482,
+            0.926,
+            0.778
+          ],
+          "content": "In a similar manner, in quantum field theory in flat spacetime, the Poincaré group plays a key role in picking out a preferred vacuum state and defining the notion of a \"particle\". In the past, much attention has been devoted to the issue of how to generalize the notion of \"particles\" to curved spacetime. One of the key points which will be emphasized by our presentation here is that this issue is irrelevant to the formulation of quantum field theory in curved spacetime—in much the same manner as the issue of how to generalize the definition of global inertial coordinates to curved spacetime is irrelevant to the formulation of general relativity. Quantum field theory is a quantum theory of fields, not particles. Although in appropriate circumstances a particle interpretation of the theory may be available, the notion of \"particles\" plays no fundamental role either in the formulation or interpretation of the theory."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.779,
+            0.927,
+            0.906
+          ],
+          "content": "In these notes, we shall present quantum field theory directly as a theory resulting from applying the principles of quantum theory to a classical field system. We thereby shall circumvent the usual convoluted historical and pedagogical route toward the construction of quantum field theory, wherein one first pretends that one is constructing the theory of a relativistic particle, then recognizes"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.529,
+            0.027,
+            0.832,
+            0.043
+          ],
+          "content": "INTRODUCTION AND OVERVIEW"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.888,
+            0.027,
+            0.908,
+            0.042
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.065,
+            0.908,
+            0.314
+          ],
+          "continues_prev": true,
+          "content": "difficulties with that theory, and then cures these difficulties via \"second quantization.\" In this manner, it will be clear from the outset that the fundamental observables of the theory are field amplitudes and momenta. As we shall see, in flat spacetime—and, more generally, in a curved stationary spacetime—a natural particle interpretation will emerge when we couple the field to a simple model quantum mechanical system (i.e., a \"particle detector\") and investigate the effects of the interaction. In curved spacetimes which are asymptotically stationary in the past and/or future, natural particle interpretations are also available in these asymptotic regions. However, in other circumstances, the notion of \"particle\" is, at best, of very limited utility."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.316,
+            0.909,
+            0.628
+          ],
+          "content": "The quantum theory of a field system differs from the quantum theory of a particle system primarily in that a field system has infinitely many degrees of freedom. Now, for a system with finitely many degrees of freedom, the \"kinematical structure\" of the theory is entirely determined by the canonical commutation relations for the position and momentum operators. More precisely, as we shall review in section 2.2, the Stone-von Neumann theorem implies that these canonical commutation relations determine uniquely (up to unitary equivalence) a choice of Hilbert space $\\mathfrak{F}$ and a choice of self-adjoint operators on $\\mathfrak{F}$ corresponding to the position and momentum observables. However, the Stone-von Neumann theorem does not hold for a field system, which has infinitely many degrees of freedom. As we shall see explicitly in section 4.4, infinitely many unitarily inequivalent, irreducible representations of the canonical commutation relations exist in quantum field theory."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.629,
+            0.91,
+            0.904
+          ],
+          "content": "In flat spacetime, Poincaré symmetry is used to pick out a preferred representation. This selection of a preferred representation is mathematically equivalent to a selection of a preferred \"vacuum state\", which, in turn, is mathematically equivalent to the selection of a preferred definition of the notion of \"particles\" in the theory. However, as already indicated above, in a general curved spacetime, there does not appear to be any preferred notion of \"particles.\" Indeed, for a noncompact space, in cases where natural notions of \"particles\" are available in both the asymptotic past and the asymptotic future, the representations of the canonical commutation relations corresponding to these two notions will, in general, be unitarily inequivalent. (An analogous phenomenon occurs in the \"infra-red catastrophe\" of quantum electrodynamics.) Thus, it might"
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.083,
+            0.024,
+            0.103,
+            0.038
+          ],
+          "content": "4"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.166,
+            0.022,
+            0.294,
+            0.039
+          ],
+          "content": "CHAPTER 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.06,
+            0.939,
+            0.102
+          ],
+          "continues_prev": true,
+          "content": "appear that there exists a fundamental difficulty in formulating quantum field theory in curved spacetime."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.103,
+            0.941,
+            0.292
+          ],
+          "content": "This apparent difficulty is cured by formulating the theory via the algebraic approach. In essence, the algebraic approach allows one to consider—on an equal footing—all states arising in all the different (i.e., unitarily inequivalent) Hilbert space constructions of the theory. In this manner, the theory can be formulated in a clear, mathematically precise, manner without requiring at the outset that one pick a preferred representation of the canonical commutation relations, and, in particular, without requiring one to define a preferred notion of \"particles\"."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.293,
+            0.94,
+            0.608
+          ],
+          "content": "In our development of quantum field theory in curved spacetime, it is essential that we distinguish between \"universal\" elements of the theory—which carry over without essential change from flat spacetime to curved spacetime—from those elements of quantum field theory in flat spacetime which rely on Poincaré symmetry to pick out a preferred representation of the canonical commutation relations. These latter elements generalize in a natural way only to very special curved spacetimes (in particular, stationary spacetimes), and they play no essential role when the theory is reformulated via the algebraic approach. In effect, the \"plane-wave expansions\" used in standard textbook treatments of quantum field theory in flat spacetime mix together these different elements. Hence, in these notes, we will devote considerable attention to formulating quantum field theory in flat spacetime in a way that disentangles these elements."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.609,
+            0.939,
+            0.82
+          ],
+          "content": "In our treatment of quantum field theory, we will focus attention on the case of a real, linear, scalar field. However, we will formulate all the basic ideas so that they will carry over without any essential change to all real, linear bosonic fields. The minor modifications needed to treat complex, linear, bosonic fields will be briefly discussed in section 4.7. The modifications needed to formulate the theory of linear fermionic fields consist, in essence, of several key sign changes, and we also shall describe these in section 4.7. However, with the exception of a few remarks, nonlinear (i.e., self-interacting) fields will not be treated in these notes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.821,
+            0.941,
+            0.905
+          ],
+          "content": "Historically, the first key issue to stimulate the development of quantum field theory in curved spacetime was that of particle creation produced by the expansion of the universe near the \"big bang\". The basic framework and structure of quantum field theory in"
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.527,
+            0.02,
+            0.832,
+            0.037
+          ],
+          "content": "INTRODUCTION AND OVERVIEW"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.889,
+            0.021,
+            0.908,
+            0.035
+          ],
+          "content": "5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.058,
+            0.91,
+            0.372
+          ],
+          "continues_prev": true,
+          "content": "curved spacetime emerged by the late 1960's from the analyses of this phenomenon by Parker (1969) and others. The development of quantum field theory in curved spacetime then received enormous further impetus from the discovery by Hawking (1975) that black holes radiate as blackbodies due to particle creation. Many investigations related to quantum field theory in curved spacetime were undertaken in the mid-to-late 1970's. (A comprehensive summary of much of this work can be found in the book of Birrell and Davies (1982) and a more up-to-date review with more emphasis on mathematical and foundational issues can be found in Fulling (1989).) Although the level of intensity of effort has declined considerably since then, research on quantum field theory in curved spacetime has continued. In particular, research on some key issues related to the Hawking effect remains active, although some of this work extends beyond the borders of quantum field theory in curved spacetime."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.372,
+            0.91,
+            0.644
+          ],
+          "content": "The mathematically rigorous formulation of quantum field theory in curved spacetime is based mainly on the work of Segal (1963, 1967) and others on the general theory of linear dynamical systems and on the algebraic approach to field theory initiated by Haag and Kastler (1964) (see Haag (1992) for a recent comprehensive review). Most of the elements of this body of work which do not make explicit reference to the Poincaré group can be taken over directly to quantum field theory in curved spacetime. Some new issues which arise in quantum field theory in curved spacetime involve the definition of the stress-energy tensor of the quantum field and the specification of a preferred class of states on which the stress-energy is defined. Research on some mathematical questions raised by these issues continues to be pursued."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.051,
+            0.645,
+            0.909,
+            0.813
+          ],
+          "content": "It is worth noting that most of the available treatments of quantum field theory in curved spacetime either are oriented strongly toward mathematical issues (and deal, e.g., with C\\*-algebras, KMS states, etc.) or are oriented toward a concrete physical problem (and deal, e.g., with particular mode function expansions of a quantum field in a certain spacetime). An important goal of these notes is to bridge some of the gap that exists between these two approaches to the subject."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.051,
+            0.814,
+            0.91,
+            0.898
+          ],
+          "content": "We shall begin in the next chapter with some preliminaries on the quantum theory of particle systems, i.e., systems with finitely many degrees of freedom. (Some mathematical preliminaries on Hilbert spaces are given in the Appendix.) In chapter 3 we shall de-"
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.085,
+            0.017,
+            0.105,
+            0.032
+          ],
+          "content": "6"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.169,
+            0.016,
+            0.295,
+            0.033
+          ],
+          "content": "CHAPTER 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.08,
+            0.054,
+            0.943,
+            0.432
+          ],
+          "continues_prev": true,
+          "content": "velop the theory of a free Klein-Gordon scalar quantum field in flat spacetime. The generalization of this construction to globally hyperbolic, curved spacetimes then will be given in chapter 4. In that chapter, we also will analyze in detail the issue of the unitary equivalence of different constructions. This issue is of direct mathematical importance with regard to the formulation of the theory and also is of direct physical importance for the calculation of the S-matrix—describing particle creation and scattering—in situations where asymptotic notions of \"particles\" exist. The formulation of quantum field theory in curved spacetime via the algebraic framework then will be presented in section 4.5. In section 4.6 we shall give an analysis of the expected stress-energy tensor of a quantum field and discuss how \"back-reaction\" is treated in the theory. The \"Hadamard condition\" on states will be introduced in the course of this analysis. Chapter 4 concludes with a brief discussion of how the construction of the quantum theory of a scalar field in curved spacetime can be generalized to other linear boson and fermion fields."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.434,
+            0.943,
+            0.685
+          ],
+          "content": "The remainder of these notes will be devoted to applications of quantum field theory in curved spacetime to the analysis of phenomena related to the \"Hawking effect\" of particle creation by black holes. In chapter 5, we shall explain how it happens that a uniformly accelerating observer in flat spacetime \"feels himself\" to be immersed in a thermal bath of particles when the quantum field is in its vacuum state. The generalization of this \"Unruh effect\" to curved spacetime also is presented in chapter 5. Chapter 6 lays the groundwork for a discussion of the Hawking effect by presenting some key results in the classical theory of black holes, particularly the laws of black hole mechanics. Finally, in chapter 7 we present a derivation of the Hawking effect and discuss its ramifications."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.686,
+            0.942,
+            0.727
+          ],
+          "content": "We now give a brief introduction to the key issues and ideas contained in chapters 5, 6, and 7."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.086,
+            0.749,
+            0.676,
+            0.769
+          ],
+          "level": 2,
+          "content": "1.2 Classical Black Hole Thermodynamics"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.78,
+            0.945,
+            0.906
+          ],
+          "content": "In physical terms, a \"black hole\" is a region where gravity is so strong that nothing—not even light—can escape. A mathematically precise definition of a black hole can be given for a spacetime which is asymptotically flat: Any events in the spacetime which do not lie to the past of the family of all observers who remain in the (nearly flat) asymptotic region for all time are said to be contained within a"
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.533,
+            0.027,
+            0.837,
+            0.043
+          ],
+          "content": "INTRODUCTION AND OVERVIEW"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.894,
+            0.027,
+            0.914,
+            0.042
+          ],
+          "content": "7"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.06,
+            0.064,
+            0.9,
+            0.083
+          ],
+          "continues_prev": true,
+          "content": "black hole. The boundary of a black hole is called its event horizon."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.06,
+            0.083,
+            0.914,
+            0.377
+          ],
+          "content": "A theorem of Schoen and Yau (1983) asserts that a trapped surface must form whenever a sufficiently large quantity of matter is compacted into a sufficiently small region. It then follows from the singularity theorems of classical general relativity (see, e.g., Hawking and Ellis (1973)) that a spacetime singularity must occur. As we shall discuss further in section 6.1, the cosmic censorship conjecture asserts that any singularity produced in this manner must be hidden within a black hole, i.e., the complete gravitational collapse of a star or other body will always result in a black hole rather than a \"naked singularity\". Although there remains little direct evidence concerning the validity of this conjecture within classical general relativity, most researchers believe that it holds, and, hence, that black holes are physically relevant objects, describing the endpoint of gravitational collapse."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.378,
+            0.916,
+            0.776
+          ],
+          "content": "The theory of black holes in classical general relativity was largely developed in the late 1960's and early 1970's. A number of remarkable results were obtained. In particular, it was shown that stationary (i.e., \"time-independent\") black holes with a \"non-degenerate\" horizon in Einstein-Maxwell theory (i.e., general relativity with no matter fields present except source-free electromagnetic fields) are uniquely determined by only three parameters: mass, angular momentum, and charge. (See, e.g., Wald (1984a) for a summary of these uniqueness theorems.) In addition, it was shown that energy can be extracted from stationary black holes which are rotating or charged. However, perhaps the most remarkable result obtained in these investigations was the discovery of a close mathematical analogy between certain laws of \"black hole mechanics\" and the ordinary laws of thermodynamics (Bardeen et al, (1973)). In this analogy, the mass of the black hole plays the role of the energy of a thermodynamic system, its surface gravity plays the role of temperature, and the area of its event horizon plays the role of entropy. Chapter 6 is primarily devoted to deriving the laws of black hole mechanics in classical general relativity."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.776,
+            0.917,
+            0.903
+          ],
+          "content": "A hint that the analogy between the laws of black hole mechanics and thermodynamics might extend beyond a formal, mathematical similarity is contained in the fact that the quantities appearing in one pair of mathematical analogs—namely, black hole mass and thermodynamic energy—are, in fact, physically analogous: In general relativity, the mass of a black hole is the same quantity"
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.076,
+            0.027,
+            0.097,
+            0.041
+          ],
+          "content": "8"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.159,
+            0.026,
+            0.286,
+            0.042
+          ],
+          "content": "CHAPTER 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.071,
+            0.064,
+            0.93,
+            0.147
+          ],
+          "continues_prev": true,
+          "content": "as its total energy. However, the physical relationship breaks down beyond this point in classical theory, since, clearly, the physical temperature of a black hole in classical general relativity is absolute zero."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.073,
+            0.169,
+            0.723,
+            0.189
+          ],
+          "level": 2,
+          "content": "1.3 The Hawking Effect and its Ramifications"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.071,
+            0.2,
+            0.931,
+            0.534
+          ],
+          "content": "The gravitational collapse of a body to form a black hole is a violent event, so it would be expected that in quantum field theory, particle creation should occur in the strongly time-dependent gravitational field associated with the collapse. Particle creation effects occurring at \"late times\" after the black hole has \"settled down\" to its stationary final state also would be expected in the case of a rotating or charged black hole, where energy extraction is possible classically. However, it came as a great surprise when an analysis by Hawking (1975) showed that particle creation also occurs at \"late times\" following the collapse of a body to a nonrotating, uncharged black hole. It came as an even greater surprise that this radiation which, in effect, is \"emitted\" by the black hole, has a remarkably simple and familiar form: It corresponds to perfectly thermal, \"blackbody\" radiation, at temperature  $kT = \\kappa/2\\pi$ , where  $\\kappa$  denotes the surface gravity of the black hole. We shall present the derivation of this result in section 7.1."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.072,
+            0.536,
+            0.933,
+            0.914
+          ],
+          "content": "The Hawking effect is closely related mathematically to an effect subsequently discovered by Unruh (1976), who found that an accelerating observer in flat spacetime feels himself to be immersed in a thermal bath of particles at temperature  $kT = a/2\\pi$  (where a denotes the acceleration of the observer) when the quantum field is in its vacuum state as determined by inertial observers. More precisely, the inertial vacuum state of Minkowski spacetime is a thermal (\"KMS\") state when analyzed with respect to the notion of \"time translations\" defined by a one-parameter family of Lorentz boosts. (The orbits of these Lorentz boost isometries correspond to a family of uniformly accelerating observers.) This result—known as the \"Unruh effect\"—is actually a consequence of the fact that the Lorentz boost isometries possess a Killing horizon, i.e., a null surface to which the Killing field generating the isometries is normal. The Unruh effect has a generalization to curved spacetimes possessing a one-parameter group of isometries which have an associated Killing horizon. The close mathematical relationship between the Unruh effect and the Hawking effect stems from the fact that the"
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.528,
+            0.024,
+            0.834,
+            0.041
+          ],
+          "content": "INTRODUCTION AND OVERVIEW"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.89,
+            0.026,
+            0.91,
+            0.039
+          ],
+          "content": "9"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.062,
+            0.909,
+            0.124
+          ],
+          "continues_prev": true,
+          "content": "event horizon of a stationary black hole is a Killing horizon. We shall analyze the Unruh effect and its generalization to curved spacetimes in detail in chapter 5."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.126,
+            0.91,
+            0.481
+          ],
+          "content": "An important, immediate consequence of the Hawking effect is that it puts the analogy between the laws of black hole mechanics and the laws of thermodynamics on a firm physical foundation: The surface gravity of a black hole—which plays a role mathematically analogous to temperature—is now seen to be the physical temperature of the black hole in a completely literal sense. Furthermore, the Hawking effect and other closely related quantum effects make viable the \"generalized second law of thermodynamics\", which asserts that the total entropy of matter outside black holes plus 1/4 the surface area of all black holes never decreases with time. This suggests that the laws of black hole mechanics literally are the ordinary laws of thermodynamics applied to a system containing a black hole. However, the manner in which these laws might arise from a statistical mechanics based upon a complete quantum theory of gravity remains a mystery. The ramifications of the Hawking effect for black hole thermodynamics and the generalized second law will be discussed in detail in section 7.2."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.482,
+            0.911,
+            0.799
+          ],
+          "content": "An important further ramification of the Hawking effect concerns an issue posed when \"back-reaction\" of the quantum field on the black hole is taken into account. Clearly, if total energy is to be conserved, the black hole must lose mass as it emits radiation via the particle creation process. A simple estimate indicates that a black hole should radiate all of its mass—and, thus, \"evaporate\" completely—within a finite time. Since the black hole emits radiation in a thermal (and, thus, highly mixed) state, it would appear that in the process of black hole formation and evaporation, an initial pure quantum state can evolve to a mixed state. This raises some issues of principle concerning the nature of quantum theory, which presently continue to remain at the center of considerable discussion and debate. The phenomenon of black hole evaporation and the consequent \"loss of quantum coherence\" will be discussed in section 7.3."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Quantum field theory in curved spacetime and black hole thermodynamics",
+      "authors": [
+        "Wald, Robert M"
+      ],
+      "subject": "Quantum field theory; Black holes (Astronomy); Gravitational fields; Space and time; Thermodynamics",
+      "keywords": [
+        "https://archive.org/details/quantumfieldtheo0000wald"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "created_at": "2023-11-15T13:06:37Z",
+      "modified_at": "2023-11-15T13:06:37Z",
+      "creator_application": "Internet Archive (Scribe Version 6.4-initial-3-g9590e5ec)",
+      "producer_application": "Internet Archive PDF 1.4.22; including mupdf and pymupdf/skimage",
+      "page_count": 228,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 16,
+          "width_pt": 392,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 386,
+          "height_pt": 607
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 392,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 386,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 390,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 386,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 390,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 386,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 389,
+          "height_pt": 612
+        }
+      ]
+    }
+  },
+  "is_full_document": false
+}

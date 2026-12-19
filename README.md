@@ -19,9 +19,9 @@ wald-qftcs-latex/
 ├── src/
 │   ├── qftcs_wald.tex         # Main book entry file
 │   ├── example_demo.tex       # Copyright-free standalone template & TikZ showcase
-│   └── cha/                   # [gitignored] Generated chapter .tex files (preface, cha1-7, appendix, refs, indices)
-├── mineru_export/             # [gitignored] Local MinerU Markdown, JSON & manifest.json
-└── out/                       # [gitignored] Compiled PDF output (qftcs_wald.pdf)
+│   └── cha/                   # Generated chapter .tex files (preface, cha1-7, appendix, refs, indices)
+├── mineru_export/             # Local MinerU Markdown, JSON & manifest.json
+└── out/                       # Compiled PDF output (qftcs_wald.pdf)
 ```
 
 ## Requirements

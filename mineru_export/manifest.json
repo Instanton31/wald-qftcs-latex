@@ -1,0 +1,107 @@
+{
+  "pdf": "C:\\Users\\34982\\Desktop\\数学物理笔记\\原始资料\\重排扫描文件\\弯曲时空量子场论与黑洞热力学\\Quantum field theory in curved spacetime and black hole thermodynamics (Wald, Robert M) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "merged_md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\Wald_QFTCS_full.md",
+  "total_seconds": 1261.2,
+  "chapters": [
+    {
+      "slug": "00_frontmatter",
+      "title": "Contents, Preface, Notation (vii-xiii)",
+      "pages": "9-15",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\00_frontmatter\\00_frontmatter.md",
+      "chars": 10048,
+      "images": 0,
+      "seconds": 67.4,
+      "skipped": false
+    },
+    {
+      "slug": "01_ch1_intro",
+      "title": "Chapter 1: Introduction and Overview (1-9)",
+      "pages": "17-25",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\01_ch1_intro\\01_ch1_intro.md",
+      "chars": 22052,
+      "images": 0,
+      "seconds": 46.4,
+      "skipped": false
+    },
+    {
+      "slug": "02_ch2_qm_prelim",
+      "title": "Chapter 2: Quantum Mechanical Preliminaries (10-30)",
+      "pages": "26-46",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\02_ch2_qm_prelim\\02_ch2_qm_prelim.md",
+      "chars": 53249,
+      "images": 52,
+      "seconds": 154.6,
+      "skipped": false
+    },
+    {
+      "slug": "03_ch3_flat_qft",
+      "title": "Chapter 3: Quantum Fields in Flat Spacetime (31-52)",
+      "pages": "47-68",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\03_ch3_flat_qft\\03_ch3_flat_qft.md",
+      "chars": 51458,
+      "images": 69,
+      "seconds": 142.7,
+      "skipped": false
+    },
+    {
+      "slug": "04_ch4_curved_qft",
+      "title": "Chapter 4: Quantum Fields in Curved Spacetime (53-104)",
+      "pages": "69-120",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\04_ch4_curved_qft\\04_ch4_curved_qft.md",
+      "chars": 137694,
+      "images": 84,
+      "seconds": 278.8,
+      "skipped": false
+    },
+    {
+      "slug": "05_ch5_unruh",
+      "title": "Chapter 5: The Unruh Effect (105-132)",
+      "pages": "121-148",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\05_ch5_unruh\\05_ch5_unruh.md",
+      "chars": 67620,
+      "images": 58,
+      "seconds": 138.9,
+      "skipped": false
+    },
+    {
+      "slug": "06_ch6_classical_bh",
+      "title": "Chapter 6: Classical Black Hole Thermodynamics (133-150)",
+      "pages": "149-166",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\06_ch6_classical_bh\\06_ch6_classical_bh.md",
+      "chars": 42349,
+      "images": 28,
+      "seconds": 100.4,
+      "skipped": false
+    },
+    {
+      "slug": "07_ch7_hawking",
+      "title": "Chapter 7: The Hawking Effect (151-187)",
+      "pages": "167-203",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\07_ch7_hawking\\07_ch7_hawking.md",
+      "chars": 88948,
+      "images": 55,
+      "seconds": 215.7,
+      "skipped": false
+    },
+    {
+      "slug": "08_appendix",
+      "title": "Appendix: Hilbert Spaces (188-194)",
+      "pages": "204-210",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\08_appendix\\08_appendix.md",
+      "chars": 18974,
+      "images": 21,
+      "seconds": 51.4,
+      "skipped": false
+    },
+    {
+      "slug": "09_refs_index",
+      "title": "References, Notation Index, General Index (195-205)",
+      "pages": "211-215,217-221",
+      "md": "D:\\AI\\MinerU\\output\\Wald_QFTCS\\chapters\\09_refs_index\\09_refs_index.md",
+      "chars": 20116,
+      "images": 0,
+      "seconds": 64.9,
+      "skipped": false
+    }
+  ]
+}

@@ -1,0 +1,3077 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Quantum field theory in curved spacetime and black hole thermodynamics",
+      "authors": [
+        "Wald, Robert M"
+      ],
+      "subject": "Quantum field theory; Black holes (Astronomy); Gravitational fields; Space and time; Thermodynamics",
+      "keywords": [
+        "https://archive.org/details/quantumfieldtheo0000wald"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "created_at": "2023-11-15T13:06:37Z",
+      "modified_at": "2023-11-15T13:06:37Z",
+      "creator_application": "Internet Archive (Scribe Version 6.4-initial-3-g9590e5ec)",
+      "producer_application": "Internet Archive PDF 1.4.22; including mupdf and pymupdf/skimage",
+      "page_count": 228,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 203,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 204,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 205,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 206,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 207,
+          "width_pt": 385,
+          "height_pt": 609
+        },
+        {
+          "page_idx": 208,
+          "width_pt": 378,
+          "height_pt": 618
+        },
+        {
+          "page_idx": 209,
+          "width_pt": 385,
+          "height_pt": 609
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 203,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.061,
+            0.048,
+            0.847,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Appendix: Some Basic Definitions and Constructions Pertaining to Hilbert Spaces"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.061,
+            0.213,
+            0.924,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The main purpose of this Appendix is to review some basic definitions and constructions relevant to Hilbert spaces and to introduce an index notation, which is very useful for representing operations in Fock space in a basis independent manner. The definition of a C*-algebra also will be given."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.339,
+            0.456,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.1 Some Basic Definitions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.062,
+            0.371,
+            0.924,
+            0.539
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "First, we recall that a vector space, V, over the complex numbers, C, is a set on which is defined an operation of \"addition\" (which is a map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "+:V \\times V \\to V"
+            },
+            {
+              "type": "text",
+              "content": ") and an operation of \"scalar multiplication\" (which is a map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "×:C \\times V \\to V"
+            },
+            {
+              "type": "text",
+              "content": ") such that (1) V is an abelian group with respect to addition, with identity element denoted 0. (The bar under 0 will be dropped when there is no danger of confusion with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "0 \\in \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": ".) (2) The scalar multiplication and addition operations satisfy"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.344,
+            0.555,
+            0.919,
+            0.575
+          ],
+          "image_path": "images/page_203_equation_4.webp",
+          "content": "c _ {1} \\times (c _ {2} \\times \\psi) = (c _ {1} c _ {2}) \\times \\psi\\tag{A.1.1}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.328,
+            0.593,
+            0.918,
+            0.614
+          ],
+          "image_path": "images/page_203_equation_5.webp",
+          "content": "\\mathrm{C} \\times (\\psi_ {1} + \\psi_ {2}) = \\mathrm{C} \\times \\psi_ {1} + \\mathrm{C} \\times \\psi_ {2}\\tag{A.1.2}"
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.336,
+            0.632,
+            0.918,
+            0.652
+          ],
+          "image_path": "images/page_203_equation_6.webp",
+          "content": "(c _ {1} + c _ {2}) \\times \\psi = c _ {1} \\times \\psi + c _ {2} \\times \\psi\\tag{A.1.3}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.419,
+            0.671,
+            0.919,
+            0.69
+          ],
+          "image_path": "images/page_203_equation_7.webp",
+          "content": "1 \\times \\psi = \\psi\\tag{A.1.4}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.064,
+            0.712,
+            0.92,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c, c_1, c_2 \\in \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi, \\psi_1, \\psi_2 \\in V"
+            },
+            {
+              "type": "text",
+              "content": ". (Hereafter, the \"x\" generally will be dropped.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.755,
+            0.924,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "W"
+            },
+            {
+              "type": "text",
+              "content": " are vector spaces, a map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f: V \\to W"
+            },
+            {
+              "type": "text",
+              "content": " is said to be linear if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f(c_1 \\psi_1 + c_2 \\psi_2) = c_1 f(\\psi_1) + c_2 f(\\psi_2)"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c_1, c_2 \\in \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_1, \\psi_2 \\in V"
+            },
+            {
+              "type": "text",
+              "content": ". Similarly, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f"
+            },
+            {
+              "type": "text",
+              "content": " is said to be antilinear if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f(c_1 \\psi_1 + c_2 \\psi_2) = \\overline{c}_1 f(\\psi_1) + \\overline{c}_2 f(\\psi_2)"
+            },
+            {
+              "type": "text",
+              "content": ", where the bar denotes complex conjugation on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.064,
+            0.84,
+            0.924,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A normed vector space consists of a vector space, V, together with a map || || : V→C (called a norm) satisfying"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.471,
+            0.924,
+            0.524,
+            0.941
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "188"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 204,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.391,
+            0.021,
+            0.831,
+            0.039
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BASIC DEFINITIONS AND CONSTRUCTIONS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.896,
+            0.023,
+            0.94,
+            0.038
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "189"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.406,
+            0.056,
+            0.936,
+            0.078
+          ],
+          "image_path": "images/page_204_equation_2.webp",
+          "content": "\\| c \\psi \\| = | c | \\| \\psi \\|\\tag{A.1.5}"
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.352,
+            0.097,
+            0.936,
+            0.118
+          ],
+          "image_path": "images/page_204_equation_3.webp",
+          "content": "\\| \\psi_ {1} + \\psi_ {2} \\| \\leq \\| \\psi_ {1} \\| + \\| \\psi_ {2} \\|\\tag{A.1.6}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.06,
+            0.138,
+            0.94,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c \\in \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi, \\psi_1, \\psi_2 \\in V"
+            },
+            {
+              "type": "text",
+              "content": ". If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V, W"
+            },
+            {
+              "type": "text",
+              "content": " are normed vector spaces, a map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f: V \\to W"
+            },
+            {
+              "type": "text",
+              "content": " is said to be bounded if there exists "
+            },
+            {
+              "type": "equation_inline",
+              "content": "C \\in \\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " such that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "||f(\\psi)||_W \\leq C||\\psi||_V"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in V"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.06,
+            0.201,
+            0.938,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An inner product on a vector space V is a map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<, >: \\mathsf{V} \\times \\mathsf{V} \\to \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " which is linear in its second argument and satisfies "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<\\overline{\\psi_1, \\overline{\\psi_2}}> = <\\psi_2, \\psi_1>"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_1, \\psi_2 \\in \\mathsf{V}"
+            },
+            {
+              "type": "text",
+              "content": " (so that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<, >"
+            },
+            {
+              "type": "text",
+              "content": " is antilinear in its first argument) and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<\\psi, \\psi> > 0"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\neq 0"
+            },
+            {
+              "type": "text",
+              "content": ". If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<, >"
+            },
+            {
+              "type": "text",
+              "content": " is an inner product on V, then an associated norm on V can be defined by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\|\\psi\\| = (<\\psi, \\psi>)^{1/2}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.06,
+            0.305,
+            0.943,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " is a normed vector space, a sequence "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\psi_n\\}"
+            },
+            {
+              "type": "text",
+              "content": " of elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " is said to be a Cauchy sequence if given "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon > 0"
+            },
+            {
+              "type": "text",
+              "content": " there exists "
+            },
+            {
+              "type": "equation_inline",
+              "content": "N \\in \\mathbb{Z}"
+            },
+            {
+              "type": "text",
+              "content": " such that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "||\\psi_n - \\psi_m|| < \\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n, m > N"
+            },
+            {
+              "type": "text",
+              "content": ". If every Cauchy sequence in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " converges then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " is said to be complete and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " is called a Banach space. An inner product space which is complete in the associated norm defined above is called a Hilbert space."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.06,
+            0.43,
+            0.943,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If V is an inner product space which is not necessarily complete, we can construct the metric space completion, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", of V by taking equivalence classes of Cauchy sequences in V (see, e.g., Reed and Simon (1980)). The inner product space structure of V naturally extends to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " in such a way as to provide "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " with the structure of a Hilbert space, with V naturally identified with a dense subspace of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ". "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is called the Hilbert space completion of V."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.06,
+            0.575,
+            0.943,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An algebra, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ", over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " is a vector space over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " with an additional \"multiplication map\" "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A} \\times \\mathcal{A} \\to \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " which is bilinear (i.e., linear in each variable) and satisfies the associative law. We will denote the action of this map on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\mathrm{A}_1, \\mathrm{A}_2) \\in \\mathcal{A} \\times \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{A}_1\\mathrm{A}_2"
+            },
+            {
+              "type": "text",
+              "content": ", so the associative law can be expressed as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{A}_1(\\mathrm{A}_2\\mathrm{A}_3) = (\\mathrm{A}_1\\mathrm{A}_2)\\mathrm{A}_3"
+            },
+            {
+              "type": "text",
+              "content": ". An element "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " will be said to be an identity element of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{AI} = \\mathrm{IA} = \\mathrm{A}"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.059,
+            0.722,
+            0.941,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An algebra, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ", will be said to be a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "*"
+            },
+            {
+              "type": "text",
+              "content": "-algebra if it possesses an antilinear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "*:\\mathcal{A} \\to \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{**} = A"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(A_1 A_2)^* = A_2^* A_1^*"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A, A_1, A_2 \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.059,
+            0.785,
+            0.943,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An algebra, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ", will be called a normed algebra if it possesses a vector space norm, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\| \\cdot \\|"
+            },
+            {
+              "type": "text",
+              "content": ", (defined above) which, in addition, satisfies "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\| A_1 A_2 \\| \\leq \\| A_1 \\| \\| A_2 \\|"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A_1, A_2 \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ". A normed algebra which also is complete is called a Banach algebra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.132,
+            0.868,
+            0.943,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If an algebra "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A"
+            },
+            {
+              "type": "text",
+              "content": " has the structure of both a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "*"
+            },
+            {
+              "type": "text",
+              "content": "-algebra and a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 205,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.072,
+            0.0,
+            0.12,
+            0.014
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "190"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.183,
+            0.0,
+            0.306,
+            0.014
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "APPENDIX"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.034,
+            0.926,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Banach algebra and if, in addition, we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "||A^{*}|| = ||All"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": " is called a Banach *-algebra. Finally, a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "C^{*}"
+            },
+            {
+              "type": "text",
+              "content": "-algebra, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": ", is a Banach *-algebra which also satisfies "
+            },
+            {
+              "type": "equation_inline",
+              "content": "||A^{*}All = ||All^{2}"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A \\in \\mathcal{A}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.117,
+            0.497,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.2 Some Basic Constructions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.063,
+            0.147,
+            0.926,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(V, +, \\times)"
+            },
+            {
+              "type": "text",
+              "content": " denote a set, V, together with an \"addition map\", +, and \"scalar multiplication map\", ×, which satisfy the vector space axioms given above. Define a new \"scalar multiplication map\" "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{x} : \\mathbb{C} \\times V \\to V"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.406,
+            0.248,
+            0.923,
+            0.27
+          ],
+          "image_path": "images/page_205_equation_5.webp",
+          "content": "\\mathbf {c} \\bar {\\times} \\psi = \\overline {{\\mathbf {c}}} \\times \\psi\\tag{A.2.1}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.29,
+            0.929,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then it is easily checked that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\mathsf{V}, +, \\overline{\\mathsf{x}})"
+            },
+            {
+              "type": "text",
+              "content": " also satisfies the vector space axioms. The resulting vector space is called the complex conjugate space to the original vector space. If the original vector space is denoted simply as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathsf{V}"
+            },
+            {
+              "type": "text",
+              "content": ", the complex conjugate space usually is denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{V}}"
+            },
+            {
+              "type": "text",
+              "content": ". (Note, however, that the notation is potentially confusing since the two vector spaces differ in their scalar multiplication maps rather than their underlying sets. Note, also, that the natural one-to-one, onto correspondence between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathsf{V}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{V}}"
+            },
+            {
+              "type": "text",
+              "content": "—resulting from their being constructed from the same underlying set—is anti-linear.) If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathsf{V}"
+            },
+            {
+              "type": "text",
+              "content": ", we denote the vector in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{V}}"
+            },
+            {
+              "type": "text",
+              "content": " associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi"
+            },
+            {
+              "type": "text",
+              "content": " via this correspondence by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\psi}"
+            },
+            {
+              "type": "text",
+              "content": ". If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A: \\mathsf{V} \\to \\mathsf{W}"
+            },
+            {
+              "type": "text",
+              "content": " is a linear map, we denote by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{A}"
+            },
+            {
+              "type": "text",
+              "content": " the corresponding linear map from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{V}}"
+            },
+            {
+              "type": "text",
+              "content": " to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{W}}"
+            },
+            {
+              "type": "text",
+              "content": ". Finally, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<, >"
+            },
+            {
+              "type": "text",
+              "content": " is an inner product on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathsf{V}"
+            },
+            {
+              "type": "text",
+              "content": ", then an inner product on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathsf{V}}"
+            },
+            {
+              "type": "text",
+              "content": " can be defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.366,
+            0.586,
+            0.924,
+            0.611
+          ],
+          "image_path": "images/page_205_equation_7.webp",
+          "content": "<   \\overline {{\\psi}} _ {1}, \\overline {{\\psi}} _ {2} > \\overline {{v}} = <   \\psi_ {2}, \\psi_ {1} > v\\tag{A.2.2}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.066,
+            0.627,
+            0.928,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Let V be a normed vector space. The dual space to V—denoted as  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V^{*}"
+            },
+            {
+              "type": "text",
+              "content": " —is defined as the set of all bounded linear maps from V into C. The natural notion of addition and scalar multiplication of linear maps gives  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V^{*}"
+            },
+            {
+              "type": "text",
+              "content": "  a natural vector space structure."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.065,
+            0.712,
+            0.93,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now, let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " be a Hilbert space. A key result in the theory of Hilbert spaces is the Riesz lemma (see, e.g., Reed and Simon (1980)), which states that every element of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": " can be uniquely expressed in the form "
+            },
+            {
+              "type": "equation_inline",
+              "content": "<\\psi, \\cdot>"
+            },
+            {
+              "type": "text",
+              "content": " for some "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", i.e. every bounded linear map from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " into "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " is of the form of \"take the inner product with some fixed vector in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ".\" The Riesz lemma thereby provides a one-to-one, onto, antilinear correspondence between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": ". Consequently, we obtain a natural isomorphism (i.e., a one-to-one, onto, linear map)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 206,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.389,
+            0.005,
+            0.829,
+            0.023
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BASIC DEFINITIONS AND CONSTRUCTIONS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.893,
+            0.006,
+            0.935,
+            0.023
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "191"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.059,
+            0.042,
+            0.937,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": " and the complex conjugate space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}"
+            },
+            {
+              "type": "text",
+              "content": ". Similarly, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}^*"
+            },
+            {
+              "type": "text",
+              "content": " are naturally isomorphic. The Riesz lemma also guarantees that if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A:\\mathfrak{H}_1\\to \\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": " is a bounded linear map between Hilbert spaces "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_1"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": ", then there exists a bounded linear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^\\dagger :\\mathfrak{H}_2\\to \\mathfrak{H}_1"
+            },
+            {
+              "type": "text",
+              "content": ", called the adjoint of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A"
+            },
+            {
+              "type": "text",
+              "content": ", such that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.339,
+            0.163,
+            0.933,
+            0.185
+          ],
+          "image_path": "images/page_206_equation_3.webp",
+          "content": "<   \\psi_ {2}, \\mathsf {A} \\psi_ {1} > _ {2} = <   \\mathsf {A} ^ {\\dagger} \\psi_ {2}, \\psi_ {1} > _ {1}\\tag{A.2.3}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.059,
+            0.203,
+            0.336,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{1}\\in\\mathcal{H}_{1},\\psi_{2}\\in\\mathcal{H}_{2}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.058,
+            0.226,
+            0.938,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Next, we define the direct sum of Hilbert spaces. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\mathfrak{H}_{\\alpha}\\}"
+            },
+            {
+              "type": "text",
+              "content": " be an arbitrary collection of Hilbert spaces, indexed by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": ". (We will be interested only with the case where there are at most a countable number of Hilbert spaces, but no such restriction need be made for this construction.) The elements of the Cartesian product, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\times_{\\alpha} \\mathfrak{H}_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": ", consist of collections of vectors "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\psi_{\\alpha}\\}"
+            },
+            {
+              "type": "text",
+              "content": " with each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{\\alpha} \\in \\mathfrak{H}_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": ". Consider, now, the subset, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V \\subset \\times_{\\alpha} \\mathfrak{H}_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": ", composed of elements for which all but finitely many of the "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": " vanish. Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " has the natural structure of an inner product space. We define the direct sum Hilbert space—denoted "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\oplus_{\\alpha} \\mathfrak{H}_{\\alpha}"
+            },
+            {
+              "type": "text",
+              "content": "—to be the Hilbert space completion of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": ". It follows that in the case of a countably infinite collection of Hilbert spaces "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\mathfrak{H}_i\\}"
+            },
+            {
+              "type": "text",
+              "content": ", each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Psi \\in \\oplus_{i} \\mathfrak{H}_i"
+            },
+            {
+              "type": "text",
+              "content": " consists of arbitrary sequences "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\psi_i\\}"
+            },
+            {
+              "type": "text",
+              "content": " such that each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi_i \\in \\mathfrak{H}_i"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sum_{i} ||\\psi_i||_i^2 < \\infty"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.058,
+            0.528,
+            0.937,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The tensor product, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_1\\otimes \\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": ", of two Hilbert spaces, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_1"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": ", may be defined as follows. Let V denote the set of linear maps "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A:\\overline{\\mathfrak{H}}_1\\to \\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": " which have finite rank, i.e., such that the range of A is a finite dimensional subspace of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_2"
+            },
+            {
+              "type": "text",
+              "content": ". Then V has a natural vector space structure. Define an inner product on V by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.376,
+            0.66,
+            0.934,
+            0.68
+          ],
+          "image_path": "images/page_206_equation_7.webp",
+          "content": "<   A, B > _ {V} = \\operatorname{tr} (A ^ {\\dagger} B)\\tag{A.2.4}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.057,
+            0.7,
+            0.938,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(The right side of eq. (A.2.4) is well defined, since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{\\dagger}B:\\overline{\\mathcal{H}}_{1}\\to\\overline{\\mathcal{H}}_{1}"
+            },
+            {
+              "type": "text",
+              "content": " has finite rank.) We define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_{1}\\otimes\\mathcal{H}_{2}"
+            },
+            {
+              "type": "text",
+              "content": " to be the Hilbert space completion of V. It follows that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_{1}\\otimes\\mathcal{H}_{2}"
+            },
+            {
+              "type": "text",
+              "content": " consists of all linear maps, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A:\\overline{\\mathcal{H}}_{1}\\to\\mathcal{H}_{2}"
+            },
+            {
+              "type": "text",
+              "content": ", which satisfy the Hilbert-Schmidt condition, tr "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{\\dagger}A<\\infty"
+            },
+            {
+              "type": "text",
+              "content": ". Equivalently, by the Riesz lemma, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_{1}\\otimes\\mathcal{H}_{2}"
+            },
+            {
+              "type": "text",
+              "content": " consists of all bilinear maps "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha:\\overline{\\mathcal{H}}_{1}\\times\\overline{\\mathcal{H}}_{2}\\to\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " such that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.363,
+            0.843,
+            0.935,
+            0.884
+          ],
+          "image_path": "images/page_206_equation_9.webp",
+          "content": "\\sum_ {i j} | \\alpha (\\overline {{e}} _ {1 i}, \\overline {{e}} _ {2 j}) | ^ {2} <   \\infty\\tag{A.2.5}"
+        }
+      ]
+    },
+    {
+      "page_idx": 207,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.072,
+            0.021,
+            0.119,
+            0.036
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "192"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.184,
+            0.02,
+            0.305,
+            0.037
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "APPENDIX"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.063,
+            0.056,
+            0.924,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\bar{e}_{1i}\\}"
+            },
+            {
+              "type": "text",
+              "content": "  and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{\\bar{e}_{2j}\\}"
+            },
+            {
+              "type": "text",
+              "content": "  are orthonormal bases of  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{K}_{1}"
+            },
+            {
+              "type": "text",
+              "content": "  and  "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{K}_{2}"
+            },
+            {
+              "type": "text",
+              "content": " , respectively."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.102,
+            0.926,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By induction, the above construction can be extended to define the tensor product, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_1\\otimes\\cdots\\otimes\\mathcal{H}_n"
+            },
+            {
+              "type": "text",
+              "content": ", of finitely many Hilbert spaces, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_1,\\ldots,\\mathcal{H}_n"
+            },
+            {
+              "type": "text",
+              "content": ". It follows that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}_1\\otimes\\cdots\\otimes\\mathcal{H}_n"
+            },
+            {
+              "type": "text",
+              "content": " consists of all multilinear maps "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha:\\overline{\\mathcal{H}}_1\\times\\cdots\\times\\overline{\\mathcal{H}}_n\\to\\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": " satisfying"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.345,
+            0.208,
+            0.922,
+            0.233
+          ],
+          "image_path": "images/page_207_equation_4.webp",
+          "content": "\\sum | \\alpha (\\bar {\\mathrm{e}} _ {1 i _ {1}}, \\dots , \\bar {\\mathrm{e}} _ {n i _ {n}}) | ^ {2} <   \\infty\\tag{A.2.6}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.255,
+            0.924,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}_1 = \\mathfrak{H}_2 = \\dots = \\mathfrak{H}_n = \\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", we define the symmetrized tensor product—denoted "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_s\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "—to be the subspace of the n-fold tensor product space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", consisting of the maps, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\alpha"
+            },
+            {
+              "type": "text",
+              "content": ", which are totally symmetric in the n-variables. The antisymmetrized tensor product—denoted "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_a\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": "—is defined similarly. A notion of tensor product applicable to infinitely many Hilbert spaces has been given by von Neumann (1938)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.389,
+            0.926,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An important application of the above direct sum and tensor product constructions is the definition of Fock spaces. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{K}"
+            },
+            {
+              "type": "text",
+              "content": " be a Hilbert space. Then the Fock space associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{K}"
+            },
+            {
+              "type": "text",
+              "content": " is defined to be the Hilbert space"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.371,
+            0.499,
+            0.92,
+            0.541
+          ],
+          "image_path": "images/page_207_equation_7.webp",
+          "content": "\\mathfrak {F} (\\mathfrak {H}) = \\bigoplus_ {n = 0} ^ {\\infty} \\left(\\stackrel {{n}} {{\\otimes}} \\mathfrak {H}\\right)\\tag{A.2.7}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.064,
+            0.563,
+            0.924,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where we define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes \\mathfrak{K} = \\mathbb{C}"
+            },
+            {
+              "type": "text",
+              "content": ". The symmetric Fock space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_{\\mathrm{s}}(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": ", and antisymmetric Fock space, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_{\\mathrm{a}}(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": ", associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " are defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.371,
+            0.628,
+            0.92,
+            0.67
+          ],
+          "image_path": "images/page_207_equation_9.webp",
+          "content": "\\mathfrak {F} _ {s} (\\mathscr {H}) = \\bigoplus_ {n = 0} ^ {\\infty} \\left(\\overset {n} {\\otimes} _ {s} \\mathscr {H}\\right)\\tag{A.2.8}"
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.372,
+            0.678,
+            0.92,
+            0.719
+          ],
+          "image_path": "images/page_207_equation_10.webp",
+          "content": "\\mathfrak {F} _ {a} (\\mathfrak {H}) = \\bigoplus_ {n = 0} ^ {\\infty} \\left(\\otimes_ {a} ^ {n} \\mathfrak {H}\\right)\\tag{A.2.9}"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.743,
+            0.336,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.3 Index Notation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.062,
+            0.775,
+            0.926,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In analyses involving tensors over a finite dimensional vector space, it is very useful at times to employ an abstract index notation. The same is true for analyses involving tensors over an infinite dimensional Hilbert space (Geroch, unpublished) and the purpose of this section is to introduce this notation. It is assumed that the reader is familiar with the abstract index notation in the"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 208,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.389,
+            0.025,
+            0.831,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BASIC DEFINITIONS AND CONSTRUCTIONS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.894,
+            0.026,
+            0.939,
+            0.042
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "193"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.057,
+            0.062,
+            0.681,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "finite dimensional case (see, e.g., Wald (1984a))."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.057,
+            0.085,
+            0.94,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Given a Hilbert space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", we can construct the associated Hilbert spaces "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": ", and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}^*"
+            },
+            {
+              "type": "text",
+              "content": " as in the previous section. In analogy with the index notation commonly employed for spinors (see, e.g., Wald (1984a)), it is natural to use an index notation wherein elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " are denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi^{a}"
+            },
+            {
+              "type": "text",
+              "content": ", elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}"
+            },
+            {
+              "type": "text",
+              "content": " are denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi^{a'}"
+            },
+            {
+              "type": "text",
+              "content": ", elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": " are denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\lambda_{a}"
+            },
+            {
+              "type": "text",
+              "content": ", and elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}^*"
+            },
+            {
+              "type": "text",
+              "content": " are denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi_{a'}"
+            },
+            {
+              "type": "text",
+              "content": ". However, as noted above, using the Riesz lemma, we may identify "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}"
+            },
+            {
+              "type": "text",
+              "content": " with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": " and we may identify "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}^*"
+            },
+            {
+              "type": "text",
+              "content": ". We shall make these identifications, and thereby eliminate the need for the introduction of primed indices. Thus, in particular, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi^{a} \\in \\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", we shall denote the corresponding element of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathfrak{H}}"
+            },
+            {
+              "type": "text",
+              "content": " as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\psi}_{a}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.057,
+            0.313,
+            0.938,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In analogy with the finite dimensional case, an element "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi \\in \\mathbb{H}^n"
+            },
+            {
+              "type": "text",
+              "content": " will be denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi^{a_1\\ldots a_n}"
+            },
+            {
+              "type": "text",
+              "content": ". The subspace "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_{s}\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " then consists of those elements satisfying"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.385,
+            0.393,
+            0.936,
+            0.414
+          ],
+          "image_path": "images/page_208_equation_5.webp",
+          "content": "\\psi^ {a _ {1} \\dots a _ {n}} = \\psi^ {(a _ {1} \\dots a _ {n})}\\tag{A.3.1}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.057,
+            0.434,
+            0.939,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the round brackets denote symmetrization. An element "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi \\in \\mathbb{X}^{\\overline{\\mathcal{H}}}"
+            },
+            {
+              "type": "text",
+              "content": " will be denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi_{a_1\\cdots a_n}"
+            },
+            {
+              "type": "text",
+              "content": ". Similarly, if, for example, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi \\in \\mathcal{H} \\otimes \\mathcal{H}^*"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi"
+            },
+            {
+              "type": "text",
+              "content": " will be denoted as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi^{a_b}"
+            },
+            {
+              "type": "text",
+              "content": ". Outer products and contractions of tensors over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " are denoted as in the finite dimensional case. Thus, in particular, the inner product of vectors "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\phi, \\psi \\in \\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " may be denoted as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.411,
+            0.561,
+            0.936,
+            0.585
+          ],
+          "image_path": "images/page_208_equation_7.webp",
+          "content": "<   \\phi , \\psi > = \\overline {{\\phi}} _ {a} \\psi^ {a}\\tag{A.3.2}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.057,
+            0.605,
+            0.94,
+            0.73
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It should be noted that in the finite dimensional case, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H} \\otimes \\mathfrak{H}^*"
+            },
+            {
+              "type": "text",
+              "content": " is isomorphic to the space of linear maps from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " into "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": ", so in that case any linear map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A:\\mathfrak{H} \\to \\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " can be represented in the index notation as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{a_b}"
+            },
+            {
+              "type": "text",
+              "content": ". However, in the infinite dimensional case, only the Hilbert-Schmidt linear maps (satisfying "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{trA}^\\dagger A < \\infty"
+            },
+            {
+              "type": "text",
+              "content": ") define tensors, so index notation will be used only for such Hilbert-Schmidt maps."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.73,
+            0.941,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An important difference occurring in the infinite dimensional case is that contractions over an upper and lower index involve infinite sums and thus need not always exist. In particular, even if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A: \\mathfrak{H} \\to \\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " is Hilbert-Schmidt—and thus defines a tensor, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{a_b}"
+            },
+            {
+              "type": "text",
+              "content": "—its trace need not exist. However, the condition (A.2.6) guarantees that compositions of tensors—i.e., contractions over upper and lower indices occurring on different tensors—always is well defined. Thus, for example, although "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{a_a}"
+            },
+            {
+              "type": "text",
+              "content": " need not exist, a contraction of the"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 209,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.029,
+            0.112,
+            0.045
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "194"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.178,
+            0.029,
+            0.298,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "APPENDIX"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.057,
+            0.065,
+            0.918,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "form "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{a}_{bc}B^{bd}"
+            },
+            {
+              "type": "text",
+              "content": " or "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A^{a}_{bc}B^{bc}"
+            },
+            {
+              "type": "text",
+              "content": " always is well defined for any "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A \\in \\mathcal{H} \\otimes \\mathcal{H}^* \\otimes \\mathcal{H}^*"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "B \\in \\mathcal{H} \\otimes \\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.057,
+            0.109,
+            0.922,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We conclude this Appendix by giving the general definition of annihilation and creation operators on a symmetric Fock space, thereby providing a good illustration of the use of the index notation. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{H}"
+            },
+            {
+              "type": "text",
+              "content": " be a Hilbert space and let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_s(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": " be its associated symmetric Fock space, as defined at the end of the previous section. In the index notation, a vector "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Psi \\in \\mathfrak{F}_s(\\mathfrak{H})"
+            },
+            {
+              "type": "text",
+              "content": " can be represented as"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.252,
+            0.251,
+            0.917,
+            0.273
+          ],
+          "image_path": "images/page_209_equation_4.webp",
+          "content": "\\Psi = (\\psi , \\psi^ {a _ {1}}, \\psi^ {a _ {1} a _ {2}}, \\dots , \\psi^ {a _ {1} \\dots a _ {n}}, \\dots)\\tag{A.3.3}"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.059,
+            0.292,
+            0.92,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where, for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n"
+            },
+            {
+              "type": "text",
+              "content": ", we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\psi^{a_1 \\ldots a_n} = \\psi^{(a_1 \\ldots a_n)}"
+            },
+            {
+              "type": "text",
+              "content": ". Now, let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^a \\in \\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " and let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar{\\xi}_a"
+            },
+            {
+              "type": "text",
+              "content": " denote the corresponding element of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar{\\mathcal{H}}"
+            },
+            {
+              "type": "text",
+              "content": ". The annihilation operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a(\\bar{\\xi}) : \\mathfrak{F}_s(\\mathcal{H}) \\to \\mathfrak{F}_s(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": " associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar{\\xi}"
+            },
+            {
+              "type": "text",
+              "content": " is defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.218,
+            0.376,
+            0.917,
+            0.402
+          ],
+          "image_path": "images/page_209_equation_6.webp",
+          "content": "\\mathsf {a} (\\overline {{\\xi}}) \\Psi = (\\overline {{\\xi}} _ {a} \\psi^ {a}, \\sqrt {2} \\overline {{\\xi}} _ {a} \\psi^ {a a _ {1}}, \\sqrt {3} \\overline {{\\xi}} _ {a} \\psi^ {a a _ {1} a _ {2}}, \\dots)\\tag{A.3.4}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.059,
+            0.421,
+            0.922,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Note that we chose to view the annihilation operator as a function of vectors in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\overline{\\mathcal{H}}"
+            },
+            {
+              "type": "text",
+              "content": " rather than "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{H}"
+            },
+            {
+              "type": "text",
+              "content": " in order to make its dependence upon these vectors be linear rather than antilinear. Note also that we dropped the index on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar{\\xi}_{\\mathrm{a}}"
+            },
+            {
+              "type": "text",
+              "content": " when writing "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a(\\bar{\\xi})"
+            },
+            {
+              "type": "text",
+              "content": " since its presence in that expression could cause confusion.) Similarly, the creation operator "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a^{\\dagger}(\\xi): \\mathcal{F}_{s}(\\mathcal{H}) \\to \\mathcal{F}_{s}(\\mathcal{H})"
+            },
+            {
+              "type": "text",
+              "content": " associated with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\xi^{a}"
+            },
+            {
+              "type": "text",
+              "content": " is defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.209,
+            0.564,
+            0.918,
+            0.588
+          ],
+          "image_path": "images/page_209_equation_8.webp",
+          "content": "\\mathsf {a} ^ {\\dagger} (\\xi) \\Psi = (0, \\psi \\xi^ {\\mathsf {a} _ {1}}, \\sqrt {2} \\xi^ (\\mathsf {a} _ {1} \\psi^ {\\mathsf {a} _ {2})}, \\sqrt {3} \\xi^ {(\\mathsf {a} _ {1} \\psi^ {\\mathsf {a} _ {2} \\mathsf {a} _ {3})}, \\dots})\\tag{A.3.5}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.061,
+            0.61,
+            0.923,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If the domains of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a(\\xi)"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a^{\\dagger}(\\xi)"
+            },
+            {
+              "type": "text",
+              "content": " are defined to be the subspaces of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathfrak{F}_s(\\mathscr{H})"
+            },
+            {
+              "type": "text",
+              "content": " such that the norms of the right sides of eqs. (A.3.4) and (A.3.5), respectively, are finite, then it may be verified that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a^{\\dagger}(\\xi)"
+            },
+            {
+              "type": "text",
+              "content": " is, indeed, the adjoint of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a(\\bar{\\xi})"
+            },
+            {
+              "type": "text",
+              "content": " (see, e.g., Reed and Simon (1980) for the definition of the adjoint of an unbounded operator). It also may be readily verified that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a(\\bar{\\xi})"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a^{\\dagger}(\\eta)"
+            },
+            {
+              "type": "text",
+              "content": " satisfy the commutation relation,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.36,
+            0.757,
+            0.919,
+            0.782
+          ],
+          "image_path": "images/page_209_equation_10.webp",
+          "content": "[ \\mathsf {a} (\\overline {{\\xi}}), \\mathsf {a} ^ {\\dagger} (\\eta) ] = \\overline {{\\xi}} _ {\\mathsf {a}} \\eta^ {\\mathsf {a}} \\texttt {I}\\tag{A.3.6}"
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
