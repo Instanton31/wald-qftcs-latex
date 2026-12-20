@@ -81,7 +81,7 @@ On the other hand, the second prescription generalizes straightforwardly to the 
 
 with k given by eq.~(3.1.6) and $\omega_{k} > 0$ given by eq.~(3.1.10).
 
-We choose the Hilbert space, $\mathscr{F}$, to be $\mathscr{F}_s(\mathscr{K})$. (The fact that $\mathscr{K}$ is now infinite dimensional poses no problem for the definition of $\mathscr{F}_s(\mathscr{K})$; see Appendix~A.2 for further discussion of the Fock space construction.) Let $b_k$ and $c_k$ denote, respectively, the annihilation operators associated with the normalized positive frequency solutions corresponding to excitations of the oscillators $\sqrt{2} \operatorname{Re}(\phi_k)$ and $\sqrt{2} \operatorname{Im}(\phi_k)$, respectively. (By the reality condition (3.1.8), $b_k$ and $c_k$ are not independent of $b_{-k}$ and $c_{-k}$; indeed, we have $b_{-k} = b_k$, $c_{-k} = -c_k$.) The ``position observables'' of the theory are then represented in the Schrodinger picture by the operators
+We choose the Hilbert space, $\mathscr{F}$, to be $\mathscr{F}_s(\mathscr{K})$. (The fact that $\mathscr{K}$ is now infinite dimensional poses no problem for the definition of $\mathscr{F}_s(\mathscr{K})$; see Appendix~A.2 for further discussion of the Fock space construction.) Let $b_k$ and $c_k$ denote, respectively, the annihilation operators associated with the normalized positive frequency solutions corresponding to excitations of the oscillators $\sqrt{2} \operatorname{Re}(\phi_k)$ and $\sqrt{2} \operatorname{Im}(\phi_k)$, respectively. (By the reality condition (3.1.8), $b_k$ and $c_k$ are not independent of $b_{-k}$ and $c_{-k}$; indeed, we have $b_{-k} = b_k$, $c_{-k} = -c_k$.) The ``position observables'' of the theory are then represented in the Schr\"odinger picture by the operators
 
 \begin{equation}
  \sqrt{2} \operatorname{Re} \phi_ {\mathbf{k}} = \frac{1}{\sqrt{2 \omega_ {\mathbf{k}}}} \left(b_{\mathbf{k}} + b_{\mathbf{k}}^{\dagger}\right) \tag{3.1.12}\label{eq:3.1.12}
@@ -105,13 +105,13 @@ Then $a_k$ and $a_{-k}$ can be viewed as independent, and we have (for all $k$ o
  [ a_{k}, a_{k^{\prime}} ] = 0, [ a_{k}, a_{k^{\prime}}^{\dagger} ] = \delta_ {k k^{\prime}} I \tag{3.1.15}\label{eq:3.1.15}
 \end{equation}
 
-It follows directly from eqs.~(3.1.12)-(3.1.14) that the Schrodinger picture observable $\hat{\phi}_{\mathbf{k}}$ corresponding to the classical complex observable $\phi_{k}$ defined by eq.~(3.1.7) is given by
+It follows directly from eqs.~(3.1.12)-(3.1.14) that the Schr\"odinger picture observable $\hat{\phi}_{\mathbf{k}}$ corresponding to the classical complex observable $\phi_{k}$ defined by eq.~(3.1.7) is given by
 
 \begin{equation}
  \hat{\phi}_{k} = \frac{1}{\sqrt{2 \omega_ {k}}} (a_{k} + a_{- k^{\dagger}}) \tag{3.1.16}\label{eq:3.1.16}
 \end{equation}
 
-Equations (3.1.5) and (3.1.16) now yield the following formal expression for a (Schrodinger picture) operator $\hat{\phi}(\mathbf{x})$ representing the value of the field at spatial point $\mathbf{x}$:
+Equations (3.1.5) and (3.1.16) now yield the following formal expression for a (Schr\"odinger picture) operator $\hat{\phi}(\mathbf{x})$ representing the value of the field at spatial point $\mathbf{x}$:
 
 \begin{equation}
  \begin{array}{l} \hat{\phi} (\mathbf{x}) = L^{- 3 / 2} \sum_ {\mathbf{k}} \exp (i \mathbf{k} \cdot \mathbf{x}) \hat{\phi}_{\mathbf{k}} \\ = \sum_ {\mathbf{k}} \left\{\frac{\exp (i \mathbf{k} \cdot \mathbf{x})}{(2 \omega_ {\mathbf{k}})^{1 / 2} L^{3 / 2}} a_{\mathbf{k}} + \frac{\exp (- i \mathbf{k} \cdot \mathbf{x})}{(2 \omega_ {\mathbf{k}})^{1 / 2} L^{3 / 2}} a_{\mathbf{k}} + \right\} \end{array} \tag{3.1.17}\label{eq:3.1.17}
@@ -262,13 +262,13 @@ for all $\psi_1, \psi_2 \in \mathscr{S}_{\mu}^{\mathbb{C}}$, thus making $\maths
 This construction shows that a choice of $\mathscr{H}$ can be specified in a mathematically precise manner by a choice of $\mu$ satisfying eq.~(3.2.16). Furthermore, note that the construction allows us to define the map $K:\mathscr{S}_{\mu}^{\mathbb{C}}\to\mathscr{H}$ to be the orthogonal projection (in the inner product (3.2.18)) onto the subspace, $\mathscr{H}$, of $\mathscr{S}_{\mu}^{\mathbb{C}}$. The restriction of $K$ to $\mathscr{S}$ defines a real-linear map $K:\mathscr{S}\to\mathscr{H}$ with dense range in $\mathscr{H}$ such that for all $\psi_{1},\psi_{2}\in\mathscr{S}$,
 
 \begin{equation}
- \begin{array}{r l} (K \psi_ {1}, K \psi_ {2})_{\mathfrak{L}} & = - i \Omega (\overline{{K \psi_ {1}}}, K \psi_ {2}) \\ & = \mu (\psi_ {1}, \psi_ {2}) - \frac{i}{2} \Omega (\psi_ {1}, \psi_ {2}) \end{array} \tag{3.2.19}\label{eq:3.2.19}
+ \begin{array}{r l} (K \psi_ {1}, K \psi_ {2})_{\mathscr{H}} & = - i \Omega (\overline{{K \psi_ {1}}}, K \psi_ {2}) \\ & = \mu (\psi_ {1}, \psi_ {2}) - \frac{i}{2} \Omega (\psi_ {1}, \psi_ {2}) \end{array} \tag{3.2.19}\label{eq:3.2.19}
 \end{equation}
 
 In particular, we have,
 
 \begin{equation}
- \mathrm{Im} (K \psi_ {1}, K \psi_ {2})_{\mathfrak{L}} = - \frac{1}{2} \Omega (\psi_ {1}, \psi_ {2}) \tag{3.2.20}\label{eq:3.2.20}
+ \mathrm{Im} (K \psi_ {1}, K \psi_ {2})_{\mathscr{H}} = - \frac{1}{2} \Omega (\psi_ {1}, \psi_ {2}) \tag{3.2.20}\label{eq:3.2.20}
 \end{equation}
 
 Conversely, a specification of a Hilbert space $\mathscr{H}$ together with a real-linear map $K:\mathscr{S}\to\mathscr{H}$ which satisfies eq.~(3.2.20) and whose range is dense in $\mathscr{H}$ gives rise, via eq.~(3.2.19), to a $\mu$ which satisfies eq.~(3.2.16). This shows that the freedom involved in choosing $\mathscr{H}$ is completely characterized by a choice of $\mu$ which satisfies eq.~(3.2.16).
@@ -331,7 +331,7 @@ However, on the hypersurface $t = t_1$, we have $Rf = 0$. Hence, taking account 
 
 as we desired to show. $\square$
 
-The third property, eq.~(3.2.27), of lemma 3.2.1 shows that for each $f \in \mathscr{T}$, the function $\Omega(Ef, \cdot)$ on $\mathscr{S}$ is equal to what one would obtain by averaging the solution over spacetime, weighted by $f$. This suggests that in the quantum theory, we should identify the (Schrodinger) operator $\hat{\Omega}(Ef, \cdot)$---defined by eq.~(3.2.10)---with the spacetime average of the (Heisenberg) quantum field operator, weighted by $f$. More precisely, define the operator $\hat{\phi}(f)$ by
+The third property, eq.~(3.2.27), of lemma 3.2.1 shows that for each $f \in \mathscr{T}$, the function $\Omega(Ef, \cdot)$ on $\mathscr{S}$ is equal to what one would obtain by averaging the solution over spacetime, weighted by $f$. This suggests that in the quantum theory, we should identify the (Schr\"odinger) operator $\hat{\Omega}(Ef, \cdot)$---defined by eq.~(3.2.10)---with the spacetime average of the (Heisenberg) quantum field operator, weighted by $f$. More precisely, define the operator $\hat{\phi}(f)$ by
 
 \begin{equation}
  \hat{\phi} (f) = \hat{\Omega} (E f, \cdot) = i a (\overline{{K (E f)}}) - i a^{\dagger} (K (E f)) \tag{3.2.28}\label{eq:3.2.28}
@@ -379,7 +379,7 @@ Consider a two level quantum mechanical system which is linearly coupled to a Kl
  H = H_{\phi} + H_{q} + H_{\text{int}} \tag{3.3.1}\label{eq:3.3.1}
 \end{equation}
 
-Here, $H_{\phi}$ denotes the Hamiltonian of the free Klein-Gordon field theory constructed in the previous section. The unperturbed two-level quantum system is taken to have energy eigenstates $|\mathfrak{L}_0\rangle$ and $|\mathfrak{L}_1\rangle$, with energies 0 and $\sigma$ respectively, so its (unperturbed) Hamiltonian is taken to have the form
+Here, $H_{\phi}$ denotes the Hamiltonian of the free Klein-Gordon field theory constructed in the previous section. The unperturbed two-level quantum system is taken to have energy eigenstates $|\mathfrak{x}_0\rangle$ and $|\mathfrak{x}_1\rangle$, with energies 0 and $\sigma$ respectively, so its (unperturbed) Hamiltonian is taken to have the form
 
 \begin{equation}
  H_{q} = \sigma A^{\dagger} A \tag{3.3.2}\label{eq:3.3.2}
@@ -388,13 +388,13 @@ Here, $H_{\phi}$ denotes the Hamiltonian of the free Klein-Gordon field theory c
 where the operator A is defined by
 
 \begin{equation}
- \mathrm{A} | \mathfrak{L}_{0} > = 0, \quad \mathrm{A} | \mathfrak{L}_{1} > = |\mathfrak{L}_{0}\rangle \tag{3.3.3}\label{eq:3.3.3}
+ A |\mathfrak{x}_{0}\rangle = 0, \quad A |\mathfrak{x}_{1}\rangle = |\mathfrak{x}_{0}\rangle \tag{3.3.3}\label{eq:3.3.3}
 \end{equation}
 
 We choose the interaction Hamiltonian, $H_{int}$, of this model to be
 
 \begin{equation}
- \mathrm{H}_{\text{int}} = \varepsilon (\mathrm{t}) \int \mathrm{d}^{3} \mathrm{x} \hat{\phi} (\mathrm{x}) [ \mathrm{F} (\mathrm{x}) \mathrm{A} + \mathrm{h.c.} ] \tag{3.3.4}\label{eq:3.3.4}
+ H_{\mathrm{int}} = \varepsilon(t) \int \dd^{3} x\,\hat{\phi}(\mathbf{x})\,[F(\mathbf{x}) A + \mathrm{h.c.}] \tag{3.3.4}\label{eq:3.3.4}
 \end{equation}
 
 where the spatial function $F(\mathbf{x})$ is in $C_0^\infty (\mathbb{R}^3)$, and the coupling constant $\varepsilon(t)$ is smoothly ``turned on'' and ``turned off'' at finite times, so that $\varepsilon \in C_0^\infty(\mathbb{R})$.
@@ -405,28 +405,28 @@ We wish to calculate---to lowest order in $\varepsilon$---the transitions of the
  A_{I} (t) = \mathrm{e}^{- \mathrm{i} \sigma t} A_{s} \tag{3.3.5}\label{eq:3.3.5}
 \end{equation}
 
-where $A_{s}$ denotes the (time-independent) Schrodinger picture operator. Hence, in the interaction representation, the interaction Hamiltonian can be expressed as
+where $A_{s}$ denotes the (time-independent) Schr\"odinger picture operator. Hence, in the interaction representation, the interaction Hamiltonian can be expressed as
 
 \begin{equation}
  (H_{\text{int}})_{I} = \int \dd^{3}x [ \varepsilon (t) e^{- i \sigma t} F (\mathbf{x}) \phi_ {I} (t, \mathbf{x}) A_{s} + h. c. ] \tag{3.3.6}\label{eq:3.3.6}
 \end{equation}
 
-We consider the case where initially (i.e., before the interaction is ``turned on''), the two-level system is in an arbitrary state $|\mathfrak{L}\rangle$ and the field is in the state
+We consider the case where initially (i.e., before the interaction is ``turned on''), the two-level system is in an arbitrary state $|\mathfrak{x}\rangle$ and the field is in the state
 
 \begin{equation}
- \mathrm{In}_{\psi} > \equiv (0,.., 0, \psi^ {a_{1}} \dots \psi^ {a_{n}}, 0, \dots) \tag{3.3.7}\label{eq:3.3.7}
+ |n_{\psi}\rangle \equiv (0, \ldots, 0, \psi^{a_{1}} \cdots \psi^{a_{n}}, 0, \ldots) \tag{3.3.7}\label{eq:3.3.7}
 \end{equation}
 
 for some $\psi \in \mathscr{H}$ with unit norm, where the Fock space index notation used here is explained in Appendix~A.3. (In standard terminology, the state (3.3.7) normally would be called an ``n-particle state'', with all the individual particles in state $\psi$. However, I shall refrain from using such terminology at this stage, since the goal of the analysis here is precisely to investigate to what extent this terminology is justified.) Thus, we assume that the initial state of the full system is
 
 \begin{equation}
- | \Psi_ {i} > = |\mathfrak{L}\rangle |n_{\psi}\rangle \tag{3.3.8}\label{eq:3.3.8}
+ |\Psi_{i}\rangle = |\mathfrak{x}\rangle |n_{\psi}\rangle \tag{3.3.8}\label{eq:3.3.8}
 \end{equation}
 
 Then, from the standard formulas of time-dependent perturbation theory, we find that to first order in $\varepsilon$, the final joint state of the two-level and field system is
 
 \begin{equation}
- \left| \Psi_ {i} > = \left[ I - i \int_ {- \infty}^{\infty} \dd t (H_{i n t})_{I} \right] \right|\Psi_ {i}\rangle \tag{3.3.9}\label{eq:3.3.9}
+ \left|\Psi_{f}\right\rangle = \left[I - \mathrm{i} \int_{-\infty}^{\infty} \dd t\,(H_{\mathrm{int}})_{I}\right] \left|\Psi_{i}\right\rangle \tag{3.3.9}\label{eq:3.3.9}
 \end{equation}
 
 From eq.~(3.3.6), we may write
@@ -474,20 +474,20 @@ we find that in the case where the interaction is turned on and off sufficiently
 (Note that our definition of $\lambda$ is such that $\| \lambda \|$ is proportional to $\varepsilon$.) Thus, combining eqs.~(3.3.9), (3.3.10), and (3.3.16), we find that the final state is
 
 \begin{equation}
- \begin{array}{r l} \left| \Psi_ {f} \right\rangle & = (I + a^{\dagger} (\lambda) A - a (\bar {\lambda}) A^{\dagger}) \left| \Psi_ {i} \right\rangle \\ & = \left| n_{\psi} \right\rangle \left| x \right\rangle + \sqrt{n + 1} \left| | \lambda | | (A | x \rangle) \right|(n + 1)^{\prime}\rangle \\ & \quad - \sqrt{n} (\lambda , \psi) (A^{\dagger} |x \rangle) (n - 1)_{\psi}\rangle \end{array} \tag{3.3.17}\label{eq:3.3.17}
+ \begin{array}{r l} \left| \Psi_ {f} \right\rangle & = (I + a^{\dagger} (\lambda) A - a (\bar {\lambda}) A^{\dagger}) \left| \Psi_ {i} \right\rangle \\ & = \left| n_{\psi} \right\rangle \left|\mathfrak{x}\right\rangle + \sqrt{n + 1} \|\lambda\|\,(A|\mathfrak{x}\rangle)\,|(n + 1)^{\prime}\rangle \\ & \quad - \sqrt{n} (\lambda , \psi) (A^{\dagger} |\mathfrak{x}\rangle) |(n - 1)_{\psi}\rangle \end{array} \tag{3.3.17}\label{eq:3.3.17}
 \end{equation}
 
 where
 
 \begin{equation}
- |(n + 1)^{\prime}\rangle \equiv (0, \dots , 0, \psi^ {(a_{1}} \dots \psi^ {a_{n}} \lambda^ {a_{n + 1})} / | | \lambda | |, 0, \dots) \tag{3.3.18}\label{eq:3.3.18}
+ |(n + 1)^{\prime}\rangle \equiv (0, \dots , 0, \psi^ {(a_{1}} \dots \psi^ {a_{n}} \lambda^ {a_{n + 1})} / \|\lambda\|, 0, \dots) \tag{3.3.18}\label{eq:3.3.18}
 \end{equation}
 
-Now consider the case where the quantum mechanical system initially is in its ground state, i.e. $|\mathfrak{L} > = |\mathfrak{L}_0\rangle$, so that $A|\mathfrak{L} > = 0$. Equation (3.3.17) shows that as a result of its interaction with the field, the two-level system may make a transition to its excited state. Furthermore, eq.~(3.3.17) shows that---to lowest order in perturbation theory---this transition always is accompanied by a transition of the field from state $|n_{\psi}\rangle$ to state $I(n - 1)_{\psi} >$. The probability that this joint transition occurs is proportional to $n$.
+Now consider the case where the quantum mechanical system initially is in its ground state, i.e. $|\mathfrak{x}\rangle = |\mathfrak{x}_0\rangle$, so that $A|\mathfrak{x}\rangle = 0$. Equation (3.3.17) shows that as a result of its interaction with the field, the two-level system may make a transition to its excited state. Furthermore, eq.~(3.3.17) shows that---to lowest order in perturbation theory---this transition always is accompanied by a transition of the field from state $|n_{\psi}\rangle$ to state $|(n - 1)_{\psi}\rangle$. The probability that this joint transition occurs is proportional to $n$.
 
-Similarly, we find that if the quantum mechanical system initially is in its excited state $|\mathfrak{L}_1\rangle$, a transition to its ground state can occur. To lowest order, this transition always is accompanied by a transition of the field to the state $|(n + 1)'\rangle$, and, in the simple case in which $\lambda$ is proportional to $\psi$, the probability of making such a transition is proportional to $(n + 1)$.
+Similarly, we find that if the quantum mechanical system initially is in its excited state $|\mathfrak{x}_1\rangle$, a transition to its ground state can occur. To lowest order, this transition always is accompanied by a transition of the field to the state $|(n + 1)'\rangle$, and, in the simple case in which $\lambda$ is proportional to $\psi$, the probability of making such a transition is proportional to $(n + 1)$.
 
-A ``particle language'' can be usefully employed to describe the results summarized in the previous two paragraphs. We interpret any Fock space state with a nonzero component only in $\otimes_{s}^{n}\mathscr{H}$ as corresponding to the presence of precisely n ``particles'' (or ``quanta'') of the field $\phi$. In particular, the initial state $|n_{\psi}\rangle$ we have chosen for the field is interpreted as describing n particles, each in state $\psi$. The transition $|n_{\psi}\rangle\left|\mathfrak{L}_{0}\right\rangle\rightarrow\left|(n-1)_{\psi}\right\rangle\left|\mathfrak{L}_{1}\right\rangle$ then can be interpreted as corresponding to the ``absorption of a particle''. This fits in well with the fact that this transition probability is proportional to n. In a similar manner, the transition $|n_{\psi}\rangle\left|\mathfrak{L}_{1}\right\rangle\rightarrow\left|(n+1)\right\rangle\left|\mathfrak{L}_{0}\right\rangle$ can be interpreted as describing the emission of a particle in mode $\lambda/\| \lambda\|$.
+A ``particle language'' can be usefully employed to describe the results summarized in the previous two paragraphs. We interpret any Fock space state with a nonzero component only in $\otimes_{s}^{n}\mathscr{H}$ as corresponding to the presence of precisely n ``particles'' (or ``quanta'') of the field $\phi$. In particular, the initial state $|n_{\psi}\rangle$ we have chosen for the field is interpreted as describing n particles, each in state $\psi$. The transition $|n_{\psi}\rangle\left|\mathfrak{x}_{0}\right\rangle\rightarrow\left|(n-1)_{\psi}\right\rangle\left|\mathfrak{x}_{1}\right\rangle$ then can be interpreted as corresponding to the ``absorption of a particle''. This fits in well with the fact that this transition probability is proportional to n. In a similar manner, the transition $|n_{\psi}\rangle\left|\mathfrak{x}_{1}\right\rangle\rightarrow|(n + 1)'\rangle\left|\mathfrak{x}_{0}\right\rangle$ can be interpreted as describing the emission of a particle in mode $\lambda/\| \lambda\|$.
 
 Thus, the behavior of the quantum field interacting with the quantum mechanical system is modeled quite well by the following simple picture: One views the quantum field theory as actually being a theory of ``particles'', with the states of the field given the particle interpretation described above. One views the interactions of the field with the quantum mechanical system as enabling the quantum mechanical system to absorb or emit these particles---making appropriate energy conserving transitions of its state when it does so.
 

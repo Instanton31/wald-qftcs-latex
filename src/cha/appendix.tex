@@ -13,7 +13,7 @@ First, we recall that a vector space, V, over the complex numbers, C, is a set o
 \end{equation}
 
 \begin{equation}
- \mathrm{C} \times (\psi_ {1} + \psi_ {2}) = \mathrm{C} \times \psi_ {1} + \mathrm{C} \times \psi_ {2} \tag{A.1.2}\label{eq:A.1.2}
+ C \times (\psi_ {1} + \psi_ {2}) = C \times \psi_ {1} + C \times \psi_ {2} \tag{A.1.2}\label{eq:A.1.2}
 \end{equation}
 
 \begin{equation}
@@ -140,7 +140,7 @@ where the round brackets denote symmetrization. An element $\phi \in \overset{n}
 
 It should be noted that in the finite dimensional case, $\mathscr{H} \otimes \mathscr{H}^*$ is isomorphic to the space of linear maps from $\mathscr{H}$ into $\mathscr{H}$, so in that case any linear map $A:\mathscr{H} \to \mathscr{H}$ can be represented in the index notation as $A^{a_b}$. However, in the infinite dimensional case, only the Hilbert-Schmidt linear maps (satisfying $\mathrm{trA}^\dagger A < \infty$) define tensors, so index notation will be used only for such Hilbert-Schmidt maps.
 
-An important difference occurring in the infinite dimensional case is that contractions over an upper and lower index involve infinite sums and thus need not always exist. In particular, even if $A: \mathscr{H} \to \mathscr{H}$ is Hilbert-Schmidt---and thus defines a tensor, $A^{a_b}$---its trace need not exist. However, the condition (A.2.6) guarantees that compositions of tensors---i.e., contractions over upper and lower indices occurring on different tensors---always is well defined. Thus, for example, although $A^{a_a}$ need not exist, a contraction of the form $A^{a}_{bc}B^{bd}$ or $A^{a}_{bc}B^{bc}$ always is well defined for any $A \in \mathscr{H} \otimes \mathscr{H}^* \otimes \mathscr{H}^*$, $B \in \mathscr{H} \otimes \mathscr{H}$.
+An important difference occurring in the infinite dimensional case is that contractions over an upper and lower index involve infinite sums and thus need not always exist. In particular, even if $A: \mathscr{H} \to \mathscr{H}$ is Hilbert-Schmidt---and thus defines a tensor, $A^{a_b}$---its trace need not exist. However, the condition (A.2.6) guarantees that compositions of tensors---i.e., contractions over upper and lower indices occurring on different tensors---always is well defined. Thus, for example, although $A^{a}{}_{a}$ need not exist, a contraction of the form $A^{a}{}_{bc}B^{bd}$ or $A^{a}{}_{bc}B^{bc}$ always is well defined for any $A \in \mathscr{H} \otimes \mathscr{H}^* \otimes \mathscr{H}^*$, $B \in \mathscr{H} \otimes \mathscr{H}$.
 
 We conclude this Appendix by giving the general definition of annihilation and creation operators on a symmetric Fock space, thereby providing a good illustration of the use of the index notation. Let $\mathscr{H}$ be a Hilbert space and let $\mathscr{F}_s(\mathscr{H})$ be its associated symmetric Fock space, as defined at the end of the previous section. In the index notation, a vector $\Psi \in \mathscr{F}_s(\mathscr{H})$ can be represented as
 
@@ -160,7 +160,7 @@ where, for all $n$, we have $\psi^{a_1 \ldots a_n} = \psi^{(a_1 \ldots a_n)}$. N
  a^{\dagger} (\xi) \Psi = (0, \psi \xi^ { a_{1}}, \sqrt{2} \xi^ ( a_{1} \psi^ { a_{2})}, \sqrt{3} \xi^ {( a_{1} \psi^ { a_{2} a_{3})}, \dots}) \tag{A.3.5}\label{eq:A.3.5}
 \end{equation}
 
-If the domains of $a(\xi)$ and $a^{\dagger}(\xi)$ are defined to be the subspaces of $\mathscr{F}_s(\mathscr{H})$ such that the norms of the right sides of eqs.~(A.3.4) and (A.3.5), respectively, are finite, then it may be verified that $a^{\dagger}(\xi)$ is, indeed, the adjoint of $a(\bar{\xi})$ (see, e.g., Reed and Simon (1980) for the definition of the adjoint of an unbounded operator). It also may be readily verified that $a(\bar{\xi})$ and $a^{\dagger}(\eta)$ satisfy the commutation relation,
+If the domains of $a(\overline{\xi})$ and $a^{\dagger}(\xi)$ are defined to be the subspaces of $\mathscr{F}_s(\mathscr{H})$ such that the norms of the right sides of eqs.~(A.3.4) and (A.3.5), respectively, are finite, then it may be verified that $a^{\dagger}(\xi)$ is, indeed, the adjoint of $a(\bar{\xi})$ (see, e.g., Reed and Simon (1980) for the definition of the adjoint of an unbounded operator). It also may be readily verified that $a(\bar{\xi})$ and $a^{\dagger}(\eta)$ satisfy the commutation relation,
 
 \begin{equation}
  [ a (\overline{{\xi}}), a^{\dagger} (\eta) ] = \overline{{\xi}}_{ a} \eta^ { a} \texttt {I} \tag{A.3.6}\label{eq:A.3.6}

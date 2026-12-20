@@ -90,7 +90,7 @@ In extended Schwarzschild spacetime, one also could consider the state correspon
 It is worth noting that although the above prediction that a black hole radiates as a blackbody holds only at ``sufficiently late times'', an examination of the derivation shows that observers near infinity should see this thermal radiation for all times, t, such that $t - t_{0} >> t_{D}$, where $t_{0}$ denotes the ``time of black hole formation'' (defined in Wald (1976)) and the ``dynamical timescale'', $t_{D}$, is given by
 
 \begin{equation}
- t_{D} \sim \frac{G M}{c^{3}} \sim 1 0^{- 5} \frac{M}{M_{\odot}} \sec \tag{7.1.10}\label{eq:7.1.10}
+ t_{D} \sim \frac{G M}{c^{3}} \sim 10^{-5} \frac{M}{M_{\odot}}\,\mathrm{sec} \tag{7.1.10}\label{eq:7.1.10}
 \end{equation}
 
 Thus, in fact, a black hole approaches its perfect blackbody state very rapidly.
@@ -102,7 +102,7 @@ A much more sensible approach to the analysis of particle creation by black hole
 Let $\Sigma$ be a Cauchy surface for the spacetime of fig.~7.1 which intersects the black hole event horizon outside of the collapsing matter. (As indicated previously, if the collapse were nonspherical, then $\Sigma$ should be chosen so that it intersects the event horizon after the black hole has ``settled down'' to its stationary final state.) Now, for any test functions $f_1, \ldots, f_n \in \mathscr{T}$, and any state, $\omega$, we have (see eq.~(3.2.28))
 
 \begin{equation}
- < \hat{\phi} (f_{1}) \dots \hat{\phi} (f_{n}) >_{\omega} = < \hat{\Omega} (\psi_ {1}, \cdot) \dots \hat{\Omega} (\psi_ {n}, \cdot) >_{\omega} \tag{7.1.11}\label{eq:7.1.11}
+ \langle \hat{\phi}(f_{1}) \cdots \hat{\phi}(f_{n}) \rangle_{\omega} = \langle \hat{\Omega}(\psi_{1}, \cdot) \cdots \hat{\Omega}(\psi_{n}, \cdot) \rangle_{\omega} \tag{7.1.11}\label{eq:7.1.11}
 \end{equation}
 
 where $\psi_{i} = Ef_{i}$, with $E$ being the advanced minus retarded Green's function, eq.~(3.2.22). By the construction used in the proof of the first part of lemma 3.2.1, the right side of eq.~(7.1.11) may then be re-expressed in terms of the n-point correlation function smeared with test functions with support in an arbitrarily small neighborhood of $\Sigma$. In this manner, the correlation functions of the field can be obtained by ``evolution'' from their values in a neighborhood of $\Sigma$.
@@ -144,7 +144,7 @@ where H is the Hamiltonian operator. An argument using the canonical (or grand c
 (Additional terms involving chemical potentials will be present on the right side if there are other conserved quantities besides energy for the system plus heat bath.) For an ordinary quantum system, the right side of eq.~(7.2.2) may be calculated using path integral methods. One obtains
 
 \begin{equation}
- \operatorname{tr} \mathrm{e}^{- \beta H} = \int \mathfrak{D} [ \text{paths} ] \mathrm{e} ^ - \mathscr{S}_ {E} \tag{7.2.4}\label{eq:7.2.4}
+ \operatorname{tr} \mathrm{e}^{- \beta H} = \int \mathscr{D}[\text{paths}]\,\mathrm{e}^{-\mathscr{S}_{E}} \tag{7.2.4}\label{eq:7.2.4}
 \end{equation}
 
 where $\mathscr{S}_{E}$ denotes the ``Euclidean action'', and the integral is taken over all Euclidean paths which are periodic in Euclidean time with period $\beta$.
@@ -166,7 +166,7 @@ If valid, the generalized second law would have a very natural interpretation: P
 At first thought, one might expect that the generalized second law could be violated easily as follows. For simplicity, consider the case of a static black hole. In that case, the Killing field which is timelike at infinity coincides with the Killing field, $\chi^{\mathrm{a}}$, which is normal to the horizon of the black hole. Far from the black hole, put matter of energy E and entropy S into a box and then lower the box on a rope toward the black hole. When the horizon is reached, open the box and allow the matter to fall into the black hole. Since no entropy need be generated in the lowering process, the entropy of matter outside the black hole will be decreased by S in this process, i.e., $\Delta S_{\mathrm{m}} = -S$. On the other hand, the area change of the black hole can be calculated as follows. The force exerted by a distant observer who holds the rope is given by
 
 \begin{equation}
- F_{\infty} = E \frac{\dd x}{\dd y} \tag{7.2.6}\label{eq:7.2.6}
+ F_{\infty} = E \frac{\dd \chi}{\dd y} \tag{7.2.6}\label{eq:7.2.6}
 \end{equation}
 
 where $\chi$ denotes the ``redshift factor'' at the box (i.e., $\chi^2 = -\chi_a\chi_a$) and $y$ denotes proper distance along the path (orthogonal to the surfaces of constant $\chi$) followed by the box in the static hypersurface. (Here, for simplicity, it is assumed that the height (i.e., $y$-extent) of the box is negligible.) Hence, the work done at infinity during the process of lowering the box is
@@ -208,13 +208,13 @@ where s is the entropy density of the thermal bath. Consequently, there will be 
 Taking into account the buoyancy force, we find that the force, eq.~(7.2.6), is modified to become
 
 \begin{equation}
- F_{\infty} = E \frac{\dd \chi}{\dd y} + V \frac{d (\chi P)}{\dd y} \tag{7.2.12}\label{eq:7.2.12}
+ F_{\infty} = E \frac{\dd \chi}{\dd y} + V \frac{\dd(\chi P)}{\dd y} \tag{7.2.12}\label{eq:7.2.12}
 \end{equation}
 
 where V denotes the volume of the box. Integrating eq.~(7.2.12), we find
 
 \begin{equation}
- \mathrm{W}_{\infty} = (1 - \chi) \mathrm{E} - \chi \mathrm{PV} \tag{7.2.13}\label{eq:7.2.13}
+ W_{\infty} = (1 - \chi) E - \chi PV \tag{7.2.13}\label{eq:7.2.13}
 \end{equation}
 
 so that the energy delivered to the black hole now is given by
@@ -226,7 +226,7 @@ so that the energy delivered to the black hole now is given by
 Thus, more energy actually is delivered to the black hole than was found in the above classical calculation. Indeed, since $\chi P$ becomes large near the horizon, the optimal place to release the matter into the black hole no longer is at the black hole horizon. Rather, the optimal place now occurs at the value of $y$ at which
 
 \begin{equation}
- 0 = \frac{\mathrm{d} (\Delta M)}{\mathrm{dy}} = - \frac{\mathrm{dW}_{\infty}}{\mathrm{dy}} = - F_{\infty} \tag{7.2.15}\label{eq:7.2.15}
+ 0 = \frac{\dd(\Delta M)}{\dd y} = -\frac{\dd W_{\infty}}{\dd y} = -F_{\infty} \tag{7.2.15}\label{eq:7.2.15}
 \end{equation}
 
 i.e., at the ``floating point'' of the box. By eq.~(7.2.12), the ``floating point'' condition is
@@ -252,7 +252,7 @@ where eqs.~(7.2.10) and (7.2.11) were used in the last two steps. Since $\mathrm
 However, the integrated form of the Gibbs-Duhem relation for the thermal bath yields
 
 \begin{equation}
- \mathrm{eV} + \mathrm{PV} - \mathrm{sTV} = 0 \tag{7.2.18}\label{eq:7.2.18}
+ eV + PV - sTV = 0 \tag{7.2.18}\label{eq:7.2.18}
 \end{equation}
 
 where e denotes the energy density of the thermal bath. Thus, the condition for the box to float is simply
@@ -272,7 +272,7 @@ We substitute eq.~(7.2.19) into eq.~(7.2.14) to obtain the minimum energy that c
 and hence,
 
 \begin{equation}
- (\Delta A)_{\min} = \frac{8 \pi}{\kappa} (\Delta M)_{\min} = 4 \mathrm{Vs} \tag{7.2.21}\label{eq:7.2.21}
+ (\Delta A)_{\min} = \frac{8 \pi}{\kappa} (\Delta M)_{\min} = 4 Vs \tag{7.2.21}\label{eq:7.2.21}
 \end{equation}
 
 Thus, the net change in generalized entropy in the process is given by
@@ -298,7 +298,7 @@ We consider a process wherein we start with a stationary black hole and perturb 
 Consider, now, the family of observers outside the black hole who follow orbits of $\chi^{\mathrm{a}}$. In the unperturbed spacetime, such observers ``see'' a thermal bath of particles, and---relative to the stationary vacuum state $|0\rangle_{\mathrm{s}}$ associated with $\chi^{\mathrm{a}}$---they would assign a thermal bath energy density, e, to the quantum field given by
 
 \begin{equation}
- \mathbf{e} = T_{a b} \chi^ {a} \chi^ {b} / \chi^ {2} \tag{7.2.24}\label{eq:7.2.24}
+ e = T_{ab}\chi^{a}\chi^{b}/\chi^{2} \tag{7.2.24}\label{eq:7.2.24}
 \end{equation}
 
 where $T_{ab}$ denotes the difference between the actual expected stress energy and the expected stress-energy in the state $|0\rangle _s$. Such observers also would naturally assign to the quantum field a thermal bath entropy current of the form
@@ -310,7 +310,7 @@ where $T_{ab}$ denotes the difference between the actual expected stress energy 
 However, as I shall discuss further below, in this case the ``objective significance'' of $S^a$ is far from clear. The local entropy density, s, then is given in terms of $S^a$ by
 
 \begin{equation}
- s = - S_{a} \chi a / \chi \tag{7.2.26}\label{eq:7.2.26}
+ s = -S_{a}\chi^{a}/\chi \tag{7.2.26}\label{eq:7.2.26}
 \end{equation}
 
 Consider, now, the perturbed spacetime and consider, again, the observers following orbits of $\chi^{a}$. The perturbation in the energy and entropy densities they would assign to the quantum field are given by
@@ -368,7 +368,7 @@ Another striking ramification of the Hawking effect arises from consideration of
 is conserved in that region, where $t^{b}$ denotes the static Killing field of the Schwarzschild geometry. However, the particle creation calculation shows that at infinity---where the spacetime is nearly flat and, hence, normal ordering with respect to the static vacuum can be used to calculate $\langle T_{ab}\rangle$ ---there will be a steady nonzero flux, F, associated with $J^{a}$. On dimensional grounds, for a massless field this flux must be of the form
 
 \begin{equation}
- F = \begin{array}{c} \alpha \\ M^{2} \end{array} \tag{7.3.2}\label{eq:7.3.2}
+ F = \frac{\alpha}{M^{2}} \tag{7.3.2}\label{eq:7.3.2}
 \end{equation}
 
 where $\alpha$ is of order unity in Planck units. The value of $\alpha$ can be estimated from the Stefan-Boltzmann flux law, $F_{S-B} = \sigma A T^4$, with $T = 1/(8\pi M)$ and $A = 4\pi (3\sqrt{3}M)^2$, where $3\sqrt{3}M$ is the effective radius of the black hole when ``light bending'' is taken into account. However, since the modes predominantly contributing to the flux have wavelength comparable to the size of the black hole, the Stefan-Boltzmann law holds only approximately, and a (``physical optics'') mode sum must be done to compute $\alpha$ exactly. Note that eq.~(7.3.2) also will hold approximately for any field whose mass is small compared with the black hole temperature (7.1.9), but the flux for fields whose mass is much greater than the black hole temperature would be negligible.
@@ -395,7 +395,7 @@ Thus, we find that a black hole should completely ``evaporate'' (or, at least, r
 
 A spacetime diagram depicting the process of black hole formation and evaporation is shown in fig.~7.2, under the assumption that complete evaporation occurs. The global manner in which M decreases---i.e., the region of spacetime corresponding to a particular value of M---is indicated in this figure. It should be noted (Wald 1986) that the spacetime of fig.~7.2 contrasts sharply with that of a Vaidya solution with the same mass dependence at future null infinity. In the Vaidya solution one has an everywhere positive energy flux which is locally large near the horizon, whereas in the space-time of fig.~7.2, the energy flux is locally negative near the horizon and is locally small everywhere outside of the black hole (until the black hole reaches Planck dimensions).
 
-One immediate, noteworthy ramification of the idea the black holes can ``evaporate'' due to the Hawking effect is that conservation laws for lepton and baryon number apparently can be grossly violated. Indeed, one could imagine forming a black hole with M\~M$_{\odot}$ by the collapse of a neutron star, with baryon number $\sim$10$^{57}$. This baryon number should not leave any ``imprint'' upon the black hole exterior at late times, so when the black hole evaporates, it should do so in a baryon-antibaryon symmetric manner. If so, then the expected baryon number after black hole evaporation would be zero. Indeed, one would expect, in any case, that essentially all of the energy of the black hole would be radiated in particles which carry zero baryon number, since the black hole temperature is much less than the mass of any baryon until the very late stages of evaporation. Thus, in order to have the possibility of conserving baryon number in the process of black hole formation and evaporation, it would be necessary to find a mechanism which would ``shut off'' the Hawking radiation of photons, neutrinos, etc., with essentially 100\% efficiency. It seems highly implausible that such a mechanism exists.
+One immediate, noteworthy ramification of the idea the black holes can ``evaporate'' due to the Hawking effect is that conservation laws for lepton and baryon number apparently can be grossly violated. Indeed, one could imagine forming a black hole with $M \sim M_{\odot}$ by the collapse of a neutron star, with baryon number $\sim 10^{57}$. This baryon number should not leave any ``imprint'' upon the black hole exterior at late times, so when the black hole evaporates, it should do so in a baryon-antibaryon symmetric manner. If so, then the expected baryon number after black hole evaporation would be zero. Indeed, one would expect, in any case, that essentially all of the energy of the black hole would be radiated in particles which carry zero baryon number, since the black hole temperature is much less than the mass of any baryon until the very late stages of evaporation. Thus, in order to have the possibility of conserving baryon number in the process of black hole formation and evaporation, it would be necessary to find a mechanism which would ``shut off'' the Hawking radiation of photons, neutrinos, etc., with essentially 100\% efficiency. It seems highly implausible that such a mechanism exists.
 
 \begin{figure}[!ht]
   \centering
@@ -415,7 +415,7 @@ Consider, now, the spacetime of fig.~7.3, in which back-reaction causes the blac
 
 Hilbert space to be the Fock space associated with particles propagating out to infinity at late times, one cannot describe particle creation and scattering by an ordinary S-matrix, since an initial pure state will evolve to a final density matrix. (However, a ``superscattering matrix'' can be used to describe this scattering; see Hawking (1976) and Wald (1980) for further discussion.) This is the phenomenon of ``loss of quantum coherence.''
 
-In the algebraic viewpoint, this phenomenon can be understood as follows. Consider the hypersurface, $\Sigma_{2}$, of fig.~7.3, corresponding to a ``time'' after which the black hole has evaporated. Then int $D(\Sigma_{2})$ includes the ``entire future'' of the spacetime. However, the domain of determinacy, $\mathfrak{D}$ (int $D(\Sigma_{2})$), of int $D(\Sigma_{2})$ fails to be the entire spacetime, since, in particular, it does not include any portion of the black hole region. Hence, as discussed above, it should not be surprising that the restriction of a pure state, $\omega$, to the subalgebra associated with the region int $D(\Sigma_{2})$ should be mixed, since correlations of the field will occur between this region and the interior of the black hole. On the other hand, the domain of determinacy of the hypersurface $\Sigma_{1}$ plausibly will be the entire spacetime (see Wald (1984b)). In that case, the ``evolution'' of the state from ``time'' $\Sigma_{1}$ to ``time'' $\Sigma_{2}$ will correspond to the restriction of the state from the Weyl algebra of the entire spacetime to the Weyl algebra for int $D(\Sigma_{2})$. Hence, one will obtain evolution from a pure state to a mixed state.
+In the algebraic viewpoint, this phenomenon can be understood as follows. Consider the hypersurface, $\Sigma_{2}$, of fig.~7.3, corresponding to a ``time'' after which the black hole has evaporated. Then int $D(\Sigma_{2})$ includes the ``entire future'' of the spacetime. However, the domain of determinacy, $\mathscr{D}(\mathrm{int}\,D(\Sigma_{2}))$, of int $D(\Sigma_{2})$ fails to be the entire spacetime, since, in particular, it does not include any portion of the black hole region. Hence, as discussed above, it should not be surprising that the restriction of a pure state, $\omega$, to the subalgebra associated with the region int $D(\Sigma_{2})$ should be mixed, since correlations of the field will occur between this region and the interior of the black hole. On the other hand, the domain of determinacy of the hypersurface $\Sigma_{1}$ plausibly will be the entire spacetime (see Wald (1984b)). In that case, the ``evolution'' of the state from ``time'' $\Sigma_{1}$ to ``time'' $\Sigma_{2}$ will correspond to the restriction of the state from the Weyl algebra of the entire spacetime to the Weyl algebra for int $D(\Sigma_{2})$. Hence, one will obtain evolution from a pure state to a mixed state.
 
 This evolution from a pure state to a mixed state is commonly regarded as corresponding to a serious breakdown of quantum theory. I do not share this view. Exactly the same sort of phenomenon occurs for a massless quantum field in flat spacetime if one considers its evolution from an initial Cauchy hypersurface, $\Sigma_{1}$, (such as a hyperplane) to a final hypersurface, $\Sigma_{2}$, (such as a hyperboloid) which fails to be a Cauchy surface for Minkowski spacetime (see fig.~7.4). In this case, the field in int $D(\Sigma_{2})$ will be correlated with radiation propagating out to infinity rather than radiation propagating into a black hole but the consequence is the same: the final state will be mixed even if the initial state is pure. Thus, again there is a ``loss of quantum coherence.'' Scattering cannot be described using an ordinary S-matrix, and a superscattering matrix must be employed. In both this case and the case of the evaporating black hole, this phenomenon is entirely attributable to the failure of the ``final'' hypersurface, $\Sigma_{2}$, to be a Cauchy surface, so that the ``final state'' does not provide a complete description of the ``full state'' of the field. Thus, in both cases the ``breakdown'' of ordinary S-matrix scattering is directly attributable to the incompleteness of the characterization of the field in terms of its final state. It should be emphasized that there is no corresponding ``breakdown'' in any of the local laws governing the behavior of the quantum field. In particular, in both cases all local conservation laws will continue to hold and no qualitatively new phenomena will be seen by any family of observers making measurements over a compact region of spacetime.
 
